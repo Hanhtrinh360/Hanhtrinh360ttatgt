@@ -1,0 +1,814 @@
+{
+ "meta": {
+  "nguon": "Bộ 50 câu hỏi pháp luật trật tự, an toàn giao thông – do nhà trường cung cấp. Giữ nguyên văn, không chỉnh sửa.",
+  "canCu": "Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15",
+  "huongDan": [
+   "Câu 1–20 phù hợp nhóm 12–15 tuổi; câu 21–50 dành cho nhóm 16–18 tuổi. Có thể sử dụng toàn bộ 50 câu cho nhóm hỗn hợp.",
+   "Mỗi câu có 4 phương án A, B, C, D."
+  ],
+  "hinhMuBaoHiemChuThich": "A: mũ có cấu tạo bảo vệ và quai cài; B: mũ thời trang không thay thế mũ bảo hiểm; C: mũ nứt/vỡ; D: quai chưa được cài/giữ đúng cách. Hình chỉ minh họa dấu hiệu quan sát, không thay thế việc kiểm tra nhãn hàng hóa, nguồn gốc và dấu hợp quy.",
+  "thongDiepKetThuc": "Đúng luật là nền tảng, chủ động nhận diện nguy cơ là kỹ năng, và lựa chọn an toàn là trách nhiệm của mỗi người. Không điều khiển phương tiện khi chưa đủ tuổi/điều kiện; không đua xe, bốc đầu, lạng lách; luôn đội mũ bảo hiểm đạt chuẩn và cài quai đúng cách."
+ },
+ "cauHoi": [
+  {
+   "so": 1,
+   "cauHoi": "Khi đi bộ muốn sang đường, em nên làm gì?",
+   "phuongAn": {
+    "A": "Chạy thật nhanh qua đường",
+    "B": "Dừng lại quan sát, sang ở nơi phù hợp khi an toàn",
+    "C": "Đi theo bạn không cần nhìn",
+    "D": "Vừa đi vừa nhìn điện thoại"
+   },
+   "dapAn": "B",
+   "giaiThich": "Dừng, quan sát các hướng; ưu tiên vạch sang đường, cầu vượt hoặc hầm dành cho người đi bộ.",
+   "nhomTuoi": "12–15",
+   "bo": "THCS",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 2,
+   "cauHoi": "Khi đi xe đạp máy, người lái và người ngồi sau cần:",
+   "phuongAn": {
+    "A": "Đội mũ bảo hiểm, cài quai đúng quy cách",
+    "B": "Chỉ người lái đội mũ",
+    "C": "Đội mũ nhưng không cài quai",
+    "D": "Chỉ đội khi đi xa"
+   },
+   "dapAn": "A",
+   "giaiThich": "Người điều khiển và người được chở trên xe đạp máy phải đội mũ và cài quai đúng quy cách.",
+   "nhomTuoi": "12–15",
+   "bo": "THCS",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 3,
+   "cauHoi": "Đèn tín hiệu dành cho người đi bộ màu đỏ. Em nên:",
+   "phuongAn": {
+    "A": "Đi nhanh qua nếu đường vắng",
+    "B": "Đi theo người khác",
+    "C": "Chờ tín hiệu cho phép và quan sát",
+    "D": "Đứng dưới lòng đường"
+   },
+   "dapAn": "C",
+   "giaiThich": "Chấp hành tín hiệu dành cho người đi bộ.",
+   "nhomTuoi": "12–15",
+   "bo": "THCS",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 4,
+   "cauHoi": "Đi xe đạp trên đường, cách đi nào an toàn?",
+   "phuongAn": {
+    "A": "Đi dàn hàng ngang",
+    "B": "Bám sát xe tải",
+    "C": "Đi đúng phần đường, giữ khoảng cách",
+    "D": "Buông hai tay"
+   },
+   "dapAn": "C",
+   "giaiThich": "Không dàn hàng ngang, không bám kéo phương tiện, không buông tay.",
+   "nhomTuoi": "12–15",
+   "bo": "THCS",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 5,
+   "cauHoi": "Bạn rủ em bám, kéo xe khác khi đi xe đạp. Em nên:",
+   "phuongAn": {
+    "A": "Đồng ý",
+    "B": "Từ chối và giải thích nguy hiểm",
+    "C": "Chỉ làm ở đường vắng",
+    "D": "Quay video"
+   },
+   "dapAn": "B",
+   "giaiThich": "Không bám, kéo hoặc đẩy phương tiện khác.",
+   "nhomTuoi": "12–15",
+   "bo": "THCS",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 6,
+   "cauHoi": "Đường không có vỉa hè, em đi bộ thế nào?",
+   "phuongAn": {
+    "A": "Đi sát mép đường, chú ý quan sát",
+    "B": "Đi giữa lòng đường",
+    "C": "Đi sát xe đang đỗ",
+    "D": "Vừa đi vừa nhìn điện thoại"
+   },
+   "dapAn": "A",
+   "giaiThich": "Ưu tiên vỉa hè/lề đường; nếu không có thì đi sát mép đường và quan sát.",
+   "nhomTuoi": "12–15",
+   "bo": "THCS",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 7,
+   "cauHoi": "Trời mưa, mặt đường trơn. Người đi xe đạp nên:",
+   "phuongAn": {
+    "A": "Tăng tốc",
+    "B": "Phanh gấp, đánh lái gấp",
+    "C": "Giảm tốc, giữ khoảng cách, thao tác nhẹ",
+    "D": "Đi sát ô tô"
+   },
+   "dapAn": "C",
+   "giaiThich": "Đường trơn làm giảm độ bám; tránh phanh hoặc đánh lái đột ngột.",
+   "nhomTuoi": "12–15",
+   "bo": "THCS",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 8,
+   "cauHoi": "Khi ngồi sau xe máy, hành vi đúng là:",
+   "phuongAn": {
+    "A": "Đội mũ, cài quai và ngồi ngay ngắn",
+    "B": "Đứng lên khi xe chạy",
+    "C": "Đùa nghịch, nghiêng người",
+    "D": "Tháo mũ khi đi gần"
+   },
+   "dapAn": "A",
+   "giaiThich": "Người được chở phải đội mũ bảo hiểm theo quy định và ngồi an toàn.",
+   "nhomTuoi": "12–15",
+   "bo": "THCS",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 9,
+   "cauHoi": "Thấy bạn ngã xe giữa đường, em nên:",
+   "phuongAn": {
+    "A": "Chạy xuống đường kéo bạn ngay",
+    "B": "Đứng nơi an toàn, báo người lớn/cơ quan chức năng và hỗ trợ khi an toàn",
+    "C": "Tụ tập quay phim",
+    "D": "Tự ý di chuyển bạn bị thương nặng"
+   },
+   "dapAn": "B",
+   "giaiThich": "Tránh tạo thêm tai nạn; gọi trợ giúp, không tự ý di chuyển người nghi chấn thương nặng.",
+   "nhomTuoi": "12–15",
+   "bo": "THCS",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 10,
+   "cauHoi": "Xe đang đỗ che khuất tầm nhìn khi em muốn sang đường. Em nên:",
+   "phuongAn": {
+    "A": "Bước ra trước đầu xe",
+    "B": "Chạy vòng qua đầu xe",
+    "C": "Tìm vị trí quan sát rõ, không băng qua từ điểm khuất",
+    "D": "Nhắm mắt chạy nhanh"
+   },
+   "dapAn": "C",
+   "giaiThich": "Không sang đường từ điểm bị che khuất.",
+   "nhomTuoi": "12–15",
+   "bo": "THCS",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 11,
+   "cauHoi": "Trong hình A–D, mũ nào có dấu hiệu cấu tạo bảo vệ phù hợp nhất?",
+   "phuongAn": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D"
+   },
+   "dapAn": "A",
+   "giaiThich": "Mũ cần có kết cấu bảo vệ, lớp hấp thụ xung động và quai cài; đồng thời kiểm tra nhãn hợp quy.",
+   "nhomTuoi": "12–15",
+   "bo": "THCS",
+   "hinh": "/images/quiz/mu-bao-hiem.png",
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 12,
+   "cauHoi": "Trong hình, loại nào rõ ràng không thay thế được mũ bảo hiểm đi xe máy?",
+   "phuongAn": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D"
+   },
+   "dapAn": "B",
+   "giaiThich": "Mũ lưỡi trai/mũ thời trang không có cấu tạo bảo vệ không thay thế mũ bảo hiểm.",
+   "nhomTuoi": "12–15",
+   "bo": "THCS",
+   "hinh": "/images/quiz/mu-bao-hiem.png",
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 13,
+   "cauHoi": "Mũ có vết nứt lớn ở vỏ ngoài nên được xử lý thế nào?",
+   "phuongAn": {
+    "A": "Tiếp tục dùng nếu còn đẹp",
+    "B": "Dán băng keo rồi dùng",
+    "C": "Thay mũ khác đạt chuẩn",
+    "D": "Chỉ dùng khi đi chậm"
+   },
+   "dapAn": "C",
+   "giaiThich": "Mũ nứt, vỡ hoặc đã chịu va đập mạnh cần thay; không tự sửa để tiếp tục sử dụng.",
+   "nhomTuoi": "12–15",
+   "bo": "THCS",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 14,
+   "cauHoi": "Dấu hiệu nào cần kiểm tra khi mua mũ bảo hiểm?",
+   "phuongAn": {
+    "A": "Chỉ cần có màu đẹp",
+    "B": "Nhãn hàng, nguồn gốc và dấu hợp quy theo quy định",
+    "C": "Có hình trang trí",
+    "D": "Giá càng rẻ càng tốt"
+   },
+   "dapAn": "B",
+   "giaiThich": "Kiểm tra nhãn hàng hóa, nguồn gốc, dấu hợp quy và hướng dẫn nhà sản xuất.",
+   "nhomTuoi": "12–15",
+   "bo": "THCS",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 15,
+   "cauHoi": "Khi thử mũ bảo hiểm, mũ phù hợp nên:",
+   "phuongAn": {
+    "A": "Rộng lắc lư trên đầu",
+    "B": "Che mắt hoàn toàn",
+    "C": "Ôm vừa đầu, không xê dịch nhiều và cài quai chắc",
+    "D": "Chỉ cần nhẹ"
+   },
+   "dapAn": "C",
+   "giaiThich": "Mũ cần vừa đầu, đội đúng vị trí và quai được điều chỉnh/cài chắc.",
+   "nhomTuoi": "12–15",
+   "bo": "THCS",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 16,
+   "cauHoi": "Xe có bàn đạp, xích và không có động cơ là:",
+   "phuongAn": {
+    "A": "Xe đạp thông thường",
+    "B": "Xe mô tô",
+    "C": "Xe ô tô",
+    "D": "Xe tải"
+   },
+   "dapAn": "A",
+   "giaiThich": "Nhận diện xe đạp thông thường qua cơ cấu bàn đạp và không có động cơ.",
+   "nhomTuoi": "12–15",
+   "bo": "THCS",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 17,
+   "cauHoi": "Khi đi xe đạp, em có nên cầm ô che mưa khi đang điều khiển xe?",
+   "phuongAn": {
+    "A": "Có, nếu ô nhỏ",
+    "B": "Không; nên dùng áo mưa phù hợp, không che tầm nhìn và gây vướng",
+    "C": "Có, nếu đi chậm",
+    "D": "Có, nếu có bạn đi cùng"
+   },
+   "dapAn": "B",
+   "giaiThich": "Ô có thể cản gió, che tầm nhìn và làm mất kiểm soát tay lái.",
+   "nhomTuoi": "12–15",
+   "bo": "THCS",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 18,
+   "cauHoi": "Khi đèn vàng bật sáng, người tham gia giao thông cần:",
+   "phuongAn": {
+    "A": "Tăng tốc vượt qua",
+    "B": "Dừng trước vạch dừng, trừ trường hợp đã quá gần không thể dừng an toàn",
+    "C": "Coi như đèn xanh",
+    "D": "Bấm còi liên tục"
+   },
+   "dapAn": "B",
+   "giaiThich": "Đèn vàng báo hiệu phải dừng trước vạch dừng, trừ trường hợp đã quá gần không thể dừng an toàn.",
+   "nhomTuoi": "12–15",
+   "bo": "THCS",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 19,
+   "cauHoi": "Khi đi qua cổng trường đông học sinh, người điều khiển xe nên:",
+   "phuongAn": {
+    "A": "Tăng tốc",
+    "B": "Giảm tốc, quan sát và nhường người đi bộ",
+    "C": "Bấm còi liên tục",
+    "D": "Đi lên vỉa hè"
+   },
+   "dapAn": "B",
+   "giaiThich": "Khu vực trường học có nhiều người đi bộ, cần giảm tốc và tăng quan sát.",
+   "nhomTuoi": "12–15",
+   "bo": "THCS",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 20,
+   "cauHoi": "Nếu dây quai mũ bị đứt hoặc khóa không giữ được, em nên:",
+   "phuongAn": {
+    "A": "Buộc tạm bằng dây bất kỳ",
+    "B": "Vẫn đội vì có vỏ cứng",
+    "C": "Không sử dụng mũ đó, thay mũ bảo đảm an toàn",
+    "D": "Cắt bỏ quai"
+   },
+   "dapAn": "C",
+   "giaiThich": "Quai và khóa là bộ phận quan trọng để giữ mũ đúng vị trí khi va chạm.",
+   "nhomTuoi": "12–15",
+   "bo": "THCS",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 21,
+   "cauHoi": "Theo luật, người đủ bao nhiêu tuổi được điều khiển xe gắn máy?",
+   "phuongAn": {
+    "A": "Đủ 14 tuổi",
+    "B": "Đủ 15 tuổi",
+    "C": "Đủ 16 tuổi",
+    "D": "Đủ 18 tuổi"
+   },
+   "dapAn": "C",
+   "giaiThich": "Người đủ 16 tuổi trở lên được điều khiển xe gắn máy theo định nghĩa luật định.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 22,
+   "cauHoi": "Người 17 tuổi được điều khiển loại phương tiện nào nếu đáp ứng điều kiện luật định?",
+   "phuongAn": {
+    "A": "Xe mô tô",
+    "B": "Ô tô con",
+    "C": "Xe gắn máy đúng định nghĩa pháp luật",
+    "D": "Mọi loại xe máy"
+   },
+   "dapAn": "C",
+   "giaiThich": "Từ đủ 16 tuổi được điều khiển xe gắn máy; không đồng nghĩa được điều khiển xe mô tô.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 23,
+   "cauHoi": "Người 17 tuổi điều khiển xe mô tô khi chưa đủ tuổi là:",
+   "phuongAn": {
+    "A": "Được phép nếu có người lớn đi cùng",
+    "B": "Không được phép",
+    "C": "Được phép trong khu dân cư",
+    "D": "Được phép nếu đội mũ"
+   },
+   "dapAn": "B",
+   "giaiThich": "Người điều khiển xe mô tô phải đáp ứng điều kiện độ tuổi và giấy phép lái xe.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 24,
+   "cauHoi": "Điện thoại có cuộc gọi đến khi đang lái xe. Cách xử lý an toàn là:",
+   "phuongAn": {
+    "A": "Vừa lái vừa nghe",
+    "B": "Dừng ở nơi an toàn, đúng quy định rồi mới xử lý",
+    "C": "Đặt điện thoại trên tay lái",
+    "D": "Nhìn màn hình khi xe chạy chậm"
+   },
+   "dapAn": "B",
+   "giaiThich": "Không thao tác điện thoại khi đang điều khiển phương tiện.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 25,
+   "cauHoi": "Đến giao lộ không có đèn tín hiệu, em cần:",
+   "phuongAn": {
+    "A": "Tăng tốc",
+    "B": "Quan sát, giảm tốc và nhường đường theo quy tắc",
+    "C": "Đi theo xe trước",
+    "D": "Bấm còi để được ưu tiên"
+   },
+   "dapAn": "B",
+   "giaiThich": "Giảm tốc, quan sát và thực hiện quy tắc nhường đường.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 26,
+   "cauHoi": "Khi chuyển hướng, người điều khiển xe cần:",
+   "phuongAn": {
+    "A": "Rẽ đột ngột",
+    "B": "Quan sát, giảm tốc, báo tín hiệu và chỉ chuyển khi an toàn",
+    "C": "Chỉ nhìn gương một lần",
+    "D": "Rẽ từ bất kỳ làn nào"
+   },
+   "dapAn": "B",
+   "giaiThich": "Báo tín hiệu và bảo đảm an toàn trước khi chuyển hướng.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 27,
+   "cauHoi": "Bạn bè rủ đua xe hoặc bốc đầu để quay clip. Em nên:",
+   "phuongAn": {
+    "A": "Tham gia nếu đường vắng",
+    "B": "Chỉ làm một lần",
+    "C": "Từ chối, rời tình huống và nhắc bạn không thực hiện",
+    "D": "Quay clip cổ vũ"
+   },
+   "dapAn": "C",
+   "giaiThich": "Không đua xe, bốc đầu hoặc biểu diễn gây nguy hiểm.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 28,
+   "cauHoi": "Khi xảy ra va chạm có người bị thương, cách ứng xử phù hợp là:",
+   "phuongAn": {
+    "A": "Bỏ đi",
+    "B": "Dừng ở nơi an toàn, cảnh báo và gọi cấp cứu/lực lượng chức năng",
+    "C": "Tự ý di chuyển người bị thương nặng",
+    "D": "Tụ tập giữa đường"
+   },
+   "dapAn": "B",
+   "giaiThich": "Ưu tiên an toàn hiện trường, gọi trợ giúp và làm theo hướng dẫn.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 29,
+   "cauHoi": "Trước khi đi xe gắn máy, nên kiểm tra:",
+   "phuongAn": {
+    "A": "Chỉ xăng",
+    "B": "Phanh, lốp, đèn, còi và mũ bảo hiểm",
+    "C": "Chỉ còi",
+    "D": "Không cần kiểm tra"
+   },
+   "dapAn": "B",
+   "giaiThich": "Kiểm tra phương tiện trước khi tham gia giao thông.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 30,
+   "cauHoi": "Muốn xác định một xe máy điện thuộc loại phương tiện nào, cần:",
+   "phuongAn": {
+    "A": "Chỉ nhìn màu xe",
+    "B": "Căn cứ thông số kỹ thuật, giấy tờ và phân loại theo pháp luật",
+    "C": "Chỉ hỏi người bán",
+    "D": "Cứ có bàn đạp là xe đạp"
+   },
+   "dapAn": "B",
+   "giaiThich": "Không thể phân loại chỉ bằng hình dáng; cần xem thông số và hồ sơ phương tiện.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 31,
+   "cauHoi": "Trong hình A–D, mũ nào có dấu hiệu hư hỏng cần loại bỏ?",
+   "phuongAn": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D"
+   },
+   "dapAn": "C",
+   "giaiThich": "Vỏ mũ nứt/vỡ làm giảm khả năng bảo vệ; cần thay mũ mới đạt chuẩn.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": "/images/quiz/mu-bao-hiem.png",
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 32,
+   "cauHoi": "Mũ chỉ có lớp vỏ mỏng trang trí, không có lớp hấp thụ xung động phù hợp thì:",
+   "phuongAn": {
+    "A": "Đủ an toàn nếu có quai",
+    "B": "Không nên coi là mũ bảo hiểm đạt yêu cầu bảo vệ",
+    "C": "Tốt hơn mũ có lớp lót",
+    "D": "Chỉ cần dán tem"
+   },
+   "dapAn": "B",
+   "giaiThich": "Cấu tạo bảo vệ bên trong là phần quan trọng; không đánh giá chỉ bằng hình thức.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 33,
+   "cauHoi": "Mũ có chữ \"safety\" nhưng không rõ nhà sản xuất, không có thông tin hợp quy. Em nên:",
+   "phuongAn": {
+    "A": "Tin ngay vì có chữ safety",
+    "B": "Kiểm tra nguồn gốc, nhãn hàng hóa và dấu hợp quy; không mua nếu không xác minh được",
+    "C": "Mua nếu màu đẹp",
+    "D": "Chỉ hỏi bạn bè"
+   },
+   "dapAn": "B",
+   "giaiThich": "Không dựa vào khẩu hiệu quảng cáo; kiểm tra thông tin và dấu hợp quy.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 34,
+   "cauHoi": "Khi đội mũ bảo hiểm, quai cài đúng cách là:",
+   "phuongAn": {
+    "A": "Để lỏng dưới cằm",
+    "B": "Cài khóa, điều chỉnh vừa khít để mũ không tuột",
+    "C": "Không cần cài nếu đi gần",
+    "D": "Buộc nút trang trí"
+   },
+   "dapAn": "B",
+   "giaiThich": "Quai cần được cài và điều chỉnh đúng hướng dẫn, giữ mũ ổn định.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 35,
+   "cauHoi": "Xe có bàn đạp trợ lực điện có thể thuộc nhóm xe đạp máy nếu:",
+   "phuongAn": {
+    "A": "Đáp ứng định nghĩa và thông số pháp luật",
+    "B": "Có màu xanh",
+    "C": "Người bán gọi là xe đạp",
+    "D": "Có giỏ trước"
+   },
+   "dapAn": "A",
+   "giaiThich": "Cần căn cứ đầy đủ thông số và định nghĩa pháp luật; không chỉ dựa vào tên quảng cáo.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 36,
+   "cauHoi": "Xe động cơ xăng dung tích xi lanh 125 cm³ thường được xếp vào nhóm nào?",
+   "phuongAn": {
+    "A": "Xe đạp",
+    "B": "Xe mô tô",
+    "C": "Xe đạp máy",
+    "D": "Xe kéo"
+   },
+   "dapAn": "B",
+   "giaiThich": "Dung tích xi lanh và cấu tạo là căn cứ phân loại; 125 cm³ thuộc xe mô tô.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 37,
+   "cauHoi": "Xe gắn máy theo định nghĩa pháp luật có tốc độ thiết kế không lớn hơn:",
+   "phuongAn": {
+    "A": "25 km/h",
+    "B": "50 km/h",
+    "C": "70 km/h",
+    "D": "90 km/h"
+   },
+   "dapAn": "B",
+   "giaiThich": "Xe gắn máy được định nghĩa theo giới hạn tốc độ thiết kế và dung tích/công suất động cơ theo luật.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 38,
+   "cauHoi": "Khi đi gần xe tải lớn, cách xử lý an toàn là:",
+   "phuongAn": {
+    "A": "Đi sát bên hông xe",
+    "B": "Tránh điểm mù, giữ khoảng cách và không cắt đầu xe",
+    "C": "Bám sát đuôi xe",
+    "D": "Vượt bên phải bất kể điều kiện"
+   },
+   "dapAn": "B",
+   "giaiThich": "Xe lớn có điểm mù rộng và quãng phanh dài.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 39,
+   "cauHoi": "Khi thấy biển cấm đi ngược chiều, người điều khiển cần:",
+   "phuongAn": {
+    "A": "Đi vào nếu đường vắng",
+    "B": "Không đi vào hướng đường bị cấm",
+    "C": "Chỉ xe máy bị cấm",
+    "D": "Đi ngược chiều một đoạn ngắn"
+   },
+   "dapAn": "B",
+   "giaiThich": "Tuân thủ biển báo cấm và lựa chọn lộ trình khác.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 40,
+   "cauHoi": "Khi có xe ưu tiên đang phát tín hiệu theo quy định, người tham gia giao thông cần:",
+   "phuongAn": {
+    "A": "Tăng tốc chạy trước",
+    "B": "Giảm tốc, tránh hoặc dừng sát lề phải để nhường đường khi cần",
+    "C": "Bám theo xe ưu tiên",
+    "D": "Chặn đường để quay phim"
+   },
+   "dapAn": "B",
+   "giaiThich": "Nhường đường cho xe ưu tiên theo quy định, bảo đảm không gây nguy hiểm.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 41,
+   "cauHoi": "Đi xe máy khi trời mưa lớn, em nên:",
+   "phuongAn": {
+    "A": "Tăng tốc để tránh mưa",
+    "B": "Giảm tốc, bật đèn phù hợp, giữ khoảng cách và tránh vùng ngập",
+    "C": "Phanh gấp liên tục",
+    "D": "Đi sát xe trước"
+   },
+   "dapAn": "B",
+   "giaiThich": "Tầm nhìn và độ bám giảm khi mưa; cần điều chỉnh tốc độ.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 42,
+   "cauHoi": "Khi phát hiện mũ đã chịu va đập mạnh dù bên ngoài ít hư hỏng, nên:",
+   "phuongAn": {
+    "A": "Dùng tiếp vô thời hạn",
+    "B": "Thay mũ theo khuyến cáo nhà sản xuất",
+    "C": "Đập thử để kiểm tra",
+    "D": "Sơn lại"
+   },
+   "dapAn": "B",
+   "giaiThich": "Vật liệu hấp thụ xung động có thể hư hại bên trong sau va đập.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 43,
+   "cauHoi": "Mũ bảo hiểm nên được lựa chọn dựa trên:",
+   "phuongAn": {
+    "A": "Giá và màu sắc",
+    "B": "Nguồn gốc, nhãn hàng hóa, dấu hợp quy và độ vừa đầu",
+    "C": "Lời quảng cáo trên mạng",
+    "D": "Độ nhẹ duy nhất"
+   },
+   "dapAn": "B",
+   "giaiThich": "Kiểm tra đầy đủ thông tin, dấu hợp quy và sự phù hợp khi đội.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 44,
+   "cauHoi": "Khi đi qua đường sắt, cách làm đúng là:",
+   "phuongAn": {
+    "A": "Vượt khi chuông báo đang reo",
+    "B": "Dừng trước vạch khi có tín hiệu/cần chắn, chỉ đi khi được phép và an toàn",
+    "C": "Lách qua cần chắn",
+    "D": "Bám sát xe trước"
+   },
+   "dapAn": "B",
+   "giaiThich": "Không vượt đường ngang khi có tín hiệu cấm hoặc cần chắn đang đóng.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 45,
+   "cauHoi": "Khi điều khiển xe, hành vi nào làm tăng nguy cơ tai nạn?",
+   "phuongAn": {
+    "A": "Giữ khoảng cách",
+    "B": "Quan sát gương",
+    "C": "Lạng lách, đánh võng",
+    "D": "Giảm tốc khi tới giao lộ"
+   },
+   "dapAn": "C",
+   "giaiThich": "Lạng lách, đánh võng làm mất ổn định và gây nguy hiểm cho người khác.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 46,
+   "cauHoi": "Khi có người bị nạn nghi chấn thương cổ/cột sống, em nên:",
+   "phuongAn": {
+    "A": "Kéo họ đứng dậy",
+    "B": "Không tự ý di chuyển, gọi cấp cứu và làm theo hướng dẫn",
+    "C": "Cho uống nước ngay",
+    "D": "Để họ tự đi"
+   },
+   "dapAn": "B",
+   "giaiThich": "Tránh làm nặng thêm chấn thương; gọi trợ giúp.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 47,
+   "cauHoi": "Nếu thấy bạn điều khiển xe sau khi uống rượu bia, em nên:",
+   "phuongAn": {
+    "A": "Để bạn tự về",
+    "B": "Không để bạn tiếp tục lái; bố trí phương án về an toàn",
+    "C": "Ngồi sau cổ vũ",
+    "D": "Đưa chìa khóa dự phòng"
+   },
+   "dapAn": "B",
+   "giaiThich": "Đã uống rượu bia thì không điều khiển phương tiện; chọn cách về an toàn.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 48,
+   "cauHoi": "Văn hóa ứng xử đúng khi tham gia giao thông là:",
+   "phuongAn": {
+    "A": "Chen lấn, tranh đường",
+    "B": "Bình tĩnh, nhường nhịn, không xúc phạm hoặc gây gổ",
+    "C": "Bấm còi liên tục",
+    "D": "Quay phim người gặp nạn để đăng mạng"
+   },
+   "dapAn": "B",
+   "giaiThich": "Tôn trọng, hợp tác và hỗ trợ đúng cách giúp giao thông an toàn hơn.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 49,
+   "cauHoi": "Khi nhìn thấy xe đạp điện có bàn đạp nhưng không rõ thông số, em nên nhận diện thế nào?",
+   "phuongAn": {
+    "A": "Chỉ dựa vào màu sắc",
+    "B": "Kiểm tra giấy tờ và thông số kỹ thuật để xác định đúng loại xe",
+    "C": "Cứ có bàn đạp là xe đạp thường",
+    "D": "Dựa vào lời bạn bè"
+   },
+   "dapAn": "B",
+   "giaiThich": "Tên gọi thương mại và hình dáng chưa đủ để xác định loại phương tiện; cần căn cứ thông số và giấy tờ.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  },
+  {
+   "so": 50,
+   "cauHoi": "Trường hợp nào dưới đây cho thấy mũ bảo hiểm có thể không bảo đảm an toàn?",
+   "phuongAn": {
+    "A": "Mũ vừa đầu, quai cài chắc, có nhãn và nguồn gốc rõ",
+    "B": "Mũ có vỏ nứt, quai hỏng hoặc không rõ nguồn gốc",
+    "C": "Mũ được bảo quản nơi khô ráo",
+    "D": "Mũ được đội đúng cách"
+   },
+   "dapAn": "B",
+   "giaiThich": "Vỏ nứt, quai hỏng hoặc nguồn gốc không rõ là những dấu hiệu cần loại bỏ/không lựa chọn.",
+   "nhomTuoi": "16–18",
+   "bo": "THPT",
+   "hinh": null,
+   "khongDaoDapAn": true
+  }
+ ]
+}

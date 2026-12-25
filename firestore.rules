@@ -1,0 +1,32 @@
+rules_version = '2';
+// Quy tắc bảo mật Firestore cho phòng thi (xem docs/FIREBASE.md).
+// - Học sinh đăng nhập ẩn danh: chỉ được ghi tài liệu người chơi của chính mình.
+// - Học sinh và giáo viên đều tạo được phòng; chỉ chủ phòng được điều khiển phòng.
+// - Giáo viên đăng nhập Google/email; học sinh đăng nhập ẩn danh.
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function daDangNhap() { return request.auth != null; }
+    function laGiaoVien() { return daDangNhap() && request.auth.token.firebase.sign_in_provider != 'anonymous'; }
+    function phong(ma) { return get(/databases/$(db)/documents/phong/$(ma)).data; }
+
+    match /phong/{ma} {
+      allow read: if daDangNhap();
+      allow create: if daDangNhap() && request.resource.data.chuPhong == request.auth.uid
+                    && request.resource.data.dsCau.size() == 20;
+      allow update: if daDangNhap() && resource.data.chuPhong == request.auth.uid
+                    && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['buoc', 'index', 'batDauLuc']);
+      allow delete: if daDangNhap() && resource.data.chuPhong == request.auth.uid;
+
+      match /nguoiChoi/{uid} {
+        allow read: if daDangNhap();
+        allow create: if daDangNhap() && request.auth.uid == uid && phong(ma).buoc == 'cho'
+                      && request.resource.data.ten is string && request.resource.data.ten.size() <= 40;
+        allow update: if daDangNhap() && request.auth.uid == uid
+                      && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['traLoi', 'tongDiem', 'soCauDung', 'tongThoiGian'])
+                      && request.resource.data.tongDiem <= 2000;
+        // chủ phòng xóa người chơi; người chơi tự rời phòng khi phòng còn đang chờ
+        allow delete: if daDangNhap() && (phong(ma).chuPhong == request.auth.uid || (request.auth.uid == uid && phong(ma).buoc == 'cho'));
+      }
+    }
+  }
+}

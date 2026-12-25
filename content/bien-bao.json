@@ -1,0 +1,1334 @@
+{
+ "meta": {
+  "trangThai": "BẢN NHÁP – chờ nhà trường duyệt",
+  "canCu": "QCVN 41:2024/BGTVT – Quy chuẩn kỹ thuật quốc gia về báo hiệu đường bộ (hiệu lực từ 01/01/2025); danh mục biển: Điều 22, 28, 32, 36, 41",
+  "luuY": "Hình biển trên web là hình minh họa đơn giản do nhóm làm web vẽ, chưa phải hình chuẩn của Quy chuẩn. Cần nhà trường đối chiếu trước khi dùng chính thức.",
+  "nhom": [
+   {
+    "ma": "P",
+    "ten": "Biển báo cấm",
+    "hinhDang": "Hình tròn, viền đỏ, nền trắng, hình vẽ màu đen",
+    "yNghia": "Điều không được làm",
+    "canLam": "Không được làm điều biển cấm"
+   },
+   {
+    "ma": "R",
+    "ten": "Biển hiệu lệnh",
+    "hinhDang": "Hình tròn, nền xanh lam, hình vẽ màu trắng",
+    "yNghia": "Điều bắt buộc phải làm",
+    "canLam": "Làm đúng theo hiệu lệnh"
+   },
+   {
+    "ma": "W",
+    "ten": "Biển báo nguy hiểm và cảnh báo",
+    "hinhDang": "Hình tam giác đều, viền đỏ, nền vàng, hình vẽ màu đen",
+    "yNghia": "Phía trước có nguy hiểm",
+    "canLam": "Giảm tốc độ, quan sát kỹ"
+   },
+   {
+    "ma": "I",
+    "ten": "Biển chỉ dẫn",
+    "hinhDang": "Hình chữ nhật, hình vuông hoặc hình mũi tên, nền xanh",
+    "yNghia": "Thông tin, hướng đi cần biết",
+    "canLam": "Đọc để chọn đường, tìm nơi cần đến"
+   },
+   {
+    "ma": "S",
+    "ten": "Biển phụ, biển viết bằng chữ",
+    "hinhDang": "Thường là hình chữ nhật, đặt dưới biển chính",
+    "yNghia": "Giải thích thêm cho biển chính",
+    "canLam": "Đọc cùng biển chính phía trên"
+   }
+  ],
+  "meoNho": "Tròn đỏ là cấm, tròn xanh là phải làm, tam giác vàng là cẩn thận.",
+  "phamVi": "Cẩm nang chọn những biển thường gặp với học sinh, không phải toàn bộ biển trong Quy chuẩn."
+ },
+ "bienBao": [
+  {
+   "ma": "P.101",
+   "nhom": "P",
+   "ten": "Đường cấm",
+   "nhanBiet": "Tròn, viền đỏ, nền trắng trơn",
+   "yNghia": "Cấm mọi phương tiện đi lại cả hai hướng, trừ xe ưu tiên",
+   "luuY": "Khác biển P.102: P.101 cấm cả hai chiều",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "trong"
+   }
+  },
+  {
+   "ma": "P.102",
+   "nhom": "P",
+   "ten": "Cấm đi ngược chiều",
+   "nhanBiet": "Tròn, nền đỏ, một vạch ngang trắng ở giữa",
+   "yNghia": "Cấm mọi loại xe, cả xe cơ giới và xe thô sơ, đi vào theo chiều đặt biển, trừ xe ưu tiên",
+   "luuY": "Xe đạp, xe đạp điện cũng bị cấm. Người đi bộ vẫn được đi trên vỉa hè, lề đường",
+   "hinh": {
+    "kieu": "nguoc-chieu"
+   }
+  },
+  {
+   "ma": "P.103a",
+   "nhom": "P",
+   "ten": "Cấm xe ô tô",
+   "nhanBiet": "Hình xe ô tô màu đen, gạch chéo đỏ",
+   "yNghia": "Cấm các loại xe ô tô đi vào, trừ xe ưu tiên",
+   "luuY": "Xe máy, xe đạp vẫn được đi nếu không có biển cấm khác",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "o-to",
+    "gachCheo": true
+   }
+  },
+  {
+   "ma": "P.104",
+   "nhom": "P",
+   "ten": "Cấm xe máy",
+   "nhanBiet": "Hình xe máy màu đen, gạch chéo đỏ",
+   "yNghia": "Cấm xe máy đi vào, trừ xe ưu tiên",
+   "luuY": "Được dắt xe máy đi bộ qua đoạn đường này",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "xe-may",
+    "gachCheo": true
+   }
+  },
+  {
+   "ma": "P.105",
+   "nhom": "P",
+   "ten": "Cấm xe ô tô và xe máy",
+   "nhanBiet": "Hình xe ô tô và xe máy, gạch chéo đỏ",
+   "yNghia": "Cấm xe ô tô và xe máy đi vào, trừ xe ưu tiên",
+   "luuY": "Xe đạp và người đi bộ vẫn được đi",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "o-to-xe-may",
+    "gachCheo": true
+   }
+  },
+  {
+   "ma": "P.106a",
+   "nhom": "P",
+   "ten": "Cấm xe ô tô tải",
+   "nhanBiet": "Hình xe tải, gạch chéo đỏ",
+   "yNghia": "Cấm xe ô tô tải đi vào (có thể ghi thêm khối lượng)",
+   "luuY": "Thường đặt ở đường trong khu dân cư, gần trường học",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "o-to-tai",
+    "gachCheo": true
+   }
+  },
+  {
+   "ma": "P.110a",
+   "nhom": "P",
+   "ten": "Cấm xe đạp",
+   "nhanBiet": "Hình xe đạp màu đen, gạch chéo đỏ",
+   "yNghia": "Cấm xe đạp đi vào",
+   "luuY": "Được dắt xe đạp đi bộ qua đoạn đường này",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "xe-dap",
+    "gachCheo": true
+   }
+  },
+  {
+   "ma": "P.111a",
+   "nhom": "P",
+   "ten": "Cấm xe gắn máy",
+   "nhanBiet": "Hình xe gắn máy màu đen, gạch chéo đỏ",
+   "yNghia": "Cấm xe gắn máy đi vào",
+   "luuY": "Biển không cấm xe đạp",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "xe-gan-may",
+    "gachCheo": true
+   }
+  },
+  {
+   "ma": "P.112",
+   "nhom": "P",
+   "ten": "Cấm người đi bộ",
+   "nhanBiet": "Hình người đi bộ màu đen, gạch chéo đỏ",
+   "yNghia": "Cấm người đi bộ qua lại",
+   "luuY": "Tìm lối đi khác, ví dụ cầu vượt hoặc vạch sang đường gần nhất",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "nguoi-di-bo",
+    "gachCheo": true
+   }
+  },
+  {
+   "ma": "P.113",
+   "nhom": "P",
+   "ten": "Cấm xe người kéo, đẩy",
+   "nhanBiet": "Hình người kéo xe, gạch chéo đỏ",
+   "yNghia": "Cấm xe thô sơ do người kéo, đẩy đi vào",
+   "luuY": "Không được kéo, đẩy xe hàng qua đoạn đường này",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "xe-day",
+    "gachCheo": true
+   }
+  },
+  {
+   "ma": "P.115",
+   "nhom": "P",
+   "ten": "Hạn chế trọng tải toàn bộ xe",
+   "nhanBiet": "Tròn, viền đỏ, ghi số tấn (ví dụ 10t)",
+   "yNghia": "Cấm xe có khối lượng toàn bộ vượt quá số ghi trên biển",
+   "luuY": "Thường đặt trước cầu yếu",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "so",
+    "so": "10t"
+   }
+  },
+  {
+   "ma": "P.117",
+   "nhom": "P",
+   "ten": "Hạn chế chiều cao",
+   "nhanBiet": "Tròn, viền đỏ, hai mũi tên đối nhau và số mét",
+   "yNghia": "Cấm xe (kể cả hàng chở trên xe) cao quá số ghi trên biển",
+   "luuY": "Đặt trước gầm cầu, hầm thấp",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "chieu-cao",
+    "so": "3.5m"
+   }
+  },
+  {
+   "ma": "P.121",
+   "nhom": "P",
+   "ten": "Cự ly tối thiểu giữa hai xe",
+   "nhanBiet": "Tròn, viền đỏ, hai xe và số mét",
+   "yNghia": "Các xe phải đi cách nhau không nhỏ hơn số mét ghi trên biển",
+   "luuY": "Giữ khoảng cách để kịp phanh khi xe trước dừng đột ngột",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "cu-ly",
+    "so": "50m"
+   }
+  },
+  {
+   "ma": "P.123a",
+   "nhom": "P",
+   "ten": "Cấm rẽ trái",
+   "nhanBiet": "Mũi tên rẽ trái, gạch chéo đỏ",
+   "yNghia": "Cấm rẽ trái tại nơi giao nhau",
+   "luuY": "Biển cấm rẽ trái không cấm quay đầu xe",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "re-trai",
+    "gachCheo": true
+   }
+  },
+  {
+   "ma": "P.123b",
+   "nhom": "P",
+   "ten": "Cấm rẽ phải",
+   "nhanBiet": "Mũi tên rẽ phải, gạch chéo đỏ",
+   "yNghia": "Cấm rẽ phải tại nơi giao nhau",
+   "luuY": "Chỉ đi theo các hướng còn lại",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "re-phai",
+    "gachCheo": true
+   }
+  },
+  {
+   "ma": "P.124a",
+   "nhom": "P",
+   "ten": "Cấm quay đầu xe",
+   "nhanBiet": "Mũi tên hình chữ U, gạch chéo đỏ",
+   "yNghia": "Cấm quay đầu xe theo hướng mũi tên",
+   "luuY": "Muốn vừa cấm rẽ trái vừa cấm quay đầu thì dùng biển P.124c",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "quay-dau",
+    "gachCheo": true
+   }
+  },
+  {
+   "ma": "P.124c",
+   "nhom": "P",
+   "ten": "Cấm rẽ trái và quay đầu xe",
+   "nhanBiet": "Mũi tên rẽ trái và quay đầu, gạch chéo đỏ",
+   "yNghia": "Cấm rẽ trái và cấm quay đầu xe",
+   "luuY": "Muốn sang hướng khác phải đi tiếp tới nơi được phép",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "re-trai-quay-dau",
+    "gachCheo": true
+   }
+  },
+  {
+   "ma": "P.125",
+   "nhom": "P",
+   "ten": "Cấm vượt",
+   "nhanBiet": "Hai ô tô đặt cạnh nhau, một chiếc màu đỏ",
+   "yNghia": "Cấm các xe cơ giới vượt nhau",
+   "luuY": "Áp dụng cho cả xe gắn máy vì đây là xe cơ giới",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "cam-vuot"
+   }
+  },
+  {
+   "ma": "P.127",
+   "nhom": "P",
+   "ten": "Tốc độ tối đa cho phép",
+   "nhanBiet": "Con số tốc độ (ví dụ 40) trong vòng tròn viền đỏ",
+   "yNghia": "Xe cơ giới không được chạy nhanh hơn con số ghi trên biển (km/h)",
+   "luuY": "Đây là tốc độ cao nhất, không phải tốc độ nên chạy. Trời mưa phải đi chậm hơn",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "so",
+    "so": "40"
+   }
+  },
+  {
+   "ma": "P.128",
+   "nhom": "P",
+   "ten": "Cấm sử dụng còi",
+   "nhanBiet": "Hình chiếc còi, gạch chéo đỏ",
+   "yNghia": "Cấm các xe bóp còi",
+   "luuY": "Thường đặt gần bệnh viện, trường học",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "coi",
+    "gachCheo": true
+   }
+  },
+  {
+   "ma": "P.129",
+   "nhom": "P",
+   "ten": "Kiểm tra",
+   "nhanBiet": "Tròn, viền đỏ, chữ \"KIỂM TRA\"",
+   "yNghia": "Nơi đặt trạm kiểm tra; các xe phải dừng lại để làm thủ tục kiểm tra",
+   "luuY": "Dừng lại và làm theo hướng dẫn của người kiểm tra",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "chu",
+    "chu": "KIỂM TRA"
+   }
+  },
+  {
+   "ma": "P.130",
+   "nhom": "P",
+   "ten": "Cấm dừng xe và đỗ xe",
+   "nhanBiet": "Tròn, nền xanh, viền đỏ, hai gạch chéo đỏ hình chữ X",
+   "yNghia": "Cấm dừng xe và cấm đỗ xe ở phía đường đặt biển",
+   "luuY": "Không dừng xe ở đây để đón, trả bạn",
+   "hinh": {
+    "kieu": "cam-dung-do",
+    "x": true
+   }
+  },
+  {
+   "ma": "P.131a",
+   "nhom": "P",
+   "ten": "Cấm đỗ xe",
+   "nhanBiet": "Tròn, nền xanh, viền đỏ, một gạch chéo đỏ",
+   "yNghia": "Cấm đỗ xe, trừ xe ưu tiên",
+   "luuY": "Vẫn được dừng xe chốc lát. Đỗ là để xe lâu hơn",
+   "hinh": {
+    "kieu": "cam-dung-do",
+    "x": false
+   }
+  },
+  {
+   "ma": "P.132",
+   "nhom": "P",
+   "ten": "Nhường đường cho xe cơ giới đi ngược chiều qua đường hẹp",
+   "nhanBiet": "Tròn, viền đỏ, mũi tên đỏ và mũi tên đen ngược nhau",
+   "yNghia": "Xe đi theo chiều mũi tên đỏ phải nhường đường cho xe đi ngược chiều qua đoạn đường hẹp",
+   "luuY": "Đi về bên phải, dừng chờ xe ngược chiều qua hết",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "duong-hep"
+   }
+  },
+  {
+   "ma": "DP.133",
+   "nhom": "P",
+   "ten": "Hết cấm vượt",
+   "nhanBiet": "Tròn, nền trắng, hình hai xe màu xám và vạch chéo đen",
+   "yNghia": "Hết đoạn đường cấm vượt",
+   "luuY": "Vẫn chỉ được vượt khi bảo đảm an toàn",
+   "hinh": {
+    "kieu": "het",
+    "kyHieu": "cam-vuot"
+   }
+  },
+  {
+   "ma": "DP.134",
+   "nhom": "P",
+   "ten": "Hết tốc độ tối đa cho phép",
+   "nhanBiet": "Tròn, nền trắng, số tốc độ màu xám và vạch chéo đen",
+   "yNghia": "Hết đoạn đường hạn chế tốc độ tối đa ghi trên biển",
+   "luuY": "Sau biển này áp dụng tốc độ theo quy định chung của loại đường",
+   "hinh": {
+    "kieu": "het",
+    "kyHieu": "so",
+    "so": "40"
+   }
+  },
+  {
+   "ma": "DP.135",
+   "nhom": "P",
+   "ten": "Hết tất cả các lệnh cấm",
+   "nhanBiet": "Tròn, nền trắng, có các vạch chéo màu đen",
+   "yNghia": "Báo hết đoạn đường có các lệnh cấm đặt trước đó",
+   "luuY": "Đây là biển hết cấm, không phải biển cấm",
+   "hinh": {
+    "kieu": "het-cam"
+   }
+  },
+  {
+   "ma": "P.136",
+   "nhom": "P",
+   "ten": "Cấm đi thẳng",
+   "nhanBiet": "Mũi tên đi thẳng, gạch chéo đỏ",
+   "yNghia": "Cấm các xe đi thẳng ở nơi giao nhau",
+   "luuY": "Phải rẽ trái hoặc rẽ phải theo hướng cho phép",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "thang",
+    "gachCheo": true
+   }
+  },
+  {
+   "ma": "P.137",
+   "nhom": "P",
+   "ten": "Cấm rẽ trái, rẽ phải",
+   "nhanBiet": "Mũi tên rẽ trái và rẽ phải, gạch chéo đỏ",
+   "yNghia": "Cấm các xe rẽ trái và rẽ phải ở nơi giao nhau",
+   "luuY": "Chỉ được đi thẳng",
+   "hinh": {
+    "kieu": "cam",
+    "kyHieu": "re-hai-ben",
+    "gachCheo": true
+   }
+  },
+  {
+   "ma": "W.201a",
+   "nhom": "W",
+   "ten": "Chỗ ngoặt nguy hiểm vòng bên trái",
+   "nhanBiet": "Mũi tên cong sang trái",
+   "yNghia": "Phía trước có khúc cua nguy hiểm vòng bên trái",
+   "luuY": "Giảm tốc trước khi vào cua, đi sát bên phải, không vượt xe",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "cua-trai"
+   }
+  },
+  {
+   "ma": "W.201b",
+   "nhom": "W",
+   "ten": "Chỗ ngoặt nguy hiểm vòng bên phải",
+   "nhanBiet": "Mũi tên cong sang phải",
+   "yNghia": "Phía trước có khúc cua nguy hiểm vòng bên phải",
+   "luuY": "Giảm tốc trước khi vào cua, đi sát bên phải, không vượt xe",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "cua-phai"
+   }
+  },
+  {
+   "ma": "W.202a",
+   "nhom": "W",
+   "ten": "Nhiều chỗ ngoặt nguy hiểm liên tiếp",
+   "nhanBiet": "Hình đường gấp khúc",
+   "yNghia": "Phía trước có nhiều chỗ ngoặt nguy hiểm liên tiếp",
+   "luuY": "Giảm tốc độ, đi đúng phần đường, không vượt",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "nhieu-cua"
+   }
+  },
+  {
+   "ma": "W.203a",
+   "nhom": "W",
+   "ten": "Đường bị thu hẹp",
+   "nhanBiet": "Hình hai mép đường hẹp lại",
+   "yNghia": "Phía trước đường bị hẹp lại",
+   "luuY": "Giảm tốc độ, nhường đường cho xe ngược chiều",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "thu-hep"
+   }
+  },
+  {
+   "ma": "W.204",
+   "nhom": "W",
+   "ten": "Đường hai chiều",
+   "nhanBiet": "Hai mũi tên ngược chiều nhau",
+   "yNghia": "Phía trước là đoạn đường hai chiều (thường sau đoạn đường một chiều)",
+   "luuY": "Đi sát bên phải, chú ý xe đi ngược chiều",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "hai-chieu"
+   }
+  },
+  {
+   "ma": "W.205",
+   "nhom": "W",
+   "ten": "Đường giao nhau",
+   "nhanBiet": "Hình hai đường cắt nhau (ngã ba, ngã tư)",
+   "yNghia": "Phía trước là nơi giao nhau của các đường ngang cấp, không đường nào được ưu tiên",
+   "luuY": "Giảm tốc, quan sát và nhường đường theo quy tắc",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "nga-tu"
+   }
+  },
+  {
+   "ma": "W.206",
+   "nhom": "W",
+   "ten": "Giao nhau chạy theo vòng xuyến",
+   "nhanBiet": "Ba mũi tên chạy vòng tròn",
+   "yNghia": "Phía trước có nơi giao nhau đi theo vòng xuyến",
+   "luuY": "Giảm tốc độ, nhường đường cho xe đến từ bên trái",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "vong-xuyen"
+   }
+  },
+  {
+   "ma": "W.207",
+   "nhom": "W",
+   "ten": "Giao nhau với đường không ưu tiên (đường nhánh)",
+   "nhanBiet": "Một đường nét đậm (đường chính) và đường nét mảnh (đường nhánh)",
+   "yNghia": "Em đang đi trên đường ưu tiên, sắp gặp đường nhánh",
+   "luuY": "Vẫn phải quan sát xe từ đường nhánh đi ra",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "duong-nhanh"
+   }
+  },
+  {
+   "ma": "W.208",
+   "nhom": "W",
+   "ten": "Giao nhau với đường ưu tiên (đường chính)",
+   "nhanBiet": "Tam giác ngược (đỉnh quay xuống), viền đỏ, nền vàng",
+   "yNghia": "Em đang đi trên đường nhánh, sắp nhập vào đường chính",
+   "luuY": "Phải nhường đường cho xe trên đường chính",
+   "hinh": {
+    "kieu": "tam-giac-nguoc"
+   }
+  },
+  {
+   "ma": "W.209",
+   "nhom": "W",
+   "ten": "Giao nhau có tín hiệu đèn",
+   "nhanBiet": "Hình ba đèn đỏ, vàng, xanh",
+   "yNghia": "Phía trước là ngã ba, ngã tư có đèn tín hiệu",
+   "luuY": "Chuẩn bị dừng nếu đèn chuyển vàng hoặc đỏ",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "den"
+   }
+  },
+  {
+   "ma": "W.210",
+   "nhom": "W",
+   "ten": "Giao nhau với đường sắt có rào chắn",
+   "nhanBiet": "Hình hàng rào chắn",
+   "yNghia": "Phía trước có đường ngang đường sắt có rào chắn",
+   "luuY": "Dừng khi chuông reo, đèn đỏ nháy hoặc rào đang hạ",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "rao-chan"
+   }
+  },
+  {
+   "ma": "W.211",
+   "nhom": "W",
+   "ten": "Giao nhau với đường sắt không có rào chắn",
+   "nhanBiet": "Hình đầu tàu hỏa",
+   "yNghia": "Phía trước có đường ngang đường sắt không có rào chắn và không có người gác",
+   "luuY": "Dừng lại, nhìn và nghe hai phía, chỉ qua khi chắc chắn không có tàu",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "tau-hoa"
+   }
+  },
+  {
+   "ma": "W.212",
+   "nhom": "W",
+   "ten": "Cầu hẹp",
+   "nhanBiet": "Hình hai thành cầu hẹp lại",
+   "yNghia": "Phía trước là cầu hẹp",
+   "luuY": "Không vượt trên cầu hẹp; xe đến gần chỗ tránh hơn phải nhường đường",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "cau-hep"
+   }
+  },
+  {
+   "ma": "W.219",
+   "nhom": "W",
+   "ten": "Dốc xuống nguy hiểm",
+   "nhanBiet": "Hình dốc xuống và số phần trăm",
+   "yNghia": "Phía trước có đoạn dốc xuống nguy hiểm",
+   "luuY": "Giảm tốc độ trước khi xuống dốc, không thả trôi, không tắt máy",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "doc-xuong"
+   }
+  },
+  {
+   "ma": "W.220",
+   "nhom": "W",
+   "ten": "Dốc lên nguy hiểm",
+   "nhanBiet": "Hình dốc lên và số phần trăm",
+   "yNghia": "Phía trước có đoạn dốc lên nguy hiểm",
+   "luuY": "Không vượt ở đỉnh dốc vì tầm nhìn bị hạn chế",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "doc-len"
+   }
+  },
+  {
+   "ma": "W.221a",
+   "nhom": "W",
+   "ten": "Đường lồi lõm",
+   "nhanBiet": "Hình mặt đường lồi lõm",
+   "yNghia": "Phía trước mặt đường lồi lõm, xấu",
+   "luuY": "Giảm tốc độ, cầm lái chắc tay",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "loi-lom"
+   }
+  },
+  {
+   "ma": "W.221b",
+   "nhom": "W",
+   "ten": "Đường có gồ giảm tốc",
+   "nhanBiet": "Hình mặt đường nhô lên",
+   "yNghia": "Phía trước có gồ giảm tốc",
+   "luuY": "Giảm tốc để không bị xóc, mất lái",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "go"
+   }
+  },
+  {
+   "ma": "W.222a",
+   "nhom": "W",
+   "ten": "Đường trơn",
+   "nhanBiet": "Hình ô tô trượt, vệt bánh xe ngoằn ngoèo",
+   "yNghia": "Mặt đường có thể trơn, nhất là khi mưa",
+   "luuY": "Đi chậm, tránh phanh gấp và đánh lái gấp",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "duong-tron"
+   }
+  },
+  {
+   "ma": "W.224",
+   "nhom": "W",
+   "ten": "Đường người đi bộ cắt ngang",
+   "nhanBiet": "Hình người đi bộ trên vạch kẻ đường",
+   "yNghia": "Phía trước có chỗ người đi bộ sang đường",
+   "luuY": "Người lái xe giảm tốc và nhường đường cho người đi bộ",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "nguoi-di-bo"
+   }
+  },
+  {
+   "ma": "W.225",
+   "nhom": "W",
+   "ten": "Trẻ em",
+   "nhanBiet": "Hình trẻ em đang đi, chạy",
+   "yNghia": "Phía trước là nơi trẻ em hay qua lại hoặc tụ tập, như trường học, nhà trẻ",
+   "luuY": "Đi chậm, chú ý các bạn nhỏ chạy ra đường bất ngờ",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "tre-em"
+   }
+  },
+  {
+   "ma": "W.226",
+   "nhom": "W",
+   "ten": "Đường người đi xe đạp cắt ngang",
+   "nhanBiet": "Hình xe đạp",
+   "yNghia": "Phía trước có xe đạp thường xuyên cắt ngang hoặc từ đường nhánh đi ra",
+   "luuY": "Quan sát kỹ khi đến gần",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "xe-dap"
+   }
+  },
+  {
+   "ma": "W.227",
+   "nhom": "W",
+   "ten": "Công trường",
+   "nhanBiet": "Hình người đang làm việc với xẻng",
+   "yNghia": "Phía trước có công trường, có người và máy đang làm việc trên đường",
+   "luuY": "Đi chậm, đi đúng lối được hướng dẫn",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "cong-truong"
+   }
+  },
+  {
+   "ma": "W.228a",
+   "nhom": "W",
+   "ten": "Đá lở",
+   "nhanBiet": "Hình đá rơi từ vách núi",
+   "yNghia": "Phía trước có thể có đá lở",
+   "luuY": "Không dừng, đỗ xe dưới vách núi; chú ý đá trên đường",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "da-lo"
+   }
+  },
+  {
+   "ma": "W.230",
+   "nhom": "W",
+   "ten": "Gia súc",
+   "nhanBiet": "Hình con bò",
+   "yNghia": "Phía trước có thể có gia súc đi qua hoặc thả rông",
+   "luuY": "Giảm tốc độ, không bóp còi dọa gia súc",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "gia-suc"
+   }
+  },
+  {
+   "ma": "W.233",
+   "nhom": "W",
+   "ten": "Nguy hiểm khác",
+   "nhanBiet": "Dấu chấm than màu đen",
+   "yNghia": "Phía trước có nguy hiểm mà không có biển riêng để báo",
+   "luuY": "Giảm tốc độ, quan sát kỹ",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "cham-than"
+   }
+  },
+  {
+   "ma": "W.235",
+   "nhom": "W",
+   "ten": "Đường đôi",
+   "nhanBiet": "Hai làn đường có dải phân cách ở giữa",
+   "yNghia": "Phía trước bắt đầu đoạn đường đôi có dải phân cách",
+   "luuY": "Đi đúng phần đường bên phải dải phân cách",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "duong-doi"
+   }
+  },
+  {
+   "ma": "W.240",
+   "nhom": "W",
+   "ten": "Đường hầm",
+   "nhanBiet": "Hình cửa hầm",
+   "yNghia": "Phía trước có đường hầm",
+   "luuY": "Bật đèn chiếu gần, không dừng, đỗ, quay đầu, lùi xe trong hầm",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "ham"
+   }
+  },
+  {
+   "ma": "W.241",
+   "nhom": "W",
+   "ten": "Ùn tắc giao thông",
+   "nhanBiet": "Hình nhiều xe nối đuôi nhau",
+   "yNghia": "Phía trước thường xảy ra ùn tắc",
+   "luuY": "Giảm tốc độ, giữ khoảng cách, không chen lấn",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "un-tac"
+   }
+  },
+  {
+   "ma": "W.244",
+   "nhom": "W",
+   "ten": "Đoạn đường hay xảy ra tai nạn",
+   "nhanBiet": "Hình hai xe va chạm",
+   "yNghia": "Phía trước là đoạn đường hay xảy ra tai nạn",
+   "luuY": "Giảm tốc độ, tập trung quan sát",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "tai-nan"
+   }
+  },
+  {
+   "ma": "W.245a",
+   "nhom": "W",
+   "ten": "Đi chậm",
+   "nhanBiet": "Tam giác có chữ ĐI CHẬM",
+   "yNghia": "Nhắc giảm tốc độ trước đoạn đường cần đi chậm",
+   "luuY": "Giảm tốc ngay khi thấy biển",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "chu",
+    "chu": "ĐI CHẬM"
+   }
+  },
+  {
+   "ma": "W.246a",
+   "nhom": "W",
+   "ten": "Chú ý chướng ngại vật",
+   "nhanBiet": "Hình chướng ngại vật trên đường và mũi tên vòng tránh",
+   "yNghia": "Phía trước có chướng ngại vật, phải đi vòng tránh",
+   "luuY": "Giảm tốc độ, đi theo hướng mũi tên",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "chuong-ngai"
+   }
+  },
+  {
+   "ma": "W.247",
+   "nhom": "W",
+   "ten": "Chú ý xe đỗ",
+   "nhanBiet": "Hình xe ô tô đỗ trên đường",
+   "yNghia": "Phía trước có xe đang đỗ chiếm một phần đường (thường do gặp sự cố)",
+   "luuY": "Giảm tốc độ, quan sát rồi mới đi vòng qua",
+   "hinh": {
+    "kieu": "nguy-hiem",
+    "kyHieu": "xe-do"
+   }
+  },
+  {
+   "ma": "R.122",
+   "nhom": "R",
+   "ten": "Dừng lại",
+   "nhanBiet": "Hình tám cạnh, nền đỏ, chữ \"STOP\" màu trắng",
+   "yNghia": "Các xe phải dừng lại trước vạch dừng, quan sát an toàn rồi mới được đi tiếp",
+   "luuY": "Kể cả khi đường vắng vẫn phải dừng hẳn lại",
+   "hinh": {
+    "kieu": "dung-lai"
+   }
+  },
+  {
+   "ma": "R.301a",
+   "nhom": "R",
+   "ten": "Hướng đi phải theo (đi thẳng)",
+   "nhanBiet": "Tròn, nền xanh, mũi tên trắng đi thẳng",
+   "yNghia": "Các xe chỉ được đi thẳng",
+   "luuY": "Nhóm biển R.301(a–h) chỉ hướng bắt buộc: đi thẳng, rẽ trái, rẽ phải hoặc kết hợp",
+   "hinh": {
+    "kieu": "hieu-lenh",
+    "kyHieu": "thang"
+   }
+  },
+  {
+   "ma": "R.302a",
+   "nhom": "R",
+   "ten": "Hướng phải đi vòng chướng ngại vật",
+   "nhanBiet": "Tròn, nền xanh, mũi tên trắng chéo xuống",
+   "yNghia": "Các xe phải đi vòng sang phía mũi tên chỉ để tránh chướng ngại vật hoặc dải phân cách",
+   "luuY": "Thường đặt ở đầu dải phân cách, đảo giao thông",
+   "hinh": {
+    "kieu": "hieu-lenh"
+   }
+  },
+  {
+   "ma": "R.303",
+   "nhom": "R",
+   "ten": "Nơi giao nhau chạy theo vòng xuyến",
+   "nhanBiet": "Tròn, nền xanh, ba mũi tên trắng chạy vòng",
+   "yNghia": "Các xe phải chạy vòng theo đảo giao thông theo chiều mũi tên",
+   "luuY": "Khi vào vòng xuyến phải nhường đường cho xe đến từ bên trái",
+   "hinh": {
+    "kieu": "hieu-lenh",
+    "kyHieu": "vong-xuyen"
+   }
+  },
+  {
+   "ma": "R.304",
+   "nhom": "R",
+   "ten": "Đường dành cho xe thô sơ",
+   "nhanBiet": "Tròn, nền xanh, hình xe đạp màu trắng",
+   "yNghia": "Đường dành riêng cho xe thô sơ (xe đạp, xích lô…); xe cơ giới không được đi vào",
+   "luuY": "Học sinh đi xe đạp nên đi trên phần đường này",
+   "hinh": {
+    "kieu": "hieu-lenh",
+    "kyHieu": "xe-dap"
+   }
+  },
+  {
+   "ma": "R.305",
+   "nhom": "R",
+   "ten": "Đường dành cho người đi bộ",
+   "nhanBiet": "Tròn, nền xanh, hình người đi bộ màu trắng",
+   "yNghia": "Đường dành riêng cho người đi bộ; các loại xe không được đi vào",
+   "luuY": "Xe đạp, xe máy phải dắt bộ nếu muốn đi qua",
+   "hinh": {
+    "kieu": "hieu-lenh",
+    "kyHieu": "nguoi-di-bo"
+   }
+  },
+  {
+   "ma": "R.306",
+   "nhom": "R",
+   "ten": "Tốc độ tối thiểu cho phép",
+   "nhanBiet": "Tròn, nền xanh, số tốc độ màu trắng",
+   "yNghia": "Các xe phải chạy với tốc độ không thấp hơn số ghi trên biển",
+   "luuY": "Xe không đạt tốc độ này không được đi vào đường",
+   "hinh": {
+    "kieu": "hieu-lenh",
+    "kyHieu": "so",
+    "so": "30"
+   }
+  },
+  {
+   "ma": "R.307",
+   "nhom": "R",
+   "ten": "Hết tốc độ tối thiểu",
+   "nhanBiet": "Tròn, nền xanh, số tốc độ và vạch chéo đỏ",
+   "yNghia": "Hết đoạn đường bắt buộc chạy tốc độ tối thiểu",
+   "luuY": "Sau biển này không còn bắt buộc chạy tốc độ tối thiểu, nhưng vẫn không vượt tốc độ tối đa",
+   "hinh": {
+    "kieu": "het-hieu-lenh",
+    "kyHieu": "so",
+    "so": "30"
+   }
+  },
+  {
+   "ma": "R.309",
+   "nhom": "R",
+   "ten": "Ấn còi",
+   "nhanBiet": "Tròn, nền xanh, hình chiếc còi màu trắng",
+   "yNghia": "Các xe phải bóp còi báo hiệu (thường ở đường đèo, khúc cua bị che khuất)",
+   "luuY": "Không áp dụng trong thời gian cấm dùng còi ban đêm ở khu dân cư",
+   "hinh": {
+    "kieu": "hieu-lenh",
+    "kyHieu": "coi"
+   }
+  },
+  {
+   "ma": "R.403a",
+   "nhom": "R",
+   "ten": "Đường dành cho xe ô tô",
+   "nhanBiet": "Tròn, nền xanh, hình xe ô tô màu trắng",
+   "yNghia": "Đường dành riêng cho xe ô tô; các phương tiện khác không được đi vào",
+   "luuY": "Xe máy, xe đạp không được đi vào đường này",
+   "hinh": {
+    "kieu": "hieu-lenh",
+    "kyHieu": "o-to"
+   }
+  },
+  {
+   "ma": "R.403e",
+   "nhom": "R",
+   "ten": "Đường dành cho xe máy",
+   "nhanBiet": "Tròn, nền xanh, hình xe máy màu trắng",
+   "yNghia": "Đường dành riêng cho xe máy",
+   "luuY": "Xe ô tô, xe đạp không được đi vào đường dành riêng cho xe máy",
+   "hinh": {
+    "kieu": "hieu-lenh",
+    "kyHieu": "xe-may"
+   }
+  },
+  {
+   "ma": "R.411",
+   "nhom": "R",
+   "ten": "Hướng đi trên mỗi làn đường phải theo",
+   "nhanBiet": "Hình chữ nhật nền xanh, mũi tên trắng cho từng làn",
+   "yNghia": "Xe trên làn nào phải đi theo hướng mũi tên của làn đó",
+   "luuY": "Muốn rẽ phải chuyển làn từ trước, không chuyển làn sát nơi giao nhau",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "lan-huong"
+   }
+  },
+  {
+   "ma": "R.412d",
+   "nhom": "R",
+   "ten": "Làn đường dành cho xe máy",
+   "nhanBiet": "Hình chữ nhật nền xanh, hình xe máy và vạch làn",
+   "yNghia": "Làn đường dành riêng cho xe máy",
+   "luuY": "Xe máy phải đi đúng làn này khi có biển",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "xe-may"
+   }
+  },
+  {
+   "ma": "R.412e",
+   "nhom": "R",
+   "ten": "Làn đường dành cho xe buýt",
+   "nhanBiet": "Hình chữ nhật nền xanh, chữ \"BUS\"",
+   "yNghia": "Làn đường dành riêng cho xe buýt",
+   "luuY": "Các xe khác không được đi vào, dừng, đỗ trên làn này",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "chu",
+    "chu": "BUS"
+   }
+  },
+  {
+   "ma": "R.412h",
+   "nhom": "R",
+   "ten": "Làn đường dành cho xe đạp",
+   "nhanBiet": "Hình chữ nhật nền xanh, hình xe đạp",
+   "yNghia": "Làn đường dành riêng cho xe đạp",
+   "luuY": "Học sinh đi xe đạp nên đi trên làn này",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "xe-dap"
+   }
+  },
+  {
+   "ma": "R.420",
+   "nhom": "R",
+   "ten": "Bắt đầu khu đông dân cư",
+   "nhanBiet": "Hình chữ nhật, hình các ngôi nhà",
+   "yNghia": "Bắt đầu khu đông dân cư; áp dụng tốc độ và quy định của khu đông dân cư",
+   "luuY": "Không bóp còi từ 22 giờ đến 05 giờ trong khu đông dân cư",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "nha"
+   }
+  },
+  {
+   "ma": "R.421",
+   "nhom": "R",
+   "ten": "Hết khu đông dân cư",
+   "nhanBiet": "Hình chữ nhật, hình các ngôi nhà có vạch chéo",
+   "yNghia": "Hết khu đông dân cư",
+   "luuY": "Hết khu đông dân cư không có nghĩa là được chạy quá tốc độ; vẫn theo biển hạn chế tốc độ nếu có",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "nha",
+    "gachCheo": true
+   }
+  },
+  {
+   "ma": "I.401",
+   "nhom": "I",
+   "ten": "Bắt đầu đường ưu tiên",
+   "nhanBiet": "Hình vuông xoay (hình thoi), nền vàng, viền trắng",
+   "yNghia": "Bắt đầu đoạn đường ưu tiên; xe trên đường này được đi trước ở nơi giao nhau",
+   "luuY": "Xe từ đường nhánh đi vào phải nhường đường",
+   "hinh": {
+    "kieu": "uu-tien"
+   }
+  },
+  {
+   "ma": "I.402",
+   "nhom": "I",
+   "ten": "Hết đoạn đường ưu tiên",
+   "nhanBiet": "Hình thoi nền vàng có vạch chéo đen",
+   "yNghia": "Hết đoạn đường ưu tiên",
+   "luuY": "Từ đây nhường đường theo quy tắc chung",
+   "hinh": {
+    "kieu": "uu-tien",
+    "gachCheo": true
+   }
+  },
+  {
+   "ma": "I.405a",
+   "nhom": "I",
+   "ten": "Đường cụt",
+   "nhanBiet": "Hình vuông nền xanh, chữ T: vạch trắng có đầu đỏ",
+   "yNghia": "Phía trước là đường cụt, không đi tiếp được",
+   "luuY": "Không nên đi vào nếu không có việc ở đường này",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "duong-cut"
+   }
+  },
+  {
+   "ma": "I.406",
+   "nhom": "I",
+   "ten": "Được ưu tiên qua đường hẹp",
+   "nhanBiet": "Hình vuông nền xanh, mũi tên trắng và mũi tên đỏ ngược nhau",
+   "yNghia": "Xe đi theo mũi tên trắng được đi trước qua đoạn đường hẹp",
+   "luuY": "Vẫn phải quan sát, giảm tốc độ",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "duong-hep"
+   }
+  },
+  {
+   "ma": "I.407a",
+   "nhom": "I",
+   "ten": "Đường một chiều",
+   "nhanBiet": "Hình vuông nền xanh, mũi tên trắng",
+   "yNghia": "Đường chỉ cho đi một chiều theo mũi tên",
+   "luuY": "Không được đi ngược chiều, kể cả xe đạp",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "thang"
+   }
+  },
+  {
+   "ma": "I.408",
+   "nhom": "I",
+   "ten": "Nơi đỗ xe",
+   "nhanBiet": "Hình vuông nền xanh, chữ \"P\" trắng",
+   "yNghia": "Nơi được phép đỗ xe",
+   "luuY": "Đỗ đúng vị trí, không lấn ra lòng đường",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "chu",
+    "chu": "P"
+   }
+  },
+  {
+   "ma": "I.409",
+   "nhom": "I",
+   "ten": "Chỗ quay xe",
+   "nhanBiet": "Hình vuông nền xanh, mũi tên quay đầu",
+   "yNghia": "Vị trí được phép quay đầu xe",
+   "luuY": "Quan sát kỹ xe phía sau và xe ngược chiều trước khi quay",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "quay-dau"
+   }
+  },
+  {
+   "ma": "I.423a",
+   "nhom": "I",
+   "ten": "Vị trí người đi bộ sang ngang",
+   "nhanBiet": "Hình vuông nền xanh, tam giác trắng có hình người đi bộ trên vạch",
+   "yNghia": "Chỉ dẫn vị trí dành cho người đi bộ qua đường",
+   "luuY": "Người đi bộ nên qua đường ở đây; xe phải nhường đường cho người đi bộ",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "nguoi-qua-duong"
+   }
+  },
+  {
+   "ma": "I.424a",
+   "nhom": "I",
+   "ten": "Cầu vượt qua đường cho người đi bộ",
+   "nhanBiet": "Hình vuông nền xanh, hình người đi trên cầu",
+   "yNghia": "Chỉ dẫn cầu vượt dành cho người đi bộ",
+   "luuY": "Dùng cầu vượt thay vì băng qua đường đông xe",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "cau-vuot"
+   }
+  },
+  {
+   "ma": "I.424c",
+   "nhom": "I",
+   "ten": "Hầm chui qua đường cho người đi bộ",
+   "nhanBiet": "Hình vuông nền xanh, hình người đi trong hầm",
+   "yNghia": "Chỉ dẫn hầm chui dành cho người đi bộ",
+   "luuY": "Dùng hầm chui để qua đường an toàn thay vì băng qua đường đông xe",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "ham-chui"
+   }
+  },
+  {
+   "ma": "I.425",
+   "nhom": "I",
+   "ten": "Bệnh viện",
+   "nhanBiet": "Hình vuông nền xanh, ô trắng có chữ thập đỏ",
+   "yNghia": "Chỉ dẫn nơi có bệnh viện",
+   "luuY": "Giữ yên lặng, không bóp còi",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "benh-vien"
+   }
+  },
+  {
+   "ma": "I.426",
+   "nhom": "I",
+   "ten": "Trạm cấp cứu",
+   "nhanBiet": "Hình vuông nền xanh, ô trắng có chữ thập đỏ",
+   "yNghia": "Chỉ dẫn nơi có trạm cấp cứu",
+   "luuY": "Khi gặp tai nạn có thể đưa người bị nạn tới đây hoặc gọi 115",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "benh-vien"
+   }
+  },
+  {
+   "ma": "I.428",
+   "nhom": "I",
+   "ten": "Cửa hàng xăng dầu",
+   "nhanBiet": "Hình vuông nền xanh, hình cây xăng",
+   "yNghia": "Chỉ dẫn nơi có cửa hàng xăng dầu",
+   "luuY": "Tắt máy, không dùng điện thoại khi đổ xăng",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "xang"
+   }
+  },
+  {
+   "ma": "I.434a",
+   "nhom": "I",
+   "ten": "Bến xe buýt",
+   "nhanBiet": "Hình vuông nền xanh, hình xe buýt",
+   "yNghia": "Chỉ dẫn điểm dừng, đón trả khách của xe buýt",
+   "luuY": "Chờ xe trên vỉa hè, không đứng tràn xuống lòng đường",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "xe-buyt"
+   }
+  },
+  {
+   "ma": "I.436",
+   "nhom": "I",
+   "ten": "Trạm cảnh sát giao thông",
+   "nhanBiet": "Hình vuông nền xanh, hình mũ cảnh sát",
+   "yNghia": "Chỉ dẫn nơi có trạm cảnh sát giao thông",
+   "luuY": "Có thể tới đây báo tin tai nạn, xin trợ giúp",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "chu",
+    "chu": "CSGT"
+   }
+  },
+  {
+   "ma": "I.442",
+   "nhom": "I",
+   "ten": "Chợ",
+   "nhanBiet": "Hình vuông nền xanh, hình mái che chợ",
+   "yNghia": "Chỉ dẫn nơi có chợ, thường đông người qua lại",
+   "luuY": "Giảm tốc độ, chú ý người đi bộ",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "cho"
+   }
+  },
+  {
+   "ma": "I.446",
+   "nhom": "I",
+   "ten": "Nơi đỗ xe dành cho người khuyết tật",
+   "nhanBiet": "Hình vuông nền xanh, chữ \"P\" và hình xe lăn",
+   "yNghia": "Nơi đỗ xe dành riêng cho xe của người khuyết tật",
+   "luuY": "Không đỗ xe vào chỗ này nếu không phải xe của người khuyết tật",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "xe-lan"
+   }
+  },
+  {
+   "ma": "I.448",
+   "nhom": "I",
+   "ten": "Làn đường cứu nạn hay làn dừng xe khẩn cấp",
+   "nhanBiet": "Hình vuông nền xanh, hình xe đỗ ở làn bên phải",
+   "yNghia": "Chỉ dẫn làn dừng xe khẩn cấp; chỉ được dừng khi xe gặp sự cố",
+   "luuY": "Không chạy xe trên làn dừng khẩn cấp",
+   "hinh": {
+    "kieu": "chi-dan",
+    "kyHieu": "lan-khan-cap"
+   }
+  },
+  {
+   "ma": "S.501",
+   "nhom": "S",
+   "ten": "Phạm vi tác dụng của biển",
+   "nhanBiet": "Hình chữ nhật nền trắng, mũi tên hai đầu và số mét",
+   "yNghia": "Cho biết chiều dài đoạn đường mà biển chính phía trên có hiệu lực",
+   "luuY": "Ví dụ \"500 m\": biển chính áp dụng trong 500 mét tiếp theo",
+   "hinh": {
+    "kieu": "bien-phu",
+    "kyHieu": "pham-vi",
+    "chu": "500 m"
+   }
+  },
+  {
+   "ma": "S.502",
+   "nhom": "S",
+   "ten": "Khoảng cách đến đối tượng báo hiệu",
+   "nhanBiet": "Hình chữ nhật nền trắng, số mét",
+   "yNghia": "Cho biết khoảng cách từ biển đến nơi biển chính báo hiệu",
+   "luuY": "Ví dụ biển \"Trẻ em\" kèm \"100 m\": cách 100 m có trường học",
+   "hinh": {
+    "kieu": "bien-phu",
+    "kyHieu": "chu",
+    "chu": "100 m"
+   }
+  },
+  {
+   "ma": "S.503a",
+   "nhom": "S",
+   "ten": "Hướng tác dụng của biển",
+   "nhanBiet": "Hình chữ nhật nền trắng, mũi tên",
+   "yNghia": "Cho biết hướng mà biển chính có hiệu lực (sang trái, sang phải…)",
+   "luuY": "Đặt dưới biển cấm đỗ, cấm dừng để chỉ phạm vi hai bên",
+   "hinh": {
+    "kieu": "bien-phu",
+    "kyHieu": "mui-ten"
+   }
+  },
+  {
+   "ma": "S.504",
+   "nhom": "S",
+   "ten": "Làn đường",
+   "nhanBiet": "Hình chữ nhật nền trắng, vạch làn và mũi tên",
+   "yNghia": "Cho biết biển chính chỉ áp dụng cho làn đường được chỉ",
+   "luuY": "Xe ở làn khác không phải theo lệnh của biển chính",
+   "hinh": {
+    "kieu": "bien-phu",
+    "kyHieu": "lan"
+   }
+  },
+  {
+   "ma": "S.505a",
+   "nhom": "S",
+   "ten": "Loại xe",
+   "nhanBiet": "Hình chữ nhật nền trắng, hình loại xe",
+   "yNghia": "Cho biết biển chính chỉ áp dụng cho loại xe vẽ trên biển phụ",
+   "luuY": "Ví dụ biển cấm đỗ kèm hình xe tải: chỉ cấm xe tải đỗ",
+   "hinh": {
+    "kieu": "bien-phu",
+    "kyHieu": "o-to-tai"
+   }
+  },
+  {
+   "ma": "S.506a",
+   "nhom": "S",
+   "ten": "Hướng đường ưu tiên",
+   "nhanBiet": "Hình chữ nhật nền trắng, đường đậm là đường ưu tiên",
+   "yNghia": "Cho biết hướng của đường ưu tiên ở nơi giao nhau",
+   "luuY": "Xe trên đường vẽ nét mảnh phải nhường đường",
+   "hinh": {
+    "kieu": "bien-phu",
+    "kyHieu": "huong-uu-tien"
+   }
+  },
+  {
+   "ma": "S.507",
+   "nhom": "S",
+   "ten": "Hướng rẽ",
+   "nhanBiet": "Hình chữ nhật, nền xanh, nhiều mũi tên trắng",
+   "yNghia": "Báo chỗ ngoặt nguy hiểm, chỉ hướng rẽ của đường (đặt ở lưng đường cong)",
+   "luuY": "Giảm tốc độ, rẽ theo hướng mũi tên",
+   "hinh": {
+    "kieu": "bien-phu",
+    "kyHieu": "huong-re"
+   }
+  },
+  {
+   "ma": "S.508a",
+   "nhom": "S",
+   "ten": "Biểu thị thời gian",
+   "nhanBiet": "Hình chữ nhật nền trắng, ghi giờ (ví dụ 6h–8h)",
+   "yNghia": "Cho biết thời gian trong ngày biển chính có hiệu lực",
+   "luuY": "Ngoài giờ ghi trên biển phụ thì biển chính không áp dụng",
+   "hinh": {
+    "kieu": "bien-phu",
+    "kyHieu": "chu",
+    "chu": "6h - 8h"
+   }
+  },
+  {
+   "ma": "S.509a",
+   "nhom": "S",
+   "ten": "Thuyết minh biển chính",
+   "nhanBiet": "Hình chữ nhật nền trắng, dòng chữ giải thích",
+   "yNghia": "Giải thích thêm ý nghĩa của biển chính",
+   "luuY": "Đọc kỹ chữ trên biển phụ để biết lệnh cụ thể, ví dụ \"Trừ xe buýt\" nghĩa là xe buýt không phải theo biển chính",
+   "hinh": {
+    "kieu": "bien-phu",
+    "kyHieu": "chu",
+    "chu": "Trừ xe buýt"
+   }
+  }
+ ]
+}

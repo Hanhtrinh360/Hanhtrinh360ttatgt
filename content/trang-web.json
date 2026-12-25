@@ -1,0 +1,17 @@
+{
+ "tenDuAn": "HÀNH TRÌNH",
+ "huyHieu": "360°",
+ "khauHieu": "CỔNG GIÁO DỤC AN TOÀN GIAO THÔNG",
+ "tenChanTrang": "HÀNH TRÌNH AN TOÀN 360",
+ "donVi": "Học viện Cảnh sát nhân dân",
+ "logo": "images/brand/logo.png",
+ "tacGia": [
+  {"ten": "PHÍ ĐÌNH TIỆP", "lienHe": "0962572222"},
+  {"ten": "HOÀNG NGHĨA TRƯỜNG", "lienHe": "0944574009"},
+  {"ten": "ĐỖ QUỐC HUY", "lienHe": "0974401183"},
+  {"ten": "VŨ HẢI ĐỊNH", "lienHe": "0812947693"},
+  {"ten": "HOÀNG VIỆT ANH", "lienHe": "0967082928"}
+ ],
+ "diaChi": "PHẠM VĂN NGHỊ, PHƯỜNG ĐÔNG NGẠC, HÀ NỘI",
+ "ghiChu": "Lấy từ thiết kế Figma. Cần xác nhận các tác giả đồng ý công khai số điện thoại trước khi đưa web lên mạng."
+}

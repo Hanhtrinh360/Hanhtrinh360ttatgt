@@ -1,0 +1,68 @@
+/* Figma nhóm "Trang chủ & Cẩm nang" */
+.feature { position: relative; overflow: hidden; display: flex; flex-direction: column; gap: 14px; padding: 16px; background: var(--color-bg-surface); border: 1px solid var(--color-border-default); border-radius: var(--radius-card); box-shadow: var(--shadow-card); transition: border-color .15s, box-shadow .2s, transform .2s; }
+.feature::after { content: ''; position: absolute; width: 120px; height: 120px; right: -50px; top: -50px; border-radius: 50%; background: var(--nen-icon, var(--color-brand-yellow-soft)); opacity: .5; transition: transform .3s; }
+.feature:hover, .signCard:hover, .tile:hover { border-color: var(--color-border-warm); box-shadow: var(--shadow-card-hover); transform: translateY(-2px); }
+.feature:hover::after { transform: scale(1.15); }
+.feature > * { position: relative; z-index: 1; }
+.featureIcon { width: 56px; height: 56px; display: block; filter: drop-shadow(0 8px 12px rgba(26,31,43,.16)); }
+.featureName { font-weight: 700; font-size: var(--text-16); line-height: 21px; }
+.featureDesc { color: var(--color-text-secondary); font-size: var(--text-13); line-height: 18px; margin-top: 4px; }
+.featureGo { margin-top: auto; display: inline-flex; align-items: center; gap: 4px; color: var(--color-brand-gold-strong); font-weight: 700; font-size: var(--text-12); }
+.feature:hover .featureGo svg { transform: translateX(3px); }
+.featureGo svg { transition: transform .2s; }
+
+.tile { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 14px 6px 12px; background: var(--color-bg-surface); border: 1px solid var(--color-border-default); border-radius: 16px; text-align: center; box-shadow: var(--shadow-card); transition: border-color .15s, box-shadow .2s, transform .2s; }
+.tileImg { width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; background: var(--nen-o, var(--color-bg-page)); }
+.tileName { font-weight: 600; font-size: var(--text-12); line-height: 15px; }
+
+.signCard { position: relative; overflow: hidden; display: flex; gap: 14px; align-items: flex-start; padding: 14px 14px 14px 18px; background: var(--color-bg-surface); border: 1px solid var(--color-border-default); border-radius: 16px; box-shadow: var(--shadow-card); transition: border-color .15s, box-shadow .2s, transform .2s; }
+.signCard::before { content: ''; position: absolute; left: 0; top: 14px; bottom: 14px; width: 4px; border-radius: 0 4px 4px 0; background: var(--mau-nhom, var(--color-brand-yellow)); }
+.signImg { width: 76px; height: 76px; flex-shrink: 0; display: grid; place-items: center; border-radius: 14px; background: var(--nen-nhom, var(--color-bg-page)); }
+.signInfo { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.signMeta { display: flex; align-items: center; gap: 6px; }
+.code { padding: 2px 6px; border-radius: var(--radius-sm); background: var(--color-brand-yellow-soft); color: var(--color-brand-gold); font-weight: 700; font-size: var(--text-12); line-height: 15px; }
+.group { color: var(--color-text-secondary); font-weight: 500; font-size: var(--text-12); }
+.signName { font-weight: 600; font-size: var(--text-16); line-height: 21px; }
+.signDesc { color: var(--color-text-secondary); font-size: var(--text-13); line-height: 18px; }
+
+
+.list { display: flex; flex-direction: column; gap: 10px; }
+@media (min-width: 1024px) { .list--2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; } }
+.count { font-size: var(--text-13); color: var(--color-text-secondary); }
+.count b { color: var(--color-text-primary); font-weight: 600; }
+.bigSign { align-self: flex-start; padding: 20px; border-radius: 20px; background: var(--nen-nhom, var(--color-bg-surface)); border: 1px solid var(--color-border-default); box-shadow: var(--shadow-card); }
+.heroImg { width: 100%; border-radius: var(--radius-xl); aspect-ratio: 754 / 332; object-fit: cover; background: var(--color-bg-muted); }
+.callRow { display: grid; gap: 10px; }
+@media (min-width: 640px) { .callRow { grid-template-columns: 1fr 1fr; } }
+.empty { padding: 24px; text-align: center; color: var(--color-text-secondary); background: var(--color-bg-surface); border: 1px dashed var(--color-border-strong); border-radius: var(--radius-xl); }
+
+/* ── Tra cứu hành vi ── */
+/* (Ô chủ đề) */
+.topicGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+@media (min-width: 1024px) { .topicGrid { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.topic { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 14px 6px 12px; background: var(--color-bg-surface); border: 1px solid var(--color-border-default); border-radius: 16px; text-align: center; color: var(--color-text-primary); box-shadow: var(--shadow-card); transition: border-color .15s, box-shadow .2s, transform .2s; }
+.topic:hover { border-color: var(--color-border-warm); box-shadow: var(--shadow-card-hover); transform: translateY(-2px); }
+.topicActive { border-color: var(--color-brand-gold-strong); background: var(--color-brand-yellow-soft); box-shadow: 0 0 0 3px rgba(245,196,0,.22), var(--shadow-card); }
+.topicIcon { width: 44px; height: 44px; border-radius: 13px; background: linear-gradient(135deg, #FFF3C2, #FFE07A); color: var(--color-brand-gold-strong); display: grid; place-items: center; box-shadow: inset 0 -2px 0 rgba(120,89,0,.12); }
+.topicActive .topicIcon { background: var(--color-bg-dark); color: var(--color-brand-yellow); box-shadow: none; }
+.topicName { font-weight: 500; font-size: var(--text-12); line-height: var(--lh-12); }
+/* (Hàng hành vi) trong khung danh sách */
+.violList { background: var(--color-bg-surface); border: 1px solid var(--color-border-default); border-radius: var(--radius-xl); padding: 4px 14px; }
+.viol { display: flex; gap: 10px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--color-border-default); color: var(--color-text-primary); }
+.viol:last-child { border-bottom: 0; }
+.violInfo { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 5px; }
+.violName { font-weight: 600; font-size: var(--text-14); line-height: 19px; }
+.violMeta { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; font-size: var(--text-11); line-height: var(--lh-11); color: var(--color-text-secondary); }
+.fine { padding: 2px 6px; border-radius: var(--radius-xs, 5px); background: var(--color-status-error-bg); color: var(--color-status-error-text); font-weight: 700; white-space: nowrap; }
+.fineCanhCao { background: var(--color-bg-chip); color: var(--color-text-primary); }
+.violChevron { flex-shrink: 0; color: var(--color-text-tertiary); }
+.violGroup { color: var(--color-brand-gold); font-weight: 600; }
+/* Thanh hành động dưới ô tìm kiếm */
+.searchActions { display: flex; gap: 10px; }
+.searchActions > :first-child { flex: 1; }
+.history { display: flex; flex-wrap: wrap; gap: 8px; }
+/* Chi tiết hành vi */
+.fineBig { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.fineBig .fine { font-size: var(--text-16); line-height: 22px; padding: 6px 10px; border-radius: var(--radius-md); }
+.pointBadge { padding: 6px 10px; border-radius: var(--radius-md); background: var(--color-bg-dark); color: var(--color-text-on-dark); font-weight: 600; font-size: var(--text-13); }
+.cite { font-size: var(--text-12); color: var(--color-text-secondary); }

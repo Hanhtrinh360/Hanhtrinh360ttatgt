@@ -1,0 +1,99 @@
+/* Figma: Header trang, Tab điều hướng, Chân trang */
+.accent { height: 4px; background: var(--color-brand-yellow); }
+
+.header {
+  position: relative; overflow: hidden;
+  display: flex; align-items: center; gap: 12px;
+  padding: 14px 20px;
+  background: linear-gradient(90deg, #FFF9E8, #FFEFCC);
+  border-bottom: 1px solid var(--color-border-default);
+}
+.pattern { max-width: none; object-fit: contain; position: absolute; left: 93px; top: -170px; width: 420px; height: 420px; opacity: .45; pointer-events: none; }
+.logo { width: 42px; height: 50px; object-fit: contain; flex-shrink: 0; position: relative; }
+.logoTam { width: 42px; height: 50px; flex-shrink: 0; display: grid; place-items: center; border-radius: 10px; background: var(--color-brand-yellow-soft); color: var(--color-brand-gold); position: relative; }
+.brand { display: flex; align-items: center; gap: 12px; flex: 1; min-width: 0; position: relative; }
+.divider { width: 1px; height: 34px; background: var(--color-border-warm); }
+.wordmark { display: flex; flex-direction: column; gap: 3px; }
+.title { display: flex; align-items: center; gap: 6px; }
+.titleText { font-weight: 800; font-size: 17px; line-height: 20px; letter-spacing: .02em; color: var(--color-text-primary); }
+.badge360 { background: var(--color-bg-dark); color: var(--color-brand-yellow); font-weight: 800; font-size: 14px; line-height: 16px; padding: 2px 6px; border-radius: var(--radius-sm); }
+.tagline { font-weight: 600; font-size: 11px; line-height: 13px; letter-spacing: .08em; color: var(--color-brand-gold); text-transform: uppercase; white-space: nowrap; }
+.menuBtn { position: relative; width: 40px; height: 40px; border-radius: var(--radius-lg); background: var(--color-bg-surface); border: 1px solid var(--color-border-default); display: grid; place-items: center; flex-shrink: 0; }
+.desktopNav { display: none; }
+
+/* Header nền tối (phòng thi) */
+.headerToi { background: transparent; border-bottom: 1px solid rgba(255,255,255,.08); }
+.headerToi .titleText { color: #fff; }
+.headerToi .badge360 { background: var(--color-brand-yellow); color: var(--color-text-primary); }
+.headerToi .tagline { color: var(--color-brand-yellow); }
+.headerToi .divider { background: rgba(255,255,255,.18); }
+.headerToi .logoTam { background: rgba(245,196,0,.14); color: var(--color-brand-yellow); }
+.headerToi .menuBtn { background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.14); color: #fff; }
+.headerToi .desktopNav { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.12); box-shadow: none; }
+.headerToi .desktopNav .tab { color: #fff; }
+.headerToi .desktopNav .tab:hover { background: rgba(255,255,255,.08); }
+.headerToi .desktopNav .tab .tabIcon { color: #AEB5C4; }
+.headerToi .desktopNav .tabActive, .headerToi .desktopNav .tabActive:hover { background: var(--color-brand-yellow); color: var(--color-text-primary); }
+.headerToi .desktopNav .tabActive .tabIcon { color: var(--color-text-primary); }
+
+/* Tab điều hướng (Figma: "Tab điều hướng") – điện thoại: hàng 4 ô icon + chữ dưới header; máy tính: viên thuốc trong header */
+.tabs { display: flex; gap: 4px; padding: 8px 12px; background: var(--color-bg-surface); border-bottom: 1px solid var(--color-border-default); box-shadow: 0 6px 16px -14px rgba(26,31,43,.35); }
+.tab {
+  position: relative; flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+  padding: 7px 2px 8px; border-radius: 12px; color: var(--color-text-secondary);
+  font-size: 10.5px; line-height: 13px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; white-space: nowrap;
+  transition: background .15s, color .15s;
+}
+.tabIcon { flex-shrink: 0; transition: transform .2s; }
+.tabText { overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.tab:hover { color: var(--color-text-primary); background: var(--color-bg-subtle); }
+.tab:hover .tabIcon { transform: translateY(-1px); }
+.tabActive, .tabActive:hover { color: var(--color-text-primary); background: var(--color-brand-yellow-soft); }
+.tabActive .tabIcon { color: var(--color-brand-gold-strong); }
+.tabActive::after { content: ''; position: absolute; left: 50%; bottom: -8px; width: 28px; height: 3px; margin-left: -14px; border-radius: 3px 3px 0 0; background: var(--color-brand-yellow); }
+
+@media (max-width: 380px) {
+  .tab { font-size: 10px; letter-spacing: .02em; }
+  .header { gap: 10px; padding: 12px 14px; } .brand { gap: 9px; }
+  .logo, .logoTam { width: 36px; height: 43px; } .titleText { font-size: 15px; } .badge360 { font-size: 12px; }
+  .tagline { font-size: 9px; letter-spacing: .04em; }
+}
+
+/* Menu (bấm nút ☰) */
+.sheetBackdrop { position: fixed; inset: 0; background: rgba(15, 18, 23, .45); z-index: 50; display: flex; justify-content: flex-end; }
+.sheet { width: min(340px, 88vw); height: 100%; background: var(--color-bg-surface); padding: 20px; display: flex; flex-direction: column; gap: 6px; overflow-y: auto; }
+.sheetHead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.sheetTitle { font-weight: 700; font-size: var(--text-16); }
+.sheetLink { display: flex; align-items: center; gap: 10px; padding: 12px; border-radius: var(--radius-lg); font-weight: 500; }
+.sheetLink:hover { background: var(--color-bg-subtle); }
+.sheetUser { margin-top: auto; padding: 12px; border-radius: var(--radius-lg); background: var(--color-bg-subtle); font-size: var(--text-13); line-height: var(--lh-13); }
+
+@media (min-width: 1024px) {
+  .header { padding: 14px max(32px, calc((100vw - var(--content-max)) / 2 + 32px)); }
+  .pattern { left: auto; right: 12%; }
+  .desktopNav { display: flex; gap: 2px; position: relative; padding: 4px; border-radius: 14px; background: rgba(255,255,255,.7); border: 1px solid var(--color-border-warm); box-shadow: 0 4px 14px -10px rgba(120,89,0,.5); }
+  .desktopNav .tab { flex: none; flex-direction: row; gap: 7px; padding: 9px 14px; border-radius: 10px; font-size: 12px; line-height: 16px; color: var(--color-text-primary); }
+  .desktopNav .tab .tabIcon { color: var(--color-text-secondary); width: 16px; height: 16px; }
+  .desktopNav .tabActive, .desktopNav .tabActive:hover { background: var(--color-bg-dark); color: #fff; box-shadow: 0 6px 14px -8px rgba(26,31,43,.7); }
+  .desktopNav .tabActive .tabIcon { color: var(--color-brand-yellow); }
+  .desktopNav .tabActive::after { display: none; }
+  .tabs { display: none; }
+  .tagline { font-size: 11px; }
+}
+
+/* Chân trang */
+.footer { background: var(--color-bg-footer); color: var(--color-text-on-dark); }
+.footerTop { height: 30px; background: #F8F9FA; padding: 0 14px; }
+.footerTop span { display: block; height: 4px; background: #E8EAEC; border-radius: 0 0 5px 5px; }
+.footerBody { padding: 28px 20px 32px; display: flex; flex-direction: column; gap: 18px; max-width: var(--content-max); margin: 0 auto; }
+.footerBar { width: 28px; height: 3px; background: var(--color-brand-yellow); margin-bottom: 10px; }
+.footerName { font-weight: 800; font-size: var(--text-18); line-height: var(--lh-18); letter-spacing: .02em; }
+.footerUnit { color: var(--color-text-on-dark-muted); font-size: var(--text-14); }
+.footerLabel { color: var(--color-brand-yellow); font-weight: 700; font-size: var(--text-12); margin-bottom: 8px; }
+.authors { display: flex; flex-direction: column; }
+.author { display: flex; justify-content: space-between; gap: 8px; padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,.12); font-size: var(--text-12); font-weight: 600; }
+.author span:last-child { color: var(--color-text-on-dark-muted); font-weight: 500; }
+.footerAddr { font-size: var(--text-12); font-weight: 500; color: var(--color-text-on-dark-muted); }
+@media (min-width: 1024px) {
+  .footerBody { display: grid; grid-template-columns: 1fr 1.4fr 1fr; padding: 40px 32px; }
+}

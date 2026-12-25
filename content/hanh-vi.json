@@ -1,0 +1,2167 @@
+{
+ "meta": {
+  "tieuDe": "Cẩm nang tra cứu hành vi",
+  "moTa": "Tra cứu hành vi vi phạm và mức xử phạt theo Nghị định 168/2024/NĐ-CP.",
+  "canCuPhat": "Nghị định 168/2024/NĐ-CP ngày 26/12/2024 của Chính phủ, được sửa đổi, bổ sung bởi Nghị định 238/2026/NĐ-CP (hiệu lực từ 15/8/2026)",
+  "canCuQuyDinh": "Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, được sửa đổi, bổ sung bởi Luật số 118/2025/QH15; Luật Đường bộ số 35/2024/QH15",
+  "capNhat": "25/12/2026",
+  "luuY": "Mức phạt chỉ để tham khảo, tóm lược các hành vi thường gặp. Mức phạt cụ thể do người có thẩm quyền quyết định theo văn bản pháp luật hiện hành.",
+  "doiTuong": [
+   {
+    "ma": "xe-may",
+    "tuKhoa": "xe máy mô tô gắn máy xe số xe ga",
+    "ten": "Xe mô tô",
+    "moTa": "Xe mô tô, xe gắn máy và các loại xe tương tự"
+   },
+   {
+    "ma": "o-to",
+    "tuKhoa": "ô tô oto xe hơi lái xe",
+    "ten": "Ô tô",
+    "moTa": "Xe ô tô và các loại xe tương tự"
+   },
+   {
+    "ma": "khac",
+    "ten": "Khác",
+    "moTa": "Xe đạp, xe đạp điện, người đi bộ, người ngồi sau và các hành vi khác"
+   }
+  ],
+  "nhom": [
+   {
+    "ma": "xe-dap",
+    "tuKhoa": "xe đạp xe đạp điện xe đạp máy",
+    "ten": "Xe đạp, xe đạp điện"
+   },
+   {
+    "ma": "di-bo",
+    "tuKhoa": "đi bộ người đi bộ qua đường",
+    "ten": "Người đi bộ"
+   },
+   {
+    "ma": "nguoi-ngoi-sau",
+    "tuKhoa": "ngồi sau được chở hành khách",
+    "ten": "Người ngồi sau, hành khách"
+   },
+   {
+    "ma": "moi-nguoi",
+    "ten": "Hành vi khác trên đường"
+   },
+   {
+    "ma": "chu-xe",
+    "ten": "Chủ xe"
+   }
+  ],
+  "chuDe": [
+   {
+    "ma": "tin-hieu",
+    "tuKhoa": "đèn đỏ vượt đèn đèn vàng đèn xanh cảnh sát giao thông csgt biển báo",
+    "ten": "Tín hiệu, hiệu lệnh",
+    "icon": "traffic-light"
+   },
+   {
+    "ma": "giay-to",
+    "tuKhoa": "bằng lái giấy phép lái xe tuổi chưa đủ tuổi đăng ký biển số bảo hiểm",
+    "ten": "Giấy tờ xe",
+    "icon": "id-card"
+   },
+   {
+    "ma": "dung-do",
+    "tuKhoa": "đỗ xe dừng xe",
+    "ten": "Dừng xe, đỗ xe",
+    "icon": "square-parking"
+   },
+   {
+    "ma": "toc-do",
+    "tuKhoa": "nhanh chạy nhanh quá tốc độ",
+    "ten": "Tốc độ",
+    "icon": "gauge"
+   },
+   {
+    "ma": "nong-do-con",
+    "tuKhoa": "rượu bia uống rượu say xỉn",
+    "ten": "Nồng độ cồn",
+    "icon": "wine"
+   },
+   {
+    "ma": "mu-bao-hiem",
+    "tuKhoa": "mũ nón đội mũ dây đai thắt dây an toàn",
+    "ten": "Mũ bảo hiểm",
+    "icon": "hard-hat"
+   },
+   {
+    "ma": "lan-duong",
+    "tuKhoa": "ngược chiều vỉa hè làn đường cao tốc",
+    "ten": "Làn đường",
+    "icon": "milestone"
+   },
+   {
+    "ma": "cho-nguoi",
+    "tuKhoa": "chở ba chở 3 người cồng kềnh",
+    "ten": "Chở người, hàng hóa",
+    "icon": "truck"
+   },
+   {
+    "ma": "uu-tien-coi",
+    "tuKhoa": "còi bóp còi nẹt pô đèn xe cứu thương cứu hỏa",
+    "ten": "Thiết bị ưu tiên, còi",
+    "icon": "siren"
+   },
+   {
+    "ma": "nguy-hiem",
+    "tuKhoa": "điện thoại lạng lách đua xe bốc đầu buông tay",
+    "ten": "Điện thoại, lạng lách",
+    "icon": "smartphone"
+   },
+   {
+    "ma": "nhuong-duong",
+    "tuKhoa": "rẽ quay đầu vượt xe nhường đường vòng xuyến",
+    "ten": "Nhường đường, vượt xe",
+    "icon": "git-merge"
+   },
+   {
+    "ma": "tai-nan",
+    "tuKhoa": "va chạm bỏ chạy tai nạn cứu người",
+    "ten": "Khi xảy ra tai nạn",
+    "icon": "siren"
+   }
+  ]
+ },
+ "hanhVi": [
+  {
+   "id": "xm-den-tin-hieu",
+   "doiTuong": "xe-may",
+   "chuDe": "tin-hieu",
+   "ten": "Không chấp hành hiệu lệnh của đèn tín hiệu giao thông",
+   "noiDung": "Không chấp hành hiệu lệnh của đèn tín hiệu giao thông (vượt đèn đỏ, đèn vàng khi chưa qua vạch dừng).",
+   "phat": {
+    "tu": 4000000,
+    "den": 6000000
+   },
+   "truDiem": 4,
+   "canCu": "Điều 7, khoản 7, điểm c",
+   "quyDinh": "Đèn đỏ là cấm đi. Đèn vàng phải dừng trước vạch dừng; chỉ được đi tiếp nếu đã ở trên hoặc đã qua vạch dừng.",
+   "quyDinhCanCu": "Điều 11 khoản 4 Luật TTATGTĐB 2024",
+   "phoBien": true,
+   "tuKhoa": "vượt đèn đỏ đèn đỏ đèn vàng"
+  },
+  {
+   "id": "xm-nguoi-dieu-khien",
+   "doiTuong": "xe-may",
+   "chuDe": "tin-hieu",
+   "ten": "Không chấp hành hiệu lệnh, hướng dẫn của người điều khiển giao thông",
+   "noiDung": "Không chấp hành hiệu lệnh, hướng dẫn của người điều khiển giao thông hoặc người kiểm soát giao thông.",
+   "phat": {
+    "tu": 4000000,
+    "den": 6000000
+   },
+   "truDiem": 4,
+   "canCu": "Điều 7, khoản 7, điểm d",
+   "quyDinh": "Hiệu lệnh của người điều khiển giao thông có thứ tự ưu tiên cao nhất, cao hơn cả đèn tín hiệu và biển báo.",
+   "quyDinhCanCu": "Điều 11 khoản 2, 3 Luật TTATGTĐB 2024",
+   "tuKhoa": "cảnh sát giao thông csgt"
+  },
+  {
+   "id": "xm-bien-bao",
+   "doiTuong": "xe-may",
+   "chuDe": "tin-hieu",
+   "ten": "Không chấp hành biển báo hiệu, vạch kẻ đường",
+   "noiDung": "Không chấp hành hiệu lệnh, chỉ dẫn của biển báo hiệu, vạch kẻ đường (trừ các hành vi có mức phạt riêng).",
+   "phat": {
+    "tu": 200000,
+    "den": 400000
+   },
+   "canCu": "Điều 7, khoản 1, điểm a",
+   "quyDinh": "Người tham gia giao thông phải chấp hành báo hiệu đường bộ.",
+   "quyDinhCanCu": "Điều 10 khoản 1, Điều 11 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-duong-cam",
+   "doiTuong": "xe-may",
+   "chuDe": "tin-hieu",
+   "ten": "Đi vào khu vực cấm, đường có biển cấm đi vào",
+   "noiDung": "Đi vào khu vực cấm, đường có biển báo hiệu có nội dung cấm đi vào đối với loại phương tiện đang điều khiển.",
+   "phat": {
+    "tu": 2000000,
+    "den": 3000000
+   },
+   "truDiem": 2,
+   "canCu": "Điều 7, khoản 6, điểm b",
+   "quyDinh": "Phải chấp hành biển báo cấm.",
+   "quyDinhCanCu": "Điều 11 khoản 5 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-con-1",
+   "doiTuong": "xe-may",
+   "chuDe": "nong-do-con",
+   "ten": "Có nồng độ cồn nhưng chưa vượt quá 50 mg/100 ml máu",
+   "noiDung": "Điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn nhưng chưa vượt quá 50 miligam/100 mililít máu hoặc chưa vượt quá 0,25 miligam/1 lít khí thở.",
+   "phat": {
+    "tu": 2000000,
+    "den": 3000000
+   },
+   "truDiem": 4,
+   "canCu": "Điều 7, khoản 6, điểm a",
+   "quyDinh": "Nghiêm cấm điều khiển phương tiện mà trong máu hoặc hơi thở có nồng độ cồn (dù chỉ một ít).",
+   "quyDinhCanCu": "Điều 9 khoản 2 Luật TTATGTĐB 2024",
+   "phoBien": true,
+   "tuKhoa": "rượu bia uống rượu nhậu"
+  },
+  {
+   "id": "xm-con-2",
+   "doiTuong": "xe-may",
+   "chuDe": "nong-do-con",
+   "ten": "Nồng độ cồn vượt quá 50 đến 80 mg/100 ml máu",
+   "noiDung": "Điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá 50 miligam đến 80 miligam/100 mililít máu hoặc vượt quá 0,25 miligam đến 0,4 miligam/1 lít khí thở.",
+   "phat": {
+    "tu": 6000000,
+    "den": 8000000
+   },
+   "truDiem": 10,
+   "canCu": "Điều 7, khoản 8, điểm b",
+   "quyDinh": "Nghiêm cấm điều khiển phương tiện mà trong máu hoặc hơi thở có nồng độ cồn.",
+   "quyDinhCanCu": "Điều 9 khoản 2 Luật TTATGTĐB 2024",
+   "tuKhoa": "rượu bia uống rượu nhậu"
+  },
+  {
+   "id": "xm-con-3",
+   "doiTuong": "xe-may",
+   "chuDe": "nong-do-con",
+   "ten": "Nồng độ cồn vượt quá 80 mg/100 ml máu",
+   "noiDung": "Điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá 80 miligam/100 mililít máu hoặc vượt quá 0,4 miligam/1 lít khí thở.",
+   "phat": {
+    "tu": 8000000,
+    "den": 10000000
+   },
+   "boSung": "Tước quyền sử dụng giấy phép lái xe từ 22 đến 24 tháng",
+   "canCu": "Điều 7, khoản 9, điểm d",
+   "quyDinh": "Nghiêm cấm điều khiển phương tiện mà trong máu hoặc hơi thở có nồng độ cồn.",
+   "quyDinhCanCu": "Điều 9 khoản 2 Luật TTATGTĐB 2024",
+   "tuKhoa": "rượu bia uống rượu nhậu say xỉn"
+  },
+  {
+   "id": "xm-con-kiem-tra",
+   "doiTuong": "xe-may",
+   "chuDe": "nong-do-con",
+   "ten": "Không chấp hành yêu cầu kiểm tra nồng độ cồn",
+   "noiDung": "Không chấp hành yêu cầu kiểm tra về nồng độ cồn của người thi hành công vụ.",
+   "phat": {
+    "tu": 8000000,
+    "den": 10000000
+   },
+   "boSung": "Tước quyền sử dụng giấy phép lái xe từ 22 đến 24 tháng",
+   "canCu": "Điều 7, khoản 9, điểm đ",
+   "quyDinh": "Nghiêm cấm không chấp hành yêu cầu kiểm tra, kiểm soát của người thi hành công vụ.",
+   "quyDinhCanCu": "Điều 9 khoản 4 Luật TTATGTĐB 2024",
+   "tuKhoa": "thổi nồng độ cồn"
+  },
+  {
+   "id": "xm-ma-tuy",
+   "doiTuong": "xe-may",
+   "chuDe": "nong-do-con",
+   "ten": "Trong cơ thể có chất ma túy khi điều khiển xe",
+   "noiDung": "Điều khiển xe trên đường mà trong cơ thể có chất ma túy hoặc chất kích thích khác mà pháp luật cấm sử dụng.",
+   "phat": {
+    "tu": 8000000,
+    "den": 10000000
+   },
+   "boSung": "Tước quyền sử dụng giấy phép lái xe từ 22 đến 24 tháng",
+   "canCu": "Điều 7, khoản 9, điểm e",
+   "quyDinh": "Nghiêm cấm điều khiển phương tiện mà trong cơ thể có chất ma túy hoặc chất kích thích bị cấm.",
+   "quyDinhCanCu": "Điều 9 khoản 3 Luật TTATGTĐB 2024",
+   "tuKhoa": "ma túy thuốc lắc"
+  },
+  {
+   "id": "xm-mu",
+   "doiTuong": "xe-may",
+   "chuDe": "mu-bao-hiem",
+   "ten": "Không đội mũ bảo hiểm hoặc không cài quai đúng quy cách",
+   "noiDung": "Không đội \"mũ bảo hiểm cho người đi mô tô, xe máy\" hoặc đội nhưng không cài quai đúng quy cách khi điều khiển xe tham gia giao thông trên đường bộ.",
+   "phat": {
+    "tu": 400000,
+    "den": 600000
+   },
+   "canCu": "Điều 7, khoản 2, điểm h",
+   "quyDinh": "Người lái xe và người được chở trên xe mô tô, xe gắn máy phải đội mũ bảo hiểm đúng quy chuẩn và cài quai đúng quy cách.",
+   "quyDinhCanCu": "Điều 33 khoản 2 Luật TTATGTĐB 2024",
+   "phoBien": true,
+   "tuKhoa": "mũ nón đội mũ"
+  },
+  {
+   "id": "xm-cho-khong-mu",
+   "doiTuong": "xe-may",
+   "chuDe": "mu-bao-hiem",
+   "ten": "Chở người ngồi sau không đội mũ bảo hiểm",
+   "noiDung": "Chở người ngồi trên xe không đội \"mũ bảo hiểm cho người đi mô tô, xe máy\" hoặc đội không cài quai đúng quy cách, trừ trường hợp chở người bệnh đi cấp cứu, trẻ em dưới 06 tuổi, áp giải người vi phạm pháp luật.",
+   "phat": {
+    "tu": 400000,
+    "den": 600000
+   },
+   "canCu": "Điều 7, khoản 2, điểm i",
+   "quyDinh": "Người được chở cũng phải đội mũ bảo hiểm và cài quai đúng quy cách.",
+   "quyDinhCanCu": "Điều 33 khoản 2 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-cho-2",
+   "doiTuong": "xe-may",
+   "chuDe": "cho-nguoi",
+   "ten": "Chở theo 02 người trên xe",
+   "noiDung": "Chở theo 02 người trên xe, trừ trường hợp chở người bệnh đi cấp cứu, trẻ em dưới 12 tuổi, người già yếu hoặc người khuyết tật, áp giải người có hành vi vi phạm pháp luật.",
+   "phat": {
+    "tu": 400000,
+    "den": 600000
+   },
+   "canCu": "Điều 7, khoản 2, điểm g",
+   "quyDinh": "Xe mô tô hai bánh, xe gắn máy chỉ được chở một người; chỉ được chở tối đa hai người khi chở người bệnh đi cấp cứu, áp giải người vi phạm, trẻ em dưới 12 tuổi, người già yếu hoặc người khuyết tật.",
+   "quyDinhCanCu": "Điều 33 khoản 1 Luật TTATGTĐB 2024",
+   "tuKhoa": "chở hai chở 2 người kẹp ba"
+  },
+  {
+   "id": "xm-cho-3",
+   "doiTuong": "xe-may",
+   "chuDe": "cho-nguoi",
+   "ten": "Chở theo từ 03 người trở lên trên xe",
+   "noiDung": "Chở theo từ 03 người trở lên trên xe.",
+   "phat": {
+    "tu": 600000,
+    "den": 800000
+   },
+   "truDiem": 2,
+   "canCu": "Điều 7, khoản 3, điểm b",
+   "quyDinh": "Xe mô tô hai bánh, xe gắn máy chỉ được chở tối đa hai người trong các trường hợp luật cho phép.",
+   "quyDinhCanCu": "Điều 33 khoản 1 Luật TTATGTĐB 2024",
+   "tuKhoa": "chở ba chở 3 người kẹp ba kẹp 3"
+  },
+  {
+   "id": "xm-bam-keo",
+   "doiTuong": "xe-may",
+   "chuDe": "cho-nguoi",
+   "ten": "Bám, kéo, đẩy xe khác; mang vác vật cồng kềnh; chở người đứng trên yên",
+   "noiDung": "Người đang điều khiển xe hoặc chở người ngồi trên xe bám, kéo, đẩy xe khác, vật khác, dẫn dắt vật nuôi, mang vác vật cồng kềnh; chở người đứng trên yên, giá đèo hàng hoặc ngồi trên tay lái của xe.",
+   "phat": {
+    "tu": 600000,
+    "den": 800000
+   },
+   "canCu": "Điều 7, khoản 3, điểm e",
+   "quyDinh": "Không được dùng xe để kéo, đẩy xe khác, dẫn dắt vật nuôi, mang vác vật cồng kềnh; không chở người đứng trên xe hoặc ngồi trên tay lái.",
+   "quyDinhCanCu": "Điều 33 khoản 3 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-toc-do-1",
+   "doiTuong": "xe-may",
+   "chuDe": "toc-do",
+   "ten": "Chạy quá tốc độ quy định từ 05 km/h đến dưới 10 km/h",
+   "noiDung": "Điều khiển xe chạy quá tốc độ quy định từ 05 km/h đến dưới 10 km/h.",
+   "phat": {
+    "tu": 400000,
+    "den": 600000
+   },
+   "canCu": "Điều 7, khoản 2, điểm b",
+   "quyDinh": "Phải chấp hành quy định về tốc độ và giữ tốc độ phù hợp với đường, thời tiết, mật độ giao thông.",
+   "quyDinhCanCu": "Điều 12 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-toc-do-2",
+   "doiTuong": "xe-may",
+   "chuDe": "toc-do",
+   "ten": "Chạy quá tốc độ quy định từ 10 km/h đến 20 km/h",
+   "noiDung": "Điều khiển xe chạy quá tốc độ quy định từ 10 km/h đến 20 km/h.",
+   "phat": {
+    "tu": 800000,
+    "den": 1000000
+   },
+   "canCu": "Điều 7, khoản 4, điểm a",
+   "quyDinh": "Phải chấp hành quy định về tốc độ.",
+   "quyDinhCanCu": "Điều 12 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-toc-do-3",
+   "doiTuong": "xe-may",
+   "chuDe": "toc-do",
+   "ten": "Chạy quá tốc độ quy định trên 20 km/h",
+   "noiDung": "Điều khiển xe chạy quá tốc độ quy định trên 20 km/h.",
+   "phat": {
+    "tu": 6000000,
+    "den": 8000000
+   },
+   "truDiem": 4,
+   "canCu": "Điều 7, khoản 8, điểm a",
+   "quyDinh": "Phải chấp hành quy định về tốc độ.",
+   "quyDinhCanCu": "Điều 12 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-nhom-qua-toc-do",
+   "doiTuong": "xe-may",
+   "chuDe": "toc-do",
+   "ten": "Chạy thành nhóm từ 02 xe trở lên quá tốc độ quy định",
+   "noiDung": "Điều khiển xe thành nhóm từ 02 xe trở lên chạy quá tốc độ quy định.",
+   "phat": {
+    "tu": 8000000,
+    "den": 10000000
+   },
+   "boSung": "Tước quyền sử dụng giấy phép lái xe từ 10 đến 12 tháng",
+   "canCu": "Điều 7, khoản 9, điểm b",
+   "quyDinh": "Phải chấp hành quy định về tốc độ.",
+   "quyDinhCanCu": "Điều 12 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-dien-thoai",
+   "doiTuong": "xe-may",
+   "chuDe": "nguy-hiem",
+   "ten": "Dùng điện thoại, dùng ô (dù), tai nghe khi đang lái xe",
+   "noiDung": "Người đang điều khiển xe sử dụng ô (dù), thiết bị âm thanh (trừ thiết bị trợ thính), dùng tay cầm và sử dụng điện thoại hoặc các thiết bị điện tử khác.",
+   "phat": {
+    "tu": 800000,
+    "den": 1000000
+   },
+   "truDiem": 4,
+   "canCu": "Điều 7, khoản 4, điểm đ",
+   "quyDinh": "Nghiêm cấm dùng tay cầm và sử dụng điện thoại khi điều khiển phương tiện đang di chuyển. Người lái xe máy không được sử dụng ô, thiết bị âm thanh (trừ thiết bị trợ thính).",
+   "quyDinhCanCu": "Điều 9 khoản 6, Điều 33 khoản 3 Luật TTATGTĐB 2024",
+   "phoBien": true,
+   "tuKhoa": "điện thoại tai nghe nghe nhạc nhắn tin"
+  },
+  {
+   "id": "xm-lang-lach",
+   "doiTuong": "xe-may",
+   "chuDe": "nguy-hiem",
+   "ten": "Lạng lách, đánh võng; dùng chân chống quệt xuống đường",
+   "noiDung": "Điều khiển xe lạng lách, đánh võng trên đường bộ; sử dụng chân chống hoặc vật khác quệt xuống đường khi xe đang chạy.",
+   "phat": {
+    "tu": 8000000,
+    "den": 10000000
+   },
+   "boSung": "Tước quyền sử dụng giấy phép lái xe từ 10 đến 12 tháng. Tái phạm lạng lách, đánh võng bị tịch thu phương tiện",
+   "canCu": "Điều 7, khoản 9, điểm a",
+   "quyDinh": "Nghiêm cấm điều khiển phương tiện lạng lách, đánh võng, rú ga liên tục.",
+   "quyDinhCanCu": "Điều 9 khoản 5 Luật TTATGTĐB 2024",
+   "phoBien": true,
+   "tuKhoa": "lạng lách đánh võng bốc đầu"
+  },
+  {
+   "id": "xm-buong-tay",
+   "doiTuong": "xe-may",
+   "chuDe": "nguy-hiem",
+   "ten": "Buông cả hai tay, dùng chân điều khiển, ngồi một bên, quay người về phía sau",
+   "noiDung": "Buông cả hai tay khi đang điều khiển xe; dùng chân điều khiển xe; ngồi về một bên điều khiển xe; nằm trên yên xe điều khiển xe; thay người điều khiển khi xe đang chạy; quay người về phía sau để điều khiển xe hoặc bịt mắt điều khiển xe.",
+   "hinhThuc": "Tịch thu phương tiện",
+   "canCu": "Điều 7, khoản 11, điểm a",
+   "quyDinh": "Người lái xe mô tô, xe gắn máy không được buông cả hai tay, ngồi về một bên, đứng hoặc nằm trên xe, quay người về phía sau hoặc bịt mắt khi điều khiển xe.",
+   "quyDinhCanCu": "Điều 33 khoản 3 Luật TTATGTĐB 2024",
+   "tuKhoa": "buông tay thả tay"
+  },
+  {
+   "id": "xm-mot-banh",
+   "doiTuong": "xe-may",
+   "chuDe": "nguy-hiem",
+   "ten": "Chạy xe bằng một bánh",
+   "noiDung": "Điều khiển xe chạy bằng một bánh đối với xe hai bánh, chạy bằng hai bánh đối với xe ba bánh.",
+   "hinhThuc": "Tịch thu phương tiện",
+   "canCu": "Điều 7, khoản 11, điểm b",
+   "quyDinh": "Không được đi xe bằng một bánh đối với xe hai bánh.",
+   "quyDinhCanCu": "Điều 33 khoản 3 Luật TTATGTĐB 2024",
+   "tuKhoa": "bốc đầu một bánh"
+  },
+  {
+   "id": "xm-vong-tay",
+   "doiTuong": "xe-may",
+   "chuDe": "nguy-hiem",
+   "ten": "Ngồi phía sau vòng tay qua người ngồi trước để điều khiển xe",
+   "noiDung": "Ngồi phía sau vòng tay qua người ngồi trước để điều khiển xe, trừ trường hợp chở trẻ em dưới 06 tuổi ngồi phía trước.",
+   "phat": {
+    "tu": 8000000,
+    "den": 10000000
+   },
+   "boSung": "Tước quyền sử dụng giấy phép lái xe từ 10 đến 12 tháng",
+   "canCu": "Điều 7, khoản 9, điểm h",
+   "quyDinh": "Người điều khiển phải ngồi đúng vị trí lái.",
+   "quyDinhCanCu": "Điều 33 khoản 3 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-ru-ga",
+   "doiTuong": "xe-may",
+   "chuDe": "uu-tien-coi",
+   "ten": "Sử dụng còi, rú ga (nẹt pô) liên tục trong khu đông dân cư",
+   "noiDung": "Sử dụng còi, rú ga (nẹt pô) liên tục trong khu đông dân cư, khu vực cơ sở khám bệnh, chữa bệnh, trừ các xe ưu tiên đang đi làm nhiệm vụ.",
+   "phat": {
+    "tu": 8000000,
+    "den": 10000000
+   },
+   "boSung": "Tước quyền sử dụng giấy phép lái xe từ 10 đến 12 tháng",
+   "canCu": "Điều 7, khoản 9, điểm k",
+   "quyDinh": "Không sử dụng còi liên tục; nghiêm cấm rú ga liên tục.",
+   "quyDinhCanCu": "Điều 9 khoản 5, Điều 21 khoản 2 Luật TTATGTĐB 2024",
+   "tuKhoa": "nẹt pô rú ga độ pô"
+  },
+  {
+   "id": "xm-dan-hang",
+   "doiTuong": "xe-may",
+   "chuDe": "lan-duong",
+   "ten": "Chạy dàn hàng ngang từ 03 xe trở lên",
+   "noiDung": "Điều khiển xe chạy dàn hàng ngang từ 03 xe trở lên.",
+   "phat": {
+    "tu": 600000,
+    "den": 800000
+   },
+   "canCu": "Điều 7, khoản 3, điểm k",
+   "quyDinh": "Người lái xe mô tô, xe gắn máy không được đi xe dàn hàng ngang.",
+   "quyDinhCanCu": "Điều 33 khoản 3 Luật TTATGTĐB 2024",
+   "tuKhoa": "dàn hàng ngang đi hàng ba"
+  },
+  {
+   "id": "xm-nguoc-chieu",
+   "doiTuong": "xe-may",
+   "chuDe": "lan-duong",
+   "ten": "Đi ngược chiều đường một chiều; đi xe trên vỉa hè",
+   "noiDung": "Đi ngược chiều của đường một chiều, đi ngược chiều trên đường có biển \"Cấm đi ngược chiều\"; điều khiển xe đi trên vỉa hè, trừ trường hợp đi qua vỉa hè để vào nhà, cơ quan.",
+   "phat": {
+    "tu": 4000000,
+    "den": 6000000
+   },
+   "truDiem": 2,
+   "canCu": "Điều 7, khoản 7, điểm a",
+   "quyDinh": "Phải đi bên phải theo chiều đi của mình, đúng phần đường quy định; không đi vào phần đường dành cho người đi bộ.",
+   "quyDinhCanCu": "Điều 10 khoản 1, Điều 33 khoản 3 Luật TTATGTĐB 2024",
+   "phoBien": true,
+   "tuKhoa": "ngược chiều vỉa hè leo vỉa hè"
+  },
+  {
+   "id": "xm-sai-lan",
+   "doiTuong": "xe-may",
+   "chuDe": "lan-duong",
+   "ten": "Không đi bên phải; đi không đúng phần đường, làn đường",
+   "noiDung": "Điều khiển xe không đi bên phải theo chiều đi của mình; đi không đúng phần đường, làn đường quy định (làn cùng chiều hoặc làn ngược chiều); điều khiển xe đi qua dải phân cách cố định ở giữa hai phần đường xe chạy.",
+   "phat": {
+    "tu": 600000,
+    "den": 800000
+   },
+   "canCu": "Điều 7, khoản 3, điểm d",
+   "quyDinh": "Phải đi bên phải theo chiều đi của mình, đi đúng làn đường, phần đường quy định.",
+   "quyDinhCanCu": "Điều 10 khoản 1, Điều 13 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-chuyen-lan",
+   "doiTuong": "xe-may",
+   "chuDe": "lan-duong",
+   "ten": "Chuyển làn đường không đúng nơi cho phép hoặc không có tín hiệu",
+   "noiDung": "Chuyển làn đường không đúng nơi cho phép hoặc không có tín hiệu báo trước hoặc chuyển làn không đúng quy định \"mỗi lần chuyển làn đường chỉ được phép chuyển sang một làn đường liền kề\".",
+   "phat": {
+    "tu": 200000,
+    "den": 400000
+   },
+   "canCu": "Điều 7, khoản 1, điểm e",
+   "quyDinh": "Chỉ được chuyển làn ở nơi cho phép, mỗi lần chỉ sang một làn liền kề, phải có tín hiệu báo trước và quan sát an toàn.",
+   "quyDinhCanCu": "Điều 13 khoản 2 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-cao-toc",
+   "doiTuong": "xe-may",
+   "chuDe": "lan-duong",
+   "ten": "Điều khiển xe mô tô, xe gắn máy đi vào đường cao tốc",
+   "noiDung": "Điều khiển xe đi vào đường cao tốc, trừ xe phục vụ việc quản lý, bảo trì đường cao tốc.",
+   "phat": {
+    "tu": 4000000,
+    "den": 6000000
+   },
+   "truDiem": 6,
+   "canCu": "Điều 7, khoản 7, điểm b",
+   "quyDinh": "Xe mô tô, xe gắn máy, xe thô sơ và người đi bộ không được đi trên đường cao tốc.",
+   "quyDinhCanCu": "Điều 25 khoản 3 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-chuyen-huong",
+   "doiTuong": "xe-may",
+   "chuDe": "nhuong-duong",
+   "ten": "Chuyển hướng không quan sát, không giảm tốc độ, không có tín hiệu",
+   "noiDung": "Chuyển hướng không quan sát hoặc không bảo đảm khoảng cách an toàn với xe phía sau hoặc không giảm tốc độ hoặc không có tín hiệu báo hướng rẽ (hoặc có nhưng không sử dụng liên tục); rẽ trái, rẽ phải tại nơi có biển cấm.",
+   "phat": {
+    "tu": 600000,
+    "den": 800000
+   },
+   "canCu": "Điều 7, khoản 3, điểm a",
+   "quyDinh": "Trước khi chuyển hướng phải quan sát, giảm tốc độ, có tín hiệu báo hướng rẽ và dùng liên tục trong quá trình chuyển hướng.",
+   "quyDinhCanCu": "Điều 15 khoản 2 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-nhuong-di-bo",
+   "doiTuong": "xe-may",
+   "chuDe": "nhuong-duong",
+   "ten": "Chuyển hướng không nhường đường cho người đi bộ qua đường",
+   "noiDung": "Chuyển hướng không nhường quyền đi trước cho người đi bộ, xe lăn của người khuyết tật qua đường tại nơi có vạch kẻ đường dành cho người đi bộ; xe thô sơ đang đi trên phần đường dành cho xe thô sơ.",
+   "phat": {
+    "tu": 1000000,
+    "den": 2000000
+   },
+   "truDiem": 2,
+   "canCu": "Điều 7, khoản 5, điểm b",
+   "quyDinh": "Khi chuyển hướng phải nhường đường cho người đi bộ, xe thô sơ, xe đi ngược chiều.",
+   "quyDinhCanCu": "Điều 15 khoản 3 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-duong-nhanh",
+   "doiTuong": "xe-may",
+   "chuDe": "nhuong-duong",
+   "ten": "Không nhường đường khi từ đường nhánh ra đường chính",
+   "noiDung": "Không giảm tốc độ (hoặc dừng lại) và nhường đường khi điều khiển xe đi từ đường không ưu tiên ra đường ưu tiên, từ đường nhánh ra đường chính.",
+   "phat": {
+    "tu": 2000000,
+    "den": 3000000
+   },
+   "truDiem": 2,
+   "canCu": "Điều 7, khoản 6, điểm c",
+   "quyDinh": "Xe đi từ đường không ưu tiên hoặc đường nhánh phải nhường đường cho xe đi trên đường ưu tiên, đường chính từ bất kỳ hướng nào tới.",
+   "quyDinhCanCu": "Điều 22 khoản 1 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-vong-xuyen",
+   "doiTuong": "xe-may",
+   "chuDe": "nhuong-duong",
+   "ten": "Không nhường đường tại nơi giao nhau, vòng xuyến",
+   "noiDung": "Không giảm tốc độ và nhường đường cho xe đi đến từ bên phải tại nơi đường giao nhau không có báo hiệu đi theo vòng xuyến; không giảm tốc độ và nhường đường cho xe đi đến từ bên trái tại nơi đường giao nhau có báo hiệu đi theo vòng xuyến.",
+   "phat": {
+    "tu": 2000000,
+    "den": 3000000
+   },
+   "truDiem": 2,
+   "canCu": "Điều 7, khoản 6, điểm d",
+   "quyDinh": "Nơi giao nhau không có vòng xuyến: nhường xe đến từ bên phải. Có vòng xuyến: nhường xe đến từ bên trái.",
+   "quyDinhCanCu": "Điều 22 khoản 2, 3 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-vuot",
+   "doiTuong": "xe-may",
+   "chuDe": "nhuong-duong",
+   "ten": "Vượt xe trong trường hợp không được vượt",
+   "noiDung": "Vượt xe trong những trường hợp không được vượt, vượt xe tại đoạn đường có biển báo hiệu cấm vượt đối với loại phương tiện đang điều khiển.",
+   "phat": {
+    "tu": 800000,
+    "den": 1000000
+   },
+   "canCu": "Điều 7, khoản 4, điểm c",
+   "quyDinh": "Không được vượt trên cầu hẹp, đường cong tầm nhìn hạn chế, nơi giao nhau, phần đường dành cho người đi bộ, khi có người đi bộ qua đường, trong hầm đường bộ…",
+   "quyDinhCanCu": "Điều 14 khoản 6 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-uu-tien",
+   "doiTuong": "xe-may",
+   "chuDe": "uu-tien-coi",
+   "ten": "Không nhường đường hoặc gây cản trở xe ưu tiên",
+   "noiDung": "Không nhường đường hoặc gây cản trở xe được quyền ưu tiên đang phát tín hiệu ưu tiên đi làm nhiệm vụ.",
+   "phat": {
+    "tu": 4000000,
+    "den": 6000000
+   },
+   "truDiem": 4,
+   "canCu": "Điều 7, khoản 7, điểm đ",
+   "quyDinh": "Khi có tín hiệu của xe ưu tiên, phải giảm tốc độ, đi sát lề đường bên phải hoặc dừng lại để nhường đường.",
+   "quyDinhCanCu": "Điều 27 khoản 5 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-den-toi",
+   "doiTuong": "xe-may",
+   "chuDe": "uu-tien-coi",
+   "ten": "Không bật đèn chiếu sáng từ 18 giờ đến 06 giờ hoặc khi trời mưa, sương mù",
+   "noiDung": "Không sử dụng đèn chiếu sáng trong thời gian từ 18 giờ ngày hôm trước đến 06 giờ ngày hôm sau hoặc khi có sương mù, khói, bụi, trời mưa, thời tiết xấu làm hạn chế tầm nhìn.",
+   "phat": {
+    "tu": 200000,
+    "den": 400000
+   },
+   "canCu": "Điều 7, khoản 1, điểm g",
+   "quyDinh": "Phải bật đèn chiếu sáng phía trước từ 18 giờ đến 06 giờ hoặc khi thời tiết xấu hạn chế tầm nhìn.",
+   "quyDinhCanCu": "Điều 20 khoản 1 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-coi-dem",
+   "doiTuong": "xe-may",
+   "chuDe": "uu-tien-coi",
+   "ten": "Sử dụng còi từ 22 giờ đến 05 giờ trong khu đông dân cư",
+   "noiDung": "Sử dụng còi trong thời gian từ 22 giờ ngày hôm trước đến 05 giờ ngày hôm sau trong khu đông dân cư, khu vực cơ sở khám bệnh, chữa bệnh, trừ các xe ưu tiên.",
+   "phat": {
+    "tu": 200000,
+    "den": 400000
+   },
+   "canCu": "Điều 7, khoản 1, điểm i",
+   "quyDinh": "Không sử dụng còi từ 22 giờ đến 05 giờ trong khu đông dân cư, khu vực bệnh viện (trừ xe ưu tiên).",
+   "quyDinhCanCu": "Điều 21 khoản 2 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-dung-do",
+   "doiTuong": "xe-may",
+   "chuDe": "dung-do",
+   "ten": "Dừng, đỗ xe nơi cấm hoặc trên phần đường dành cho người đi bộ",
+   "noiDung": "Dừng xe, đỗ xe trên điểm đón, trả khách, nơi đường bộ giao nhau, trên phần đường dành cho người đi bộ qua đường; dừng xe nơi có biển \"Cấm dừng xe và đỗ xe\"; đỗ xe tại nơi có biển \"Cấm đỗ xe\"…",
+   "phat": {
+    "tu": 400000,
+    "den": 600000
+   },
+   "canCu": "Điều 7, khoản 2, điểm e",
+   "quyDinh": "Không được dừng, đỗ xe trên phần đường dành cho người đi bộ qua đường, nơi đường giao nhau, điểm đón trả khách…",
+   "quyDinhCanCu": "Điều 18 khoản 4 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-tu-tap",
+   "doiTuong": "xe-may",
+   "chuDe": "dung-do",
+   "ten": "Dừng, đỗ xe ở lòng đường gây cản trở; tụ tập từ 03 xe trở lên",
+   "noiDung": "Dừng xe, đỗ xe ở lòng đường gây cản trở giao thông; tụ tập từ 03 xe trở lên ở lòng đường, trong hầm đường bộ; đỗ, để xe ở lòng đường, vỉa hè trái phép.",
+   "phat": {
+    "tu": 400000,
+    "den": 600000
+   },
+   "canCu": "Điều 7, khoản 2, điểm d",
+   "quyDinh": "Khi dừng, đỗ xe không được làm ảnh hưởng đến người đi bộ và các phương tiện khác.",
+   "quyDinhCanCu": "Điều 18 khoản 3 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-quay-dau",
+   "doiTuong": "xe-may",
+   "chuDe": "dung-do",
+   "ten": "Quay đầu xe tại nơi không được quay đầu",
+   "noiDung": "Quay đầu xe tại nơi không được quay đầu xe (trừ trường hợp quay đầu trong hầm đường bộ có mức phạt riêng).",
+   "phat": {
+    "tu": 400000,
+    "den": 600000
+   },
+   "canCu": "Điều 7, khoản 2, điểm k",
+   "quyDinh": "Không được quay đầu xe ở phần đường dành cho người đi bộ qua đường, trên cầu, đường hẹp, đường dốc, đoạn cong khuất tầm nhìn, đường một chiều…",
+   "quyDinhCanCu": "Điều 15 khoản 4 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-tai-nan",
+   "doiTuong": "xe-may",
+   "chuDe": "tai-nan",
+   "ten": "Gây tai nạn mà bỏ chạy, không trợ giúp người bị nạn",
+   "noiDung": "Gây tai nạn giao thông không dừng ngay phương tiện, không giữ nguyên hiện trường, không trợ giúp người bị nạn, không ở lại hiện trường hoặc không đến trình báo ngay với cơ quan công an, Ủy ban nhân dân nơi gần nhất.",
+   "phat": {
+    "tu": 8000000,
+    "den": 10000000
+   },
+   "truDiem": 6,
+   "canCu": "Điều 7, khoản 9, điểm c",
+   "quyDinh": "Người gây tai nạn phải dừng ngay phương tiện, giữ nguyên hiện trường, trợ giúp người bị nạn và báo tin cho công an, cơ sở y tế hoặc Ủy ban nhân dân nơi gần nhất.",
+   "quyDinhCanCu": "Điều 80 khoản 1 Luật TTATGTĐB 2024",
+   "tuKhoa": "bỏ chạy gây tai nạn"
+  },
+  {
+   "id": "xm-lien-quan-tai-nan",
+   "doiTuong": "xe-may",
+   "chuDe": "tai-nan",
+   "ten": "Liên quan đến vụ tai nạn mà không dừng lại, không giữ hiện trường",
+   "noiDung": "Điều khiển xe có liên quan trực tiếp đến vụ tai nạn giao thông mà không dừng ngay phương tiện, không giữ nguyên hiện trường, không trợ giúp người bị nạn.",
+   "phat": {
+    "tu": 1000000,
+    "den": 2000000
+   },
+   "truDiem": 2,
+   "canCu": "Điều 7, khoản 5, điểm a",
+   "quyDinh": "Người liên quan đến vụ tai nạn phải dừng lại, giữ nguyên hiện trường, trợ giúp người bị nạn.",
+   "quyDinhCanCu": "Điều 80 khoản 1 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-duoi-14-16",
+   "doiTuong": "xe-may",
+   "chuDe": "giay-to",
+   "ten": "Người từ đủ 14 đến dưới 16 tuổi điều khiển xe máy",
+   "noiDung": "Người từ đủ 14 tuổi đến dưới 16 tuổi điều khiển xe mô tô, xe gắn máy (hoặc xe ô tô) và các loại xe tương tự.",
+   "hinhThuc": "Phạt cảnh cáo",
+   "canCu": "Điều 18, khoản 1",
+   "quyDinh": "Người đủ 16 tuổi trở lên mới được điều khiển xe gắn máy (xe dưới 50 cm³ hoặc động cơ điện đến 04 kW). Đủ 18 tuổi mới được cấp giấy phép lái xe mô tô.",
+   "quyDinhCanCu": "Điều 59 khoản 1 Luật TTATGTĐB 2024",
+   "phoBien": true,
+   "tuKhoa": "14 tuổi 15 tuổi chưa đủ tuổi dưới 16 tuổi học sinh trung học cơ sở cấp 2"
+  },
+  {
+   "id": "xm-16-18-mo-to",
+   "doiTuong": "xe-may",
+   "chuDe": "giay-to",
+   "ten": "Người từ đủ 16 đến dưới 18 tuổi điều khiển xe mô tô",
+   "noiDung": "Người từ đủ 16 tuổi đến dưới 18 tuổi điều khiển xe mô tô và các loại xe tương tự xe mô tô (sửa đổi bởi Nghị định 238/2026/NĐ-CP, áp dụng từ 15/8/2026).",
+   "phat": {
+    "tu": 400000,
+    "den": 600000
+   },
+   "canCu": "Điều 18, khoản 4, điểm a",
+   "quyDinh": "Từ đủ 16 tuổi chỉ được điều khiển xe gắn máy; đủ 18 tuổi mới được cấp giấy phép lái xe hạng A1, A để lái xe mô tô.",
+   "quyDinhCanCu": "Điều 59 khoản 1 Luật TTATGTĐB 2024",
+   "tuKhoa": "16 tuổi 17 tuổi chưa đủ tuổi dưới 18 tuổi học sinh cấp 3"
+  },
+  {
+   "id": "xm-khong-gplx",
+   "doiTuong": "xe-may",
+   "chuDe": "giay-to",
+   "ten": "Không có giấy phép lái xe (xe mô tô đến 125 cm³)",
+   "noiDung": "Người điều khiển xe mô tô hai bánh có dung tích xi-lanh đến 125 cm³ hoặc công suất động cơ điện đến 11 kW không có giấy phép lái xe hoặc sử dụng giấy phép lái xe đã bị trừ hết điểm, không do cơ quan có thẩm quyền cấp, bị tẩy xóa, không còn hiệu lực, không phù hợp với loại xe.",
+   "phat": {
+    "tu": 2000000,
+    "den": 4000000
+   },
+   "canCu": "Điều 18, khoản 5, điểm a",
+   "quyDinh": "Người lái xe phải có giấy phép lái xe đang còn điểm, còn hiệu lực, phù hợp với loại xe đang điều khiển (trừ người lái xe gắn máy).",
+   "quyDinhCanCu": "Điều 56 khoản 1 Luật TTATGTĐB 2024",
+   "tuKhoa": "không có bằng lái"
+  },
+  {
+   "id": "xm-khong-gplx-lon",
+   "doiTuong": "xe-may",
+   "chuDe": "giay-to",
+   "ten": "Không có giấy phép lái xe (xe mô tô trên 125 cm³, mô tô ba bánh)",
+   "noiDung": "Người điều khiển xe mô tô hai bánh có dung tích xi-lanh trên 125 cm³ hoặc công suất động cơ điện trên 11 kW, xe mô tô ba bánh không có giấy phép lái xe hoặc giấy phép lái xe không còn hiệu lực, bị tẩy xóa, đã bị trừ hết điểm.",
+   "phat": {
+    "tu": 6000000,
+    "den": 8000000
+   },
+   "canCu": "Điều 18, khoản 7, điểm b",
+   "quyDinh": "Người lái xe phải có giấy phép lái xe phù hợp với loại xe đang điều khiển.",
+   "quyDinhCanCu": "Điều 56 khoản 1 Luật TTATGTĐB 2024",
+   "tuKhoa": "không có bằng lái"
+  },
+  {
+   "id": "xm-bao-hiem",
+   "doiTuong": "xe-may",
+   "chuDe": "giay-to",
+   "ten": "Không có bảo hiểm bắt buộc trách nhiệm dân sự còn hiệu lực",
+   "noiDung": "Người điều khiển xe mô tô, xe gắn máy không có chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới còn hiệu lực.",
+   "phat": {
+    "tu": 200000,
+    "den": 300000
+   },
+   "canCu": "Điều 18, khoản 2, điểm b",
+   "quyDinh": "Khi tham gia giao thông phải mang theo chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới (có thể xuất trình qua tài khoản định danh điện tử).",
+   "quyDinhCanCu": "Điều 56 khoản 1, 3 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-dang-ky",
+   "doiTuong": "xe-may",
+   "chuDe": "giay-to",
+   "ten": "Điều khiển xe không có chứng nhận đăng ký xe",
+   "noiDung": "Điều khiển xe không có chứng nhận đăng ký xe (hoặc bản sao có chứng thực theo quy định) hoặc sử dụng chứng nhận đăng ký xe đã hết hạn, hết hiệu lực.",
+   "phat": {
+    "tu": 2000000,
+    "den": 3000000
+   },
+   "truDiem": 2,
+   "canCu": "Điều 14, khoản 2, điểm a",
+   "quyDinh": "Xe tham gia giao thông phải được cấp chứng nhận đăng ký xe và gắn biển số; người lái xe phải mang theo chứng nhận đăng ký xe.",
+   "quyDinhCanCu": "Điều 35 khoản 1, Điều 56 khoản 1 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-bien-so",
+   "doiTuong": "xe-may",
+   "chuDe": "giay-to",
+   "ten": "Không gắn biển số hoặc gắn biển số không do cơ quan có thẩm quyền cấp",
+   "noiDung": "Điều khiển xe không gắn biển số (đối với loại xe phải gắn biển số); gắn biển số không đúng với chứng nhận đăng ký xe hoặc không do cơ quan có thẩm quyền cấp.",
+   "phat": {
+    "tu": 4000000,
+    "den": 6000000
+   },
+   "boSung": "Tịch thu biển số xe",
+   "truDiem": 6,
+   "canCu": "Điều 14, khoản 3, điểm a",
+   "quyDinh": "Xe tham gia giao thông phải gắn biển số do cơ quan có thẩm quyền cấp. Nghiêm cấm bẻ cong, che lấp, làm thay đổi biển số.",
+   "quyDinhCanCu": "Điều 9 khoản 17, Điều 35 khoản 1 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-guong-coi",
+   "doiTuong": "xe-may",
+   "chuDe": "giay-to",
+   "ten": "Xe không có gương chiếu hậu bên trái, còi, đèn báo hãm",
+   "noiDung": "Điều khiển xe không có còi; đèn soi biển số; đèn báo hãm; gương chiếu hậu bên trái người điều khiển hoặc có nhưng không có tác dụng.",
+   "phat": {
+    "tu": 400000,
+    "den": 600000
+   },
+   "canCu": "Điều 14, khoản 1, điểm a",
+   "quyDinh": "Xe tham gia giao thông phải bảo đảm chất lượng an toàn kỹ thuật.",
+   "quyDinhCanCu": "Điều 35 khoản 1 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xm-giao-xe",
+   "doiTuong": "xe-may",
+   "nhom": "chu-xe",
+   "chuDe": "giay-to",
+   "ten": "Chủ xe giao xe cho người không đủ điều kiện điều khiển",
+   "noiDung": "Chủ xe mô tô, xe gắn máy giao xe hoặc để cho người không đủ điều kiện (chưa đủ tuổi, không có giấy phép lái xe phù hợp…) điều khiển xe tham gia giao thông.",
+   "phat": {
+    "tu": 8000000,
+    "den": 10000000
+   },
+   "boSung": "Mức phạt với chủ xe là cá nhân; tổ chức bị phạt từ 16.000.000 đến 20.000.000 đồng",
+   "canCu": "Điều 32, khoản 10",
+   "quyDinh": "Nghiêm cấm giao xe cho người không đủ điều kiện theo quy định để điều khiển xe tham gia giao thông.",
+   "quyDinhCanCu": "Điều 9 khoản 7 Luật TTATGTĐB 2024",
+   "phoBien": true,
+   "tuKhoa": "cho mượn xe bố mẹ giao xe cho con chưa đủ tuổi"
+  },
+  {
+   "id": "xm-am-thanh",
+   "doiTuong": "xe-may",
+   "nhom": "chu-xe",
+   "chuDe": "uu-tien-coi",
+   "ten": "Lắp thiết bị âm thanh, ánh sáng trên xe gây mất trật tự",
+   "noiDung": "Chủ xe mô tô, xe gắn máy lắp đặt, sử dụng thiết bị âm thanh, ánh sáng trên xe gây mất trật tự, an toàn giao thông đường bộ.",
+   "phat": {
+    "tu": 800000,
+    "den": 1000000
+   },
+   "boSung": "Mức phạt với cá nhân; tổ chức bị phạt từ 1.600.000 đến 2.000.000 đồng",
+   "canCu": "Điều 32, khoản 3, điểm c",
+   "quyDinh": "Nghiêm cấm lắp đặt, sử dụng thiết bị âm thanh, ánh sáng gây mất trật tự, an toàn giao thông.",
+   "quyDinhCanCu": "Điều 9 khoản 16 Luật TTATGTĐB 2024",
+   "tuKhoa": "độ đèn độ loa"
+  },
+  {
+   "id": "xm-dua-xe",
+   "doiTuong": "xe-may",
+   "chuDe": "nguy-hiem",
+   "ten": "Đua xe mô tô, xe gắn máy trái phép",
+   "noiDung": "Đua xe gắn máy, xe mô tô trái phép trên đường giao thông.",
+   "hinhThuc": "Tịch thu phương tiện",
+   "boSung": "Đua xe mô tô còn bị tước quyền sử dụng giấy phép lái xe từ 22 đến 24 tháng",
+   "canCu": "Điều 35, khoản 3",
+   "quyDinh": "Nghiêm cấm đua xe, tổ chức đua xe, xúi giục, giúp sức, cổ vũ đua xe trái phép.",
+   "quyDinhCanCu": "Điều 9 khoản 5 Luật TTATGTĐB 2024",
+   "tuKhoa": "đua xe"
+  },
+  {
+   "id": "ot-den-tin-hieu",
+   "doiTuong": "o-to",
+   "chuDe": "tin-hieu",
+   "ten": "Không chấp hành hiệu lệnh của đèn tín hiệu giao thông",
+   "noiDung": "Không chấp hành hiệu lệnh của đèn tín hiệu giao thông.",
+   "phat": {
+    "tu": 18000000,
+    "den": 20000000
+   },
+   "truDiem": 4,
+   "canCu": "Điều 6, khoản 9, điểm b",
+   "quyDinh": "Đèn đỏ là cấm đi. Đèn vàng phải dừng trước vạch dừng, trừ khi đã ở trên hoặc đã qua vạch dừng.",
+   "quyDinhCanCu": "Điều 11 khoản 4 Luật TTATGTĐB 2024",
+   "phoBien": true,
+   "tuKhoa": "vượt đèn đỏ đèn đỏ đèn vàng"
+  },
+  {
+   "id": "ot-nguoi-dieu-khien",
+   "doiTuong": "o-to",
+   "chuDe": "tin-hieu",
+   "ten": "Không chấp hành hiệu lệnh của người điều khiển giao thông",
+   "noiDung": "Không chấp hành hiệu lệnh, hướng dẫn của người điều khiển giao thông hoặc người kiểm soát giao thông.",
+   "phat": {
+    "tu": 18000000,
+    "den": 20000000
+   },
+   "truDiem": 4,
+   "canCu": "Điều 6, khoản 9, điểm c",
+   "quyDinh": "Hiệu lệnh của người điều khiển giao thông có thứ tự ưu tiên cao nhất.",
+   "quyDinhCanCu": "Điều 11 khoản 2 Luật TTATGTĐB 2024",
+   "tuKhoa": "cảnh sát giao thông csgt"
+  },
+  {
+   "id": "ot-bien-bao",
+   "doiTuong": "o-to",
+   "chuDe": "tin-hieu",
+   "ten": "Không chấp hành biển báo hiệu, vạch kẻ đường",
+   "noiDung": "Không chấp hành hiệu lệnh, chỉ dẫn của biển báo hiệu, vạch kẻ đường (trừ các hành vi có mức phạt riêng).",
+   "phat": {
+    "tu": 400000,
+    "den": 600000
+   },
+   "canCu": "Điều 6, khoản 1, điểm a",
+   "quyDinh": "Người tham gia giao thông phải chấp hành báo hiệu đường bộ.",
+   "quyDinhCanCu": "Điều 11 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-con-1",
+   "doiTuong": "o-to",
+   "chuDe": "nong-do-con",
+   "ten": "Có nồng độ cồn nhưng chưa vượt quá 50 mg/100 ml máu",
+   "noiDung": "Điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn nhưng chưa vượt quá 50 miligam/100 mililít máu hoặc chưa vượt quá 0,25 miligam/1 lít khí thở.",
+   "phat": {
+    "tu": 6000000,
+    "den": 8000000
+   },
+   "truDiem": 4,
+   "canCu": "Điều 6, khoản 6, điểm c",
+   "quyDinh": "Nghiêm cấm điều khiển phương tiện mà trong máu hoặc hơi thở có nồng độ cồn.",
+   "quyDinhCanCu": "Điều 9 khoản 2 Luật TTATGTĐB 2024",
+   "phoBien": true,
+   "tuKhoa": "rượu bia uống rượu nhậu"
+  },
+  {
+   "id": "ot-con-2",
+   "doiTuong": "o-to",
+   "chuDe": "nong-do-con",
+   "ten": "Nồng độ cồn vượt quá 50 đến 80 mg/100 ml máu",
+   "noiDung": "Điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá 50 miligam đến 80 miligam/100 mililít máu hoặc vượt quá 0,25 miligam đến 0,4 miligam/1 lít khí thở.",
+   "phat": {
+    "tu": 18000000,
+    "den": 20000000
+   },
+   "truDiem": 10,
+   "canCu": "Điều 6, khoản 9, điểm a",
+   "quyDinh": "Nghiêm cấm điều khiển phương tiện mà trong máu hoặc hơi thở có nồng độ cồn.",
+   "quyDinhCanCu": "Điều 9 khoản 2 Luật TTATGTĐB 2024",
+   "tuKhoa": "rượu bia uống rượu nhậu"
+  },
+  {
+   "id": "ot-con-3",
+   "doiTuong": "o-to",
+   "chuDe": "nong-do-con",
+   "ten": "Nồng độ cồn vượt quá 80 mg/100 ml máu",
+   "noiDung": "Điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn vượt quá 80 miligam/100 mililít máu hoặc vượt quá 0,4 miligam/1 lít khí thở.",
+   "phat": {
+    "tu": 30000000,
+    "den": 40000000
+   },
+   "boSung": "Tước quyền sử dụng giấy phép lái xe từ 22 đến 24 tháng",
+   "canCu": "Điều 6, khoản 11, điểm a",
+   "quyDinh": "Nghiêm cấm điều khiển phương tiện mà trong máu hoặc hơi thở có nồng độ cồn.",
+   "quyDinhCanCu": "Điều 9 khoản 2 Luật TTATGTĐB 2024",
+   "tuKhoa": "rượu bia uống rượu nhậu say xỉn"
+  },
+  {
+   "id": "ot-ma-tuy",
+   "doiTuong": "o-to",
+   "chuDe": "nong-do-con",
+   "ten": "Trong cơ thể có chất ma túy khi lái xe",
+   "noiDung": "Điều khiển xe trên đường mà trong cơ thể có chất ma túy hoặc chất kích thích khác mà pháp luật cấm sử dụng.",
+   "phat": {
+    "tu": 30000000,
+    "den": 40000000
+   },
+   "boSung": "Tước quyền sử dụng giấy phép lái xe từ 22 đến 24 tháng",
+   "canCu": "Điều 6, khoản 11, điểm c",
+   "quyDinh": "Nghiêm cấm điều khiển phương tiện mà trong cơ thể có chất ma túy hoặc chất kích thích bị cấm.",
+   "quyDinhCanCu": "Điều 9 khoản 3 Luật TTATGTĐB 2024",
+   "tuKhoa": "ma túy thuốc lắc"
+  },
+  {
+   "id": "ot-day-dai",
+   "doiTuong": "o-to",
+   "chuDe": "mu-bao-hiem",
+   "ten": "Người lái xe không thắt dây đai an toàn",
+   "noiDung": "Không thắt dây đai an toàn khi điều khiển xe chạy trên đường.",
+   "phat": {
+    "tu": 800000,
+    "den": 1000000
+   },
+   "canCu": "Điều 6, khoản 3, điểm k",
+   "quyDinh": "Người lái xe và người được chở trên xe ô tô phải thắt dây đai an toàn tại những chỗ có trang bị dây đai.",
+   "quyDinhCanCu": "Điều 10 khoản 2 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-cho-day-dai",
+   "doiTuong": "o-to",
+   "chuDe": "mu-bao-hiem",
+   "ten": "Chở người trên xe không thắt dây đai an toàn",
+   "noiDung": "Chở người trên xe ô tô không thắt dây đai an toàn (tại vị trí có trang bị dây đai an toàn) khi xe đang chạy.",
+   "phat": {
+    "tu": 800000,
+    "den": 1000000
+   },
+   "canCu": "Điều 6, khoản 3, điểm l",
+   "quyDinh": "Người được chở trên xe ô tô phải thắt dây đai an toàn tại những chỗ có trang bị.",
+   "quyDinhCanCu": "Điều 10 khoản 2 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-tre-em-ghe-truoc",
+   "doiTuong": "o-to",
+   "chuDe": "mu-bao-hiem",
+   "ten": "Cho trẻ em dưới 10 tuổi, cao dưới 1,35 m ngồi cùng hàng ghế với người lái",
+   "noiDung": "Chở trẻ em dưới 10 tuổi và chiều cao dưới 1,35 mét trên xe ô tô ngồi cùng hàng ghế với người lái xe (trừ loại xe ô tô chỉ có một hàng ghế) (sửa đổi bởi Nghị định 238/2026/NĐ-CP).",
+   "phat": {
+    "tu": 800000,
+    "den": 1000000
+   },
+   "canCu": "Điều 6, khoản 3, điểm m",
+   "quyDinh": "Khi chở trẻ em dưới 10 tuổi và cao dưới 1,35 m, không cho trẻ ngồi cùng hàng ghế với người lái (trừ xe chỉ có một hàng ghế); phải dùng thiết bị an toàn phù hợp cho trẻ (trừ xe kinh doanh vận tải hành khách).",
+   "quyDinhCanCu": "Điều 10 khoản 3 Luật TTATGTĐB 2024 (sửa đổi bởi Luật 118/2025/QH15, áp dụng từ 01/7/2026)",
+   "tuKhoa": "trẻ em ghế trước"
+  },
+  {
+   "id": "ot-tre-em-thiet-bi",
+   "doiTuong": "o-to",
+   "chuDe": "mu-bao-hiem",
+   "ten": "Chở trẻ em dưới 10 tuổi, cao dưới 1,35 m mà không dùng thiết bị an toàn",
+   "noiDung": "Chở trẻ em dưới 10 tuổi và chiều cao dưới 1,35 mét trên xe ô tô mà không sử dụng thiết bị an toàn phù hợp cho trẻ em (không áp dụng với xe kinh doanh vận tải hành khách) (khoản 1a, bổ sung bởi Nghị định 238/2026/NĐ-CP).",
+   "hinhThuc": "Phạt cảnh cáo",
+   "canCu": "Điều 6, khoản 1a",
+   "quyDinh": "Người lái xe phải sử dụng, hướng dẫn sử dụng thiết bị an toàn phù hợp cho trẻ em.",
+   "quyDinhCanCu": "Điều 10 khoản 3 Luật TTATGTĐB 2024 (sửa đổi bởi Luật 118/2025/QH15)",
+   "tuKhoa": "trẻ em ghế ngồi an toàn"
+  },
+  {
+   "id": "ot-toc-do-1",
+   "doiTuong": "o-to",
+   "chuDe": "toc-do",
+   "ten": "Chạy quá tốc độ quy định từ 05 km/h đến dưới 10 km/h",
+   "noiDung": "Điều khiển xe chạy quá tốc độ quy định từ 05 km/h đến dưới 10 km/h.",
+   "phat": {
+    "tu": 800000,
+    "den": 1000000
+   },
+   "canCu": "Điều 6, khoản 3, điểm a",
+   "quyDinh": "Phải chấp hành quy định về tốc độ và khoảng cách an toàn.",
+   "quyDinhCanCu": "Điều 12 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-toc-do-2",
+   "doiTuong": "o-to",
+   "chuDe": "toc-do",
+   "ten": "Chạy quá tốc độ quy định từ 10 km/h đến 20 km/h",
+   "noiDung": "Điều khiển xe chạy quá tốc độ quy định từ 10 km/h đến 20 km/h.",
+   "phat": {
+    "tu": 4000000,
+    "den": 6000000
+   },
+   "truDiem": 2,
+   "canCu": "Điều 6, khoản 5, điểm đ",
+   "quyDinh": "Phải chấp hành quy định về tốc độ.",
+   "quyDinhCanCu": "Điều 12 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-toc-do-3",
+   "doiTuong": "o-to",
+   "chuDe": "toc-do",
+   "ten": "Chạy quá tốc độ quy định trên 20 km/h đến 35 km/h",
+   "noiDung": "Điều khiển xe chạy quá tốc độ quy định trên 20 km/h đến 35 km/h.",
+   "phat": {
+    "tu": 6000000,
+    "den": 8000000
+   },
+   "truDiem": 4,
+   "canCu": "Điều 6, khoản 6, điểm a",
+   "quyDinh": "Phải chấp hành quy định về tốc độ.",
+   "quyDinhCanCu": "Điều 12 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-toc-do-4",
+   "doiTuong": "o-to",
+   "chuDe": "toc-do",
+   "ten": "Chạy quá tốc độ quy định trên 35 km/h",
+   "noiDung": "Điều khiển xe chạy quá tốc độ quy định trên 35 km/h.",
+   "phat": {
+    "tu": 12000000,
+    "den": 14000000
+   },
+   "truDiem": 6,
+   "canCu": "Điều 6, khoản 7, điểm a",
+   "quyDinh": "Phải chấp hành quy định về tốc độ.",
+   "quyDinhCanCu": "Điều 12 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-khoang-cach",
+   "doiTuong": "o-to",
+   "chuDe": "toc-do",
+   "ten": "Không giữ khoảng cách an toàn để xảy ra va chạm",
+   "noiDung": "Không giữ khoảng cách an toàn để xảy ra va chạm với xe chạy liền trước hoặc không giữ khoảng cách theo biển báo \"Cự ly tối thiểu giữa hai xe\".",
+   "phat": {
+    "tu": 2000000,
+    "den": 3000000
+   },
+   "truDiem": 2,
+   "canCu": "Điều 6, khoản 4, điểm l",
+   "quyDinh": "Phải giữ khoảng cách an toàn tối thiểu với xe phía trước cùng làn đường.",
+   "quyDinhCanCu": "Điều 12 khoản 1 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-dien-thoai",
+   "doiTuong": "o-to",
+   "chuDe": "nguy-hiem",
+   "ten": "Dùng tay cầm và sử dụng điện thoại khi lái xe",
+   "noiDung": "Dùng tay cầm và sử dụng điện thoại hoặc các thiết bị điện tử khác khi điều khiển phương tiện tham gia giao thông đang di chuyển trên đường bộ.",
+   "phat": {
+    "tu": 4000000,
+    "den": 6000000
+   },
+   "truDiem": 4,
+   "canCu": "Điều 6, khoản 5, điểm h",
+   "quyDinh": "Nghiêm cấm dùng tay cầm và sử dụng điện thoại khi điều khiển phương tiện đang di chuyển.",
+   "quyDinhCanCu": "Điều 9 khoản 6 Luật TTATGTĐB 2024",
+   "phoBien": true,
+   "tuKhoa": "điện thoại nhắn tin"
+  },
+  {
+   "id": "ot-lang-lach",
+   "doiTuong": "o-to",
+   "chuDe": "nguy-hiem",
+   "ten": "Lạng lách, đánh võng; đuổi nhau; dùng chân điều khiển vô lăng",
+   "noiDung": "Điều khiển xe lạng lách, đánh võng trên đường bộ; chạy quá tốc độ đuổi nhau trên đường bộ; dùng chân điều khiển vô lăng xe khi xe đang chạy.",
+   "phat": {
+    "tu": 40000000,
+    "den": 50000000
+   },
+   "boSung": "Tước quyền sử dụng giấy phép lái xe từ 10 đến 12 tháng. Gây tai nạn: phạt 50–70 triệu đồng. Tái phạm: tịch thu phương tiện",
+   "canCu": "Điều 6, khoản 12",
+   "quyDinh": "Nghiêm cấm điều khiển phương tiện lạng lách, đánh võng, rú ga liên tục.",
+   "quyDinhCanCu": "Điều 9 khoản 5 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-nguoc-chieu",
+   "doiTuong": "o-to",
+   "chuDe": "lan-duong",
+   "ten": "Đi ngược chiều của đường một chiều",
+   "noiDung": "Đi ngược chiều của đường một chiều, đi ngược chiều trên đường có biển \"Cấm đi ngược chiều\".",
+   "phat": {
+    "tu": 18000000,
+    "den": 20000000
+   },
+   "truDiem": 4,
+   "canCu": "Điều 6, khoản 9, điểm d",
+   "quyDinh": "Phải đi bên phải theo chiều đi của mình, đúng phần đường quy định.",
+   "quyDinhCanCu": "Điều 10 khoản 1 Luật TTATGTĐB 2024",
+   "tuKhoa": "ngược chiều"
+  },
+  {
+   "id": "ot-via-he",
+   "doiTuong": "o-to",
+   "chuDe": "lan-duong",
+   "ten": "Điều khiển xe đi trên vỉa hè",
+   "noiDung": "Điều khiển xe đi trên vỉa hè, trừ trường hợp điều khiển xe đi qua vỉa hè để vào nhà, cơ quan.",
+   "phat": {
+    "tu": 6000000,
+    "den": 8000000
+   },
+   "truDiem": 4,
+   "canCu": "Điều 6, khoản 6, điểm d",
+   "quyDinh": "Vỉa hè được sử dụng cho người đi bộ.",
+   "quyDinhCanCu": "Điều 77 khoản 1 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-sai-lan",
+   "doiTuong": "o-to",
+   "chuDe": "lan-duong",
+   "ten": "Không đi bên phải; đi không đúng phần đường, làn đường",
+   "noiDung": "Điều khiển xe không đi bên phải theo chiều đi của mình; đi không đúng phần đường hoặc làn đường quy định; điều khiển xe đi qua dải phân cách cố định ở giữa hai phần đường xe chạy.",
+   "phat": {
+    "tu": 4000000,
+    "den": 6000000
+   },
+   "truDiem": 2,
+   "canCu": "Điều 6, khoản 5, điểm b",
+   "quyDinh": "Phải đi đúng làn đường, phần đường quy định.",
+   "quyDinhCanCu": "Điều 10 khoản 1, Điều 13 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-chuyen-lan",
+   "doiTuong": "o-to",
+   "chuDe": "lan-duong",
+   "ten": "Chuyển làn đường không đúng nơi cho phép hoặc không có tín hiệu",
+   "noiDung": "Chuyển làn đường không đúng nơi cho phép hoặc không có tín hiệu báo trước hoặc chuyển làn đường không đúng quy định \"mỗi lần chuyển làn đường chỉ được phép chuyển sang một làn đường liền kề\".",
+   "phat": {
+    "tu": 600000,
+    "den": 800000
+   },
+   "canCu": "Điều 6, khoản 2, điểm a",
+   "quyDinh": "Chỉ được chuyển làn ở nơi cho phép, mỗi lần một làn liền kề, có tín hiệu báo trước.",
+   "quyDinhCanCu": "Điều 13 khoản 2 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-vuot",
+   "doiTuong": "o-to",
+   "chuDe": "nhuong-duong",
+   "ten": "Vượt xe sai quy định",
+   "noiDung": "Vượt xe trong những trường hợp không được vượt, vượt xe tại đoạn đường có biển cấm vượt; không có tín hiệu trước khi vượt hoặc không sử dụng trong suốt quá trình vượt; vượt bên phải xe khác trong trường hợp không được phép.",
+   "phat": {
+    "tu": 4000000,
+    "den": 6000000
+   },
+   "truDiem": 2,
+   "canCu": "Điều 6, khoản 5, điểm a",
+   "quyDinh": "Khi vượt phải vượt bên trái, có tín hiệu và chỉ vượt khi bảo đảm an toàn.",
+   "quyDinhCanCu": "Điều 14 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-nhuong-di-bo",
+   "doiTuong": "o-to",
+   "chuDe": "nhuong-duong",
+   "ten": "Chuyển hướng không nhường đường cho người đi bộ qua đường",
+   "noiDung": "Chuyển hướng không nhường quyền đi trước cho người đi bộ, xe lăn của người khuyết tật qua đường tại nơi có vạch kẻ đường dành cho người đi bộ; xe thô sơ đang đi trên phần đường dành cho xe thô sơ.",
+   "phat": {
+    "tu": 4000000,
+    "den": 6000000
+   },
+   "truDiem": 2,
+   "canCu": "Điều 6, khoản 5, điểm l",
+   "quyDinh": "Khi chuyển hướng phải nhường đường cho người đi bộ, xe thô sơ, xe đi ngược chiều.",
+   "quyDinhCanCu": "Điều 15 khoản 3 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-duong-nhanh",
+   "doiTuong": "o-to",
+   "chuDe": "nhuong-duong",
+   "ten": "Không nhường đường khi từ đường nhánh ra đường chính",
+   "noiDung": "Không giảm tốc độ (hoặc dừng lại) và nhường đường khi điều khiển xe đi từ đường không ưu tiên ra đường ưu tiên, từ đường nhánh ra đường chính.",
+   "phat": {
+    "tu": 4000000,
+    "den": 6000000
+   },
+   "truDiem": 2,
+   "canCu": "Điều 6, khoản 5, điểm n",
+   "quyDinh": "Xe từ đường nhánh phải nhường đường cho xe đi trên đường chính.",
+   "quyDinhCanCu": "Điều 22 khoản 1 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-uu-tien",
+   "doiTuong": "o-to",
+   "chuDe": "uu-tien-coi",
+   "ten": "Không nhường đường hoặc gây cản trở xe ưu tiên",
+   "noiDung": "Không nhường đường hoặc gây cản trở xe được quyền ưu tiên đang phát tín hiệu ưu tiên đi làm nhiệm vụ.",
+   "phat": {
+    "tu": 6000000,
+    "den": 8000000
+   },
+   "truDiem": 4,
+   "canCu": "Điều 6, khoản 6, điểm b",
+   "quyDinh": "Khi có tín hiệu của xe ưu tiên, phải giảm tốc độ, đi sát lề phải hoặc dừng lại nhường đường.",
+   "quyDinhCanCu": "Điều 27 khoản 5 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-coi",
+   "doiTuong": "o-to",
+   "chuDe": "uu-tien-coi",
+   "ten": "Sử dụng còi, rú ga liên tục; dùng đèn chiếu xa khi gặp người đi bộ",
+   "noiDung": "Sử dụng còi, rú ga liên tục; sử dụng còi hơi; sử dụng đèn chiếu xa khi gặp người đi bộ qua đường, khi đi qua khu dân cư có hệ thống chiếu sáng, khi gặp xe ngược chiều hoặc khi chuyển hướng tại nơi đường giao nhau (trừ xe ưu tiên).",
+   "phat": {
+    "tu": 800000,
+    "den": 1000000
+   },
+   "canCu": "Điều 6, khoản 3, điểm b",
+   "quyDinh": "Không sử dụng còi liên tục; phải chuyển sang đèn chiếu gần khi gặp người đi bộ qua đường, xe ngược chiều.",
+   "quyDinhCanCu": "Điều 20 khoản 2, Điều 21 khoản 2 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-den",
+   "doiTuong": "o-to",
+   "chuDe": "uu-tien-coi",
+   "ten": "Không bật đèn chiếu sáng từ 18 giờ đến 06 giờ",
+   "noiDung": "Không sử dụng hoặc sử dụng không đủ đèn chiếu sáng trong thời gian từ 18 giờ ngày hôm trước đến 06 giờ ngày hôm sau hoặc khi có sương mù, khói, bụi, trời mưa, thời tiết xấu làm hạn chế tầm nhìn.",
+   "phat": {
+    "tu": 800000,
+    "den": 1000000
+   },
+   "canCu": "Điều 6, khoản 3, điểm g",
+   "quyDinh": "Phải bật đèn chiếu sáng phía trước từ 18 giờ đến 06 giờ hoặc khi thời tiết xấu.",
+   "quyDinhCanCu": "Điều 20 khoản 1 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-dung-do",
+   "doiTuong": "o-to",
+   "chuDe": "dung-do",
+   "ten": "Dừng, đỗ xe tại nơi giao nhau, điểm đón trả khách, trước cổng cơ quan",
+   "noiDung": "Dừng xe, đỗ xe tại nơi đường bộ giao nhau hoặc trong phạm vi 05 mét tính từ mép đường giao nhau; điểm đón, trả khách; trước cổng hoặc trong phạm vi 05 mét hai bên cổng trụ sở cơ quan, tổ chức; che khuất biển báo, đèn tín hiệu…",
+   "phat": {
+    "tu": 800000,
+    "den": 1000000
+   },
+   "canCu": "Điều 6, khoản 3, điểm đ",
+   "quyDinh": "Không được dừng, đỗ xe tại nơi giao nhau và trong phạm vi 05 mét từ mép đường giao nhau, điểm đón trả khách, trước cổng cơ quan…",
+   "quyDinhCanCu": "Điều 18 khoản 4 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-do-via-he",
+   "doiTuong": "o-to",
+   "chuDe": "dung-do",
+   "ten": "Đỗ xe trên vỉa hè trái phép, nơi có biển cấm đỗ",
+   "noiDung": "Đỗ xe không sát lề đường, vỉa hè bên phải hoặc cách quá 0,25 mét; đỗ xe trên đường dành riêng cho xe buýt; đỗ, để xe ở vỉa hè trái quy định; đỗ xe nơi có biển \"Cấm đỗ xe\" hoặc \"Cấm dừng xe và đỗ xe\".",
+   "phat": {
+    "tu": 800000,
+    "den": 1000000
+   },
+   "canCu": "Điều 6, khoản 3, điểm e",
+   "quyDinh": "Trên đường phố chỉ được dừng, đỗ xe sát lề đường, vỉa hè phía bên phải; bánh xe gần nhất không cách lề quá 0,25 mét.",
+   "quyDinhCanCu": "Điều 18 khoản 6 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-mo-cua",
+   "doiTuong": "o-to",
+   "chuDe": "dung-do",
+   "ten": "Mở cửa xe không bảo đảm an toàn",
+   "noiDung": "Mở cửa xe, để cửa xe mở không bảo đảm an toàn.",
+   "phat": {
+    "tu": 4000000,
+    "den": 6000000
+   },
+   "truDiem": 2,
+   "canCu": "Điều 6, khoản 5, điểm q",
+   "quyDinh": "Chỉ mở cửa xe khi xe đã dừng, đỗ; phải quan sát phía trước, phía sau và bên phía mở cửa, thấy an toàn mới được mở.",
+   "quyDinhCanCu": "Điều 19 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-cho-noc",
+   "doiTuong": "o-to",
+   "chuDe": "cho-nguoi",
+   "ten": "Chở người trên nóc xe, thùng xe; để người đu bám bên ngoài xe",
+   "noiDung": "Chở người trên thùng xe trái quy định; chở người trên nóc xe; để người đu bám ở cửa xe, bên ngoài thành xe khi xe đang chạy.",
+   "phat": {
+    "tu": 4000000,
+    "den": 6000000
+   },
+   "truDiem": 6,
+   "canCu": "Điều 6, khoản 5, điểm p",
+   "quyDinh": "Chỉ được chở người trên thùng xe ô tô chở hàng trong một số trường hợp luật cho phép (cứu nạn, khẩn cấp…).",
+   "quyDinhCanCu": "Điều 28 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-tai-nan",
+   "doiTuong": "o-to",
+   "chuDe": "tai-nan",
+   "ten": "Gây tai nạn mà bỏ chạy, không trợ giúp người bị nạn",
+   "noiDung": "Gây tai nạn giao thông không dừng ngay phương tiện, không giữ nguyên hiện trường, không trợ giúp người bị nạn, không ở lại hiện trường hoặc không đến trình báo ngay với cơ quan công an, Ủy ban nhân dân nơi gần nhất.",
+   "phat": {
+    "tu": 16000000,
+    "den": 18000000
+   },
+   "truDiem": 6,
+   "canCu": "Điều 6, khoản 8",
+   "quyDinh": "Người gây tai nạn phải dừng ngay, giữ nguyên hiện trường, trợ giúp người bị nạn và báo tin cho cơ quan chức năng.",
+   "quyDinhCanCu": "Điều 80 khoản 1 Luật TTATGTĐB 2024",
+   "tuKhoa": "bỏ chạy gây tai nạn"
+  },
+  {
+   "id": "ot-16-18",
+   "doiTuong": "o-to",
+   "chuDe": "giay-to",
+   "ten": "Người từ đủ 16 đến dưới 18 tuổi lái xe ô tô",
+   "noiDung": "Người từ đủ 16 tuổi đến dưới 18 tuổi điều khiển xe ô tô, xe chở người bốn bánh có gắn động cơ, xe chở hàng bốn bánh có gắn động cơ và các loại xe tương tự xe ô tô.",
+   "phat": {
+    "tu": 4000000,
+    "den": 6000000
+   },
+   "canCu": "Điều 18, khoản 6",
+   "quyDinh": "Đủ 18 tuổi trở lên mới được cấp giấy phép lái xe hạng B để lái xe ô tô.",
+   "quyDinhCanCu": "Điều 59 khoản 1 Luật TTATGTĐB 2024",
+   "tuKhoa": "16 tuổi 17 tuổi chưa đủ tuổi"
+  },
+  {
+   "id": "ot-khong-gplx",
+   "doiTuong": "o-to",
+   "chuDe": "giay-to",
+   "ten": "Lái xe ô tô không có giấy phép lái xe",
+   "noiDung": "Không có giấy phép lái xe hoặc sử dụng giấy phép lái xe đã bị trừ hết điểm, không do cơ quan có thẩm quyền cấp, bị tẩy xóa, không còn hiệu lực.",
+   "phat": {
+    "tu": 18000000,
+    "den": 20000000
+   },
+   "canCu": "Điều 18, khoản 9, điểm b",
+   "quyDinh": "Người lái xe phải có giấy phép lái xe đang còn điểm, còn hiệu lực, phù hợp với loại xe.",
+   "quyDinhCanCu": "Điều 56 khoản 1 Luật TTATGTĐB 2024",
+   "tuKhoa": "không có bằng lái"
+  },
+  {
+   "id": "ot-bao-hiem",
+   "doiTuong": "o-to",
+   "chuDe": "giay-to",
+   "ten": "Không có bảo hiểm bắt buộc trách nhiệm dân sự còn hiệu lực",
+   "noiDung": "Người điều khiển xe ô tô không có chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới còn hiệu lực.",
+   "phat": {
+    "tu": 400000,
+    "den": 600000
+   },
+   "canCu": "Điều 18, khoản 4, điểm c",
+   "quyDinh": "Khi lái xe phải mang theo chứng nhận bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới.",
+   "quyDinhCanCu": "Điều 56 khoản 1 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ot-giao-xe",
+   "doiTuong": "o-to",
+   "nhom": "chu-xe",
+   "chuDe": "giay-to",
+   "ten": "Chủ xe giao xe ô tô cho người không đủ điều kiện điều khiển",
+   "noiDung": "Chủ xe ô tô giao xe hoặc để cho người không đủ điều kiện (chưa đủ tuổi, không có giấy phép lái xe phù hợp, đang bị tước giấy phép lái xe…) điều khiển xe tham gia giao thông.",
+   "phat": {
+    "tu": 28000000,
+    "den": 30000000
+   },
+   "boSung": "Mức phạt với chủ xe là cá nhân; tổ chức bị phạt gấp đôi",
+   "canCu": "Điều 32, khoản 14, điểm l",
+   "quyDinh": "Nghiêm cấm giao xe cho người không đủ điều kiện theo quy định để điều khiển xe tham gia giao thông.",
+   "quyDinhCanCu": "Điều 9 khoản 7 Luật TTATGTĐB 2024",
+   "tuKhoa": "cho mượn xe"
+  },
+  {
+   "id": "xd-sai-phan-duong",
+   "doiTuong": "khac",
+   "nhom": "xe-dap",
+   "chuDe": "lan-duong",
+   "ten": "Đi xe đạp không đi bên phải, đi sai phần đường",
+   "noiDung": "Người điều khiển xe đạp, xe đạp máy, xe thô sơ không đi bên phải theo chiều đi của mình, đi không đúng phần đường quy định.",
+   "phat": {
+    "tu": 100000,
+    "den": 200000
+   },
+   "canCu": "Điều 9, khoản 1, điểm a",
+   "quyDinh": "Người điều khiển xe thô sơ chỉ được đi hàng một; nơi có phần đường dành cho xe thô sơ thì phải đi đúng phần đường đó.",
+   "quyDinhCanCu": "Điều 31 khoản 4 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xd-dung-dot-ngot",
+   "doiTuong": "khac",
+   "nhom": "xe-dap",
+   "chuDe": "nhuong-duong",
+   "ten": "Dừng xe đột ngột; chuyển hướng không báo hiệu trước",
+   "noiDung": "Người điều khiển xe đạp, xe đạp máy dừng xe đột ngột; chuyển hướng không báo hiệu trước.",
+   "phat": {
+    "tu": 100000,
+    "den": 200000
+   },
+   "canCu": "Điều 9, khoản 1, điểm b",
+   "quyDinh": "Trước khi chuyển hướng phải quan sát, giảm tốc độ và có tín hiệu bằng tay theo hướng rẽ (với xe không có đèn báo rẽ).",
+   "quyDinhCanCu": "Điều 15 khoản 2 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xd-bien-bao",
+   "doiTuong": "khac",
+   "nhom": "xe-dap",
+   "chuDe": "tin-hieu",
+   "ten": "Đi xe đạp không chấp hành biển báo, vạch kẻ đường",
+   "noiDung": "Không chấp hành hiệu lệnh hoặc chỉ dẫn của biển báo hiệu, vạch kẻ đường.",
+   "phat": {
+    "tu": 100000,
+    "den": 200000
+   },
+   "canCu": "Điều 9, khoản 1, điểm c",
+   "quyDinh": "Phải chấp hành báo hiệu đường bộ.",
+   "quyDinhCanCu": "Điều 11 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xd-den-do",
+   "doiTuong": "khac",
+   "nhom": "xe-dap",
+   "chuDe": "tin-hieu",
+   "ten": "Đi xe đạp vượt đèn đỏ",
+   "noiDung": "Người điều khiển xe đạp, xe đạp máy, xe thô sơ không chấp hành hiệu lệnh của đèn tín hiệu giao thông.",
+   "phat": {
+    "tu": 150000,
+    "den": 250000
+   },
+   "canCu": "Điều 9, khoản 2, điểm đ",
+   "quyDinh": "Đèn đỏ là cấm đi; đèn vàng phải dừng trước vạch dừng.",
+   "quyDinhCanCu": "Điều 11 khoản 4 Luật TTATGTĐB 2024",
+   "phoBien": true,
+   "tuKhoa": "vượt đèn đỏ đèn đỏ"
+  },
+  {
+   "id": "xd-csgt",
+   "doiTuong": "khac",
+   "nhom": "xe-dap",
+   "chuDe": "tin-hieu",
+   "ten": "Đi xe đạp không chấp hành hiệu lệnh của người điều khiển giao thông",
+   "noiDung": "Không chấp hành hiệu lệnh, chỉ dẫn của người điều khiển giao thông hoặc người kiểm soát giao thông.",
+   "phat": {
+    "tu": 150000,
+    "den": 250000
+   },
+   "canCu": "Điều 9, khoản 2, điểm b",
+   "quyDinh": "Hiệu lệnh của người điều khiển giao thông có thứ tự ưu tiên cao nhất.",
+   "quyDinhCanCu": "Điều 11 khoản 2 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xd-dan-hang",
+   "doiTuong": "khac",
+   "nhom": "xe-dap",
+   "chuDe": "lan-duong",
+   "ten": "Đi xe đạp dàn hàng ngang từ 03 xe trở lên",
+   "noiDung": "Điều khiển xe đạp, xe đạp máy đi dàn hàng ngang từ 03 xe trở lên; xe thô sơ khác đi dàn hàng ngang từ 02 xe trở lên.",
+   "phat": {
+    "tu": 100000,
+    "den": 200000
+   },
+   "canCu": "Điều 9, khoản 1, điểm g",
+   "quyDinh": "Xe thô sơ chỉ được đi hàng một.",
+   "quyDinhCanCu": "Điều 31 khoản 4 Luật TTATGTĐB 2024",
+   "phoBien": true,
+   "tuKhoa": "dàn hàng ngang đi hàng ba đi hàng hai"
+  },
+  {
+   "id": "xd-dien-thoai",
+   "doiTuong": "khac",
+   "nhom": "xe-dap",
+   "chuDe": "nguy-hiem",
+   "ten": "Đi xe đạp vừa đi vừa dùng điện thoại, che ô",
+   "noiDung": "Người điều khiển xe đạp, xe đạp máy sử dụng ô (dù), dùng tay cầm và sử dụng điện thoại hoặc các thiết bị điện tử khác; chở người ngồi trên xe sử dụng ô (dù).",
+   "phat": {
+    "tu": 100000,
+    "den": 200000
+   },
+   "canCu": "Điều 9, khoản 1, điểm h",
+   "quyDinh": "Người điều khiển xe đạp, xe đạp máy không được sử dụng ô, điện thoại khi đang đi trên đường.",
+   "quyDinhCanCu": "Điều 9 khoản 6, Điều 31 khoản 2 Luật TTATGTĐB 2024",
+   "phoBien": true,
+   "tuKhoa": "điện thoại tai nghe nhắn tin che ô"
+  },
+  {
+   "id": "xd-den",
+   "doiTuong": "khac",
+   "nhom": "xe-dap",
+   "chuDe": "uu-tien-coi",
+   "ten": "Đi xe đạp ban đêm không có đèn hoặc báo hiệu",
+   "noiDung": "Điều khiển xe thô sơ trong thời gian từ 18 giờ ngày hôm trước đến 06 giờ ngày hôm sau không sử dụng đèn hoặc không có báo hiệu ở phía trước và phía sau xe.",
+   "phat": {
+    "tu": 100000,
+    "den": 200000
+   },
+   "canCu": "Điều 9, khoản 1, điểm i",
+   "quyDinh": "Từ 18 giờ đến 06 giờ, xe thô sơ phải sử dụng đèn hoặc có báo hiệu ở phía trước và phía sau xe.",
+   "quyDinhCanCu": "Điều 31 khoản 4 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xd-cho-qua",
+   "doiTuong": "khac",
+   "nhom": "xe-dap",
+   "chuDe": "cho-nguoi",
+   "ten": "Xe đạp, xe đạp điện chở quá số người quy định",
+   "noiDung": "Xe đạp, xe đạp máy, xe xích lô chở quá số người quy định, trừ trường hợp chở người bệnh đi cấp cứu.",
+   "phat": {
+    "tu": 100000,
+    "den": 200000
+   },
+   "canCu": "Điều 9, khoản 1, điểm o",
+   "quyDinh": "Xe đạp, xe đạp máy chỉ được chở một người; nếu chở thêm một trẻ em dưới 07 tuổi thì được chở tối đa hai người.",
+   "quyDinhCanCu": "Điều 31 khoản 1 Luật TTATGTĐB 2024",
+   "tuKhoa": "chở hai chở 2 người"
+  },
+  {
+   "id": "xd-buong-tay",
+   "doiTuong": "khac",
+   "nhom": "xe-dap",
+   "chuDe": "nguy-hiem",
+   "ten": "Đi xe đạp buông cả hai tay; chuyển hướng đột ngột trước đầu xe cơ giới",
+   "noiDung": "Điều khiển xe đạp, xe đạp máy buông cả hai tay; chuyển hướng đột ngột trước đầu xe cơ giới đang chạy; dùng chân điều khiển xe đạp, xe đạp máy.",
+   "phat": {
+    "tu": 150000,
+    "den": 250000
+   },
+   "canCu": "Điều 9, khoản 2, điểm a",
+   "quyDinh": "Người điều khiển xe đạp, xe đạp máy không được buông cả hai tay, dùng chân điều khiển xe.",
+   "quyDinhCanCu": "Điều 31 khoản 2, Điều 33 khoản 3 Luật TTATGTĐB 2024",
+   "phoBien": true,
+   "tuKhoa": "buông tay thả tay"
+  },
+  {
+   "id": "xd-bam-keo",
+   "doiTuong": "khac",
+   "nhom": "xe-dap",
+   "chuDe": "cho-nguoi",
+   "ten": "Đi xe đạp bám, kéo, đẩy xe khác; mang vác vật cồng kềnh",
+   "noiDung": "Người đang điều khiển xe hoặc chở người ngồi trên xe bám, kéo, đẩy xe khác, vật khác, mang vác vật cồng kềnh; điều khiển xe kéo theo xe khác, vật khác.",
+   "phat": {
+    "tu": 150000,
+    "den": 250000
+   },
+   "canCu": "Điều 9, khoản 2, điểm c",
+   "quyDinh": "Không được dùng xe để kéo, đẩy xe khác, mang vác vật cồng kềnh.",
+   "quyDinhCanCu": "Điều 31 khoản 2 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xd-lang-lach",
+   "doiTuong": "khac",
+   "nhom": "xe-dap",
+   "chuDe": "nguy-hiem",
+   "ten": "Đi xe đạp lạng lách, đánh võng; đuổi nhau trên đường",
+   "noiDung": "Điều khiển xe lạng lách, đánh võng; đuổi nhau trên đường.",
+   "phat": {
+    "tu": 300000,
+    "den": 400000
+   },
+   "canCu": "Điều 9, khoản 3, điểm a",
+   "quyDinh": "Nghiêm cấm điều khiển phương tiện lạng lách, đánh võng.",
+   "quyDinhCanCu": "Điều 9 khoản 5 Luật TTATGTĐB 2024",
+   "phoBien": true,
+   "tuKhoa": "lạng lách đánh võng đuổi nhau"
+  },
+  {
+   "id": "xd-mot-banh",
+   "doiTuong": "khac",
+   "nhom": "xe-dap",
+   "chuDe": "nguy-hiem",
+   "ten": "Đi xe đạp bằng một bánh",
+   "noiDung": "Đi xe bằng một bánh đối với xe đạp, xe đạp máy; đi xe bằng hai bánh đối với xe xích lô.",
+   "phat": {
+    "tu": 300000,
+    "den": 400000
+   },
+   "canCu": "Điều 9, khoản 3, điểm b",
+   "quyDinh": "Không được đi xe bằng một bánh.",
+   "quyDinhCanCu": "Điều 31 khoản 2, Điều 33 khoản 3 Luật TTATGTĐB 2024",
+   "tuKhoa": "bốc đầu một bánh"
+  },
+  {
+   "id": "xd-nguoc-chieu",
+   "doiTuong": "khac",
+   "nhom": "xe-dap",
+   "chuDe": "lan-duong",
+   "ten": "Đi xe đạp vào đường cấm, đi ngược chiều đường một chiều",
+   "noiDung": "Đi vào khu vực cấm, đường có biển báo hiệu cấm đi vào đối với loại phương tiện đang điều khiển; đi ngược chiều của đường một chiều, đường có biển \"Cấm đi ngược chiều\".",
+   "phat": {
+    "tu": 300000,
+    "den": 400000
+   },
+   "canCu": "Điều 9, khoản 3, điểm c",
+   "quyDinh": "Phải đi bên phải theo chiều đi, đúng phần đường; chấp hành biển cấm.",
+   "quyDinhCanCu": "Điều 10 khoản 1 Luật TTATGTĐB 2024",
+   "tuKhoa": "ngược chiều"
+  },
+  {
+   "id": "xd-mu",
+   "doiTuong": "khac",
+   "nhom": "xe-dap",
+   "chuDe": "mu-bao-hiem",
+   "ten": "Đi xe đạp điện (xe đạp máy) không đội mũ bảo hiểm",
+   "noiDung": "Người điều khiển xe đạp máy (kể cả xe đạp điện) không đội \"mũ bảo hiểm cho người đi mô tô, xe máy\" hoặc đội không cài quai đúng quy cách khi tham gia giao thông trên đường bộ.",
+   "phat": {
+    "tu": 400000,
+    "den": 600000
+   },
+   "canCu": "Điều 9, khoản 4, điểm d",
+   "quyDinh": "Người điều khiển, người được chở trên xe đạp máy phải đội mũ bảo hiểm đúng quy chuẩn và cài quai đúng quy cách.",
+   "quyDinhCanCu": "Điều 31 khoản 3 Luật TTATGTĐB 2024",
+   "phoBien": true,
+   "tuKhoa": "mũ nón đội mũ xe đạp điện"
+  },
+  {
+   "id": "xd-cho-khong-mu",
+   "doiTuong": "khac",
+   "nhom": "xe-dap",
+   "chuDe": "mu-bao-hiem",
+   "ten": "Xe đạp điện chở người ngồi sau không đội mũ bảo hiểm",
+   "noiDung": "Chở người ngồi trên xe đạp máy không đội \"mũ bảo hiểm cho người đi mô tô, xe máy\" hoặc đội không cài quai đúng quy cách, trừ trường hợp chở người bệnh đi cấp cứu, trẻ em dưới 06 tuổi, áp giải người vi phạm pháp luật.",
+   "phat": {
+    "tu": 400000,
+    "den": 600000
+   },
+   "canCu": "Điều 9, khoản 4, điểm đ",
+   "quyDinh": "Người được chở trên xe đạp máy cũng phải đội mũ bảo hiểm.",
+   "quyDinhCanCu": "Điều 31 khoản 3 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xd-con",
+   "doiTuong": "khac",
+   "nhom": "xe-dap",
+   "chuDe": "nong-do-con",
+   "ten": "Đi xe đạp, xe đạp điện khi có nồng độ cồn",
+   "noiDung": "Điều khiển xe trên đường mà trong máu hoặc hơi thở có nồng độ cồn: chưa vượt quá 50 mg/100 ml máu phạt 100.000–200.000 đồng (khoản 1 điểm p); trên 50 đến 80 mg phạt 300.000–400.000 đồng (khoản 3 điểm d); trên 80 mg phạt 400.000–600.000 đồng (khoản 4 điểm b).",
+   "phat": {
+    "tu": 100000,
+    "den": 600000
+   },
+   "canCu": "Điều 9, khoản 1, 3, 4, điểm p, d, b",
+   "quyDinh": "Nghiêm cấm điều khiển phương tiện (kể cả xe đạp) mà trong máu hoặc hơi thở có nồng độ cồn.",
+   "quyDinhCanCu": "Điều 9 khoản 2 Luật TTATGTĐB 2024",
+   "tuKhoa": "rượu bia uống rượu"
+  },
+  {
+   "id": "xd-tai-nan",
+   "doiTuong": "khac",
+   "nhom": "xe-dap",
+   "chuDe": "tai-nan",
+   "ten": "Đi xe đạp gây tai nạn mà bỏ chạy",
+   "noiDung": "Gây tai nạn giao thông không dừng ngay phương tiện, không giữ nguyên hiện trường, không trợ giúp người bị nạn, không ở lại hiện trường hoặc không đến trình báo ngay với cơ quan công an, Ủy ban nhân dân nơi gần nhất.",
+   "phat": {
+    "tu": 400000,
+    "den": 600000
+   },
+   "canCu": "Điều 9, khoản 4, điểm a",
+   "quyDinh": "Người gây tai nạn phải dừng lại, giữ nguyên hiện trường, trợ giúp người bị nạn và báo tin cho cơ quan chức năng.",
+   "quyDinhCanCu": "Điều 80 khoản 1 Luật TTATGTĐB 2024",
+   "tuKhoa": "bỏ chạy gây tai nạn"
+  },
+  {
+   "id": "xd-cao-toc",
+   "doiTuong": "khac",
+   "nhom": "xe-dap",
+   "chuDe": "lan-duong",
+   "ten": "Đi xe đạp vào đường cao tốc",
+   "noiDung": "Người điều khiển xe đạp, xe đạp máy, xe thô sơ đi vào đường cao tốc, trừ phương tiện phục vụ việc quản lý, bảo trì đường cao tốc.",
+   "phat": {
+    "tu": 800000,
+    "den": 1200000
+   },
+   "canCu": "Điều 9, khoản 5",
+   "quyDinh": "Xe thô sơ, người đi bộ không được đi trên đường cao tốc.",
+   "quyDinhCanCu": "Điều 25 khoản 3 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "xd-dua-xe",
+   "doiTuong": "khac",
+   "nhom": "xe-dap",
+   "chuDe": "nguy-hiem",
+   "ten": "Đua xe đạp, xe đạp điện trái phép",
+   "noiDung": "Đua xe đạp, xe đạp máy (kể cả xe đạp điện) trái phép trên đường giao thông.",
+   "hinhThuc": "Tịch thu phương tiện",
+   "canCu": "Điều 35, khoản 3, điểm a",
+   "quyDinh": "Nghiêm cấm đua xe trái phép.",
+   "quyDinhCanCu": "Điều 9 khoản 5 Luật TTATGTĐB 2024",
+   "tuKhoa": "đua xe"
+  },
+  {
+   "id": "db-sai-noi",
+   "doiTuong": "khac",
+   "nhom": "di-bo",
+   "chuDe": "lan-duong",
+   "ten": "Đi bộ sai phần đường, qua đường không đúng nơi, vượt dải phân cách",
+   "noiDung": "Người đi bộ không đi đúng phần đường quy định; vượt qua dải phân cách; đi qua đường không đúng nơi quy định; đi qua đường không có tín hiệu bằng tay theo quy định.",
+   "phat": {
+    "tu": 150000,
+    "den": 250000
+   },
+   "canCu": "Điều 10, khoản 1, điểm a",
+   "quyDinh": "Người đi bộ phải đi trên vỉa hè, lề đường; chỉ qua đường ở nơi có đèn tín hiệu, vạch kẻ đường, cầu vượt hoặc hầm đi bộ. Nơi không có thì phải quan sát và giơ tay báo hiệu khi qua đường. Không được vượt qua dải phân cách.",
+   "quyDinhCanCu": "Điều 30 khoản 1 Luật TTATGTĐB 2024",
+   "phoBien": true,
+   "tuKhoa": "qua đường sang đường dải phân cách"
+  },
+  {
+   "id": "db-den",
+   "doiTuong": "khac",
+   "nhom": "di-bo",
+   "chuDe": "tin-hieu",
+   "ten": "Đi bộ không chấp hành đèn tín hiệu, biển báo, vạch kẻ đường",
+   "noiDung": "Người đi bộ không chấp hành hiệu lệnh hoặc chỉ dẫn của đèn tín hiệu, biển báo hiệu, vạch kẻ đường.",
+   "phat": {
+    "tu": 150000,
+    "den": 250000
+   },
+   "canCu": "Điều 10, khoản 1, điểm b",
+   "quyDinh": "Người đi bộ phải tuân thủ tín hiệu chỉ dẫn, báo hiệu đường bộ.",
+   "quyDinhCanCu": "Điều 30 khoản 1 Luật TTATGTĐB 2024",
+   "tuKhoa": "đèn đỏ đèn dành cho người đi bộ"
+  },
+  {
+   "id": "db-csgt",
+   "doiTuong": "khac",
+   "nhom": "di-bo",
+   "chuDe": "tin-hieu",
+   "ten": "Đi bộ không chấp hành hiệu lệnh của người điều khiển giao thông",
+   "noiDung": "Người đi bộ không chấp hành hiệu lệnh, hướng dẫn của người điều khiển giao thông hoặc người kiểm soát giao thông.",
+   "phat": {
+    "tu": 150000,
+    "den": 250000
+   },
+   "canCu": "Điều 10, khoản 1, điểm c",
+   "quyDinh": "Khi người điều khiển giao thông giơ tay phải về phía trước, người đi bộ qua đường phải đi sau lưng người điều khiển giao thông.",
+   "quyDinhCanCu": "Điều 11 khoản 3 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "db-cao-toc",
+   "doiTuong": "khac",
+   "nhom": "di-bo",
+   "chuDe": "lan-duong",
+   "ten": "Người đi bộ đi vào đường cao tốc",
+   "noiDung": "Người đi bộ đi vào đường cao tốc, trừ người phục vụ việc quản lý, bảo trì đường cao tốc.",
+   "phat": {
+    "tu": 400000,
+    "den": 600000
+   },
+   "canCu": "Điều 10, khoản 2, điểm a",
+   "quyDinh": "Người đi bộ không được đi trên đường cao tốc.",
+   "quyDinhCanCu": "Điều 25 khoản 3 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "db-cong-kenh",
+   "doiTuong": "khac",
+   "nhom": "di-bo",
+   "chuDe": "cho-nguoi",
+   "ten": "Đi bộ mang, vác vật cồng kềnh gây cản trở giao thông",
+   "noiDung": "Người đi bộ mang, vác vật cồng kềnh gây cản trở giao thông.",
+   "phat": {
+    "tu": 400000,
+    "den": 600000
+   },
+   "canCu": "Điều 10, khoản 2, điểm b",
+   "quyDinh": "Khi mang, vác vật cồng kềnh phải bảo đảm an toàn và không gây trở ngại cho người, phương tiện khác.",
+   "quyDinhCanCu": "Điều 30 khoản 1 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "db-du-bam",
+   "doiTuong": "khac",
+   "nhom": "di-bo",
+   "chuDe": "nguy-hiem",
+   "ten": "Đu, bám vào phương tiện giao thông đang chạy",
+   "noiDung": "Người đi bộ đu, bám vào phương tiện giao thông đang chạy.",
+   "phat": {
+    "tu": 400000,
+    "den": 600000
+   },
+   "canCu": "Điều 10, khoản 2, điểm c",
+   "quyDinh": "Người đi bộ không được đu, bám vào phương tiện giao thông đường bộ đang di chuyển.",
+   "quyDinhCanCu": "Điều 30 khoản 1 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ns-mu",
+   "doiTuong": "khac",
+   "nhom": "nguoi-ngoi-sau",
+   "chuDe": "mu-bao-hiem",
+   "ten": "Người ngồi sau xe máy không đội mũ bảo hiểm",
+   "noiDung": "Người được chở trên xe mô tô, xe gắn máy không đội \"mũ bảo hiểm cho người đi mô tô, xe máy\" hoặc đội không cài quai đúng quy cách khi tham gia giao thông trên đường bộ.",
+   "phat": {
+    "tu": 400000,
+    "den": 600000
+   },
+   "canCu": "Điều 12, khoản 5, điểm b",
+   "quyDinh": "Người được chở trên xe mô tô, xe gắn máy phải đội mũ bảo hiểm đúng quy chuẩn và cài quai đúng quy cách.",
+   "quyDinhCanCu": "Điều 33 khoản 2 Luật TTATGTĐB 2024",
+   "phoBien": true,
+   "tuKhoa": "mũ nón đội mũ ngồi sau"
+  },
+  {
+   "id": "ns-bam-keo",
+   "doiTuong": "khac",
+   "nhom": "nguoi-ngoi-sau",
+   "chuDe": "cho-nguoi",
+   "ten": "Người ngồi sau xe máy bám, kéo, đẩy xe khác; đứng trên yên",
+   "noiDung": "Người được chở trên xe mô tô, xe gắn máy bám, kéo, đẩy xe khác, vật khác, dẫn dắt vật nuôi, mang vác vật cồng kềnh, đứng trên yên, giá đèo hàng hoặc ngồi trên tay lái của xe.",
+   "phat": {
+    "tu": 400000,
+    "den": 600000
+   },
+   "canCu": "Điều 12, khoản 5, điểm a",
+   "quyDinh": "Người được chở không được mang vác vật cồng kềnh, sử dụng ô, bám kéo đẩy phương tiện khác, đứng trên yên hoặc ngồi trên tay lái.",
+   "quyDinhCanCu": "Điều 33 khoản 4 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ns-o-xe-may",
+   "doiTuong": "khac",
+   "nhom": "nguoi-ngoi-sau",
+   "chuDe": "cho-nguoi",
+   "ten": "Người ngồi sau xe máy sử dụng ô (dù)",
+   "noiDung": "Người được chở trên xe mô tô, xe gắn máy sử dụng ô (dù).",
+   "phat": {
+    "tu": 200000,
+    "den": 250000
+   },
+   "canCu": "Điều 12, khoản 2, điểm d",
+   "quyDinh": "Người được chở trên xe mô tô, xe gắn máy không được sử dụng ô.",
+   "quyDinhCanCu": "Điều 33 khoản 4 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ns-o-xe-dap",
+   "doiTuong": "khac",
+   "nhom": "nguoi-ngoi-sau",
+   "chuDe": "cho-nguoi",
+   "ten": "Người ngồi sau xe đạp sử dụng ô (dù)",
+   "noiDung": "Người được chở trên xe đạp, xe đạp máy sử dụng ô (dù).",
+   "phat": {
+    "tu": 100000,
+    "den": 200000
+   },
+   "canCu": "Điều 12, khoản 1",
+   "quyDinh": "Người được chở trên xe đạp không được sử dụng ô.",
+   "quyDinhCanCu": "Điều 31 khoản 2 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ns-xe-dap-bam",
+   "doiTuong": "khac",
+   "nhom": "nguoi-ngoi-sau",
+   "chuDe": "cho-nguoi",
+   "ten": "Người ngồi sau xe đạp bám, kéo, đẩy xe khác; mang vác cồng kềnh",
+   "noiDung": "Người được chở trên xe đạp, xe đạp máy bám, kéo, đẩy xe khác, vật khác, mang vác vật cồng kềnh.",
+   "phat": {
+    "tu": 200000,
+    "den": 250000
+   },
+   "canCu": "Điều 12, khoản 2, điểm đ",
+   "quyDinh": "Người được chở trên xe đạp không được bám, kéo, đẩy phương tiện khác, mang vác vật cồng kềnh.",
+   "quyDinhCanCu": "Điều 31 khoản 2 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "ns-day-dai",
+   "doiTuong": "khac",
+   "nhom": "nguoi-ngoi-sau",
+   "chuDe": "mu-bao-hiem",
+   "ten": "Ngồi trên xe ô tô không thắt dây đai an toàn",
+   "noiDung": "Người được chở trên xe ô tô không thắt dây đai an toàn (tại vị trí có trang bị dây đai an toàn) khi xe đang chạy.",
+   "phat": {
+    "tu": 350000,
+    "den": 400000
+   },
+   "canCu": "Điều 12, khoản 4",
+   "quyDinh": "Người được chở trên xe ô tô phải thắt dây đai an toàn tại những chỗ có trang bị.",
+   "quyDinhCanCu": "Điều 10 khoản 2 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "hk-du-bam",
+   "doiTuong": "khac",
+   "nhom": "nguoi-ngoi-sau",
+   "chuDe": "cho-nguoi",
+   "ten": "Hành khách đu bám thành xe, ngồi trên nóc xe, tự ý mở cửa xe",
+   "noiDung": "Hành khách đu, bám vào thành xe; đứng, ngồi, nằm trên mui xe, nóc xe, trong khoang chở hành lý; tự ý mở cửa xe hoặc có hành vi khác không bảo đảm an toàn khi xe đang chạy.",
+   "phat": {
+    "tu": 1000000,
+    "den": 2000000
+   },
+   "canCu": "Điều 33, khoản 2, điểm b",
+   "quyDinh": "Hành khách phải chấp hành quy định về vận tải, làm đúng hướng dẫn của lái xe, nhân viên phục vụ trên xe.",
+   "quyDinhCanCu": "Điều 60 khoản 2 Luật Đường bộ 2024"
+  },
+  {
+   "id": "hk-mat-trat-tu",
+   "doiTuong": "khac",
+   "nhom": "nguoi-ngoi-sau",
+   "chuDe": "cho-nguoi",
+   "ten": "Hành khách gây mất trật tự, không chấp hành hướng dẫn trên xe",
+   "noiDung": "Hành khách không chấp hành hướng dẫn của lái xe, nhân viên phục vụ trên xe về các quy định bảo đảm trật tự, an toàn giao thông; gây mất trật tự trên xe.",
+   "phat": {
+    "tu": 100000,
+    "den": 200000
+   },
+   "canCu": "Điều 33, khoản 1",
+   "quyDinh": "Hành khách phải chấp hành quy định về vận tải, làm đúng hướng dẫn của lái xe, nhân viên phục vụ trên xe.",
+   "quyDinhCanCu": "Điều 60 khoản 2 Luật Đường bộ 2024"
+  },
+  {
+   "id": "mn-the-thao",
+   "doiTuong": "khac",
+   "nhom": "moi-nguoi",
+   "chuDe": "nguy-hiem",
+   "ten": "Đá bóng, chơi thể thao, trượt ván, patin trên lòng đường",
+   "noiDung": "Đá bóng, đá cầu, chơi cầu lông hoặc các hoạt động thể thao khác trái phép trên đường bộ; sử dụng bàn trượt, ba-tanh, các thiết bị tương tự trên phần đường xe chạy.",
+   "phat": {
+    "tu": 200000,
+    "den": 250000
+   },
+   "canCu": "Điều 12, khoản 2, điểm b",
+   "quyDinh": "Lòng đường được sử dụng cho mục đích giao thông.",
+   "quyDinhCanCu": "Điều 77 khoản 1 Luật TTATGTĐB 2024",
+   "phoBien": true,
+   "tuKhoa": "đá bóng đá cầu trượt patin ván trượt chơi"
+  },
+  {
+   "id": "mn-tu-tap",
+   "doiTuong": "khac",
+   "nhom": "moi-nguoi",
+   "chuDe": "dung-do",
+   "ten": "Tụ tập đông người trái phép, nằm, ngồi trên đường",
+   "noiDung": "Tập trung đông người trái phép, nằm, ngồi trên đường bộ gây cản trở giao thông.",
+   "phat": {
+    "tu": 200000,
+    "den": 250000
+   },
+   "canCu": "Điều 12, khoản 2, điểm a",
+   "quyDinh": "Nghiêm cấm cản trở người, phương tiện tham gia giao thông trên đường bộ.",
+   "quyDinhCanCu": "Điều 9 khoản 21 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "mn-flycam",
+   "doiTuong": "khac",
+   "nhom": "moi-nguoi",
+   "chuDe": "nguy-hiem",
+   "ten": "Thả flycam, thiết bị bay gây nguy hiểm trên đường",
+   "noiDung": "Điều khiển vật thể bay, tàu bay không người lái, phương tiện bay siêu nhẹ hoạt động trong phạm vi khổ giới hạn đường bộ gây cản trở hoặc nguy cơ mất an toàn cho người, phương tiện tham gia giao thông, trừ trường hợp được cấp phép bay.",
+   "phat": {
+    "tu": 200000,
+    "den": 250000
+   },
+   "canCu": "Điều 12, khoản 2, điểm c",
+   "quyDinh": "Nghiêm cấm điều khiển vật thể bay trong phạm vi khổ giới hạn đường bộ gây nguy cơ mất an toàn.",
+   "quyDinhCanCu": "Điều 9 khoản 27 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "mn-che-bien",
+   "doiTuong": "khac",
+   "nhom": "moi-nguoi",
+   "chuDe": "tin-hieu",
+   "ten": "Để vật che khuất biển báo, đèn tín hiệu giao thông",
+   "noiDung": "Để vật che khuất biển báo hiệu đường bộ, đèn tín hiệu giao thông.",
+   "phat": {
+    "tu": 250000,
+    "den": 350000
+   },
+   "boSung": "Mức phạt với cá nhân; tổ chức bị phạt từ 500.000 đến 700.000 đồng. Buộc phá dỡ vật che khuất",
+   "canCu": "Điều 12, khoản 3",
+   "quyDinh": "Báo hiệu đường bộ phải được đặt ở vị trí dễ quan sát; không được che khuất.",
+   "quyDinhCanCu": "Điều 7 khoản 4 Luật Đường bộ 2024"
+  },
+  {
+   "id": "mn-nem-da",
+   "doiTuong": "khac",
+   "nhom": "moi-nguoi",
+   "chuDe": "nguy-hiem",
+   "ten": "Ném gạch, đá vào người, phương tiện; cản trở giao thông",
+   "noiDung": "Cản trở người, phương tiện tham gia giao thông trên đường bộ; ném gạch, đất, đá, cát hoặc vật thể khác vào người, phương tiện đang tham gia giao thông trên đường bộ.",
+   "phat": {
+    "tu": 500000,
+    "den": 1000000
+   },
+   "boSung": "Mức phạt với cá nhân; tổ chức bị phạt từ 1.000.000 đến 2.000.000 đồng",
+   "canCu": "Điều 12, khoản 6, điểm c",
+   "quyDinh": "Nghiêm cấm ném gạch, đất, đá, cát hoặc vật thể khác vào người, phương tiện đang tham gia giao thông.",
+   "quyDinhCanCu": "Điều 9 khoản 21 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "mn-khong-cuu",
+   "doiTuong": "khac",
+   "nhom": "moi-nguoi",
+   "chuDe": "tai-nan",
+   "ten": "Có điều kiện mà cố ý không cứu giúp người bị tai nạn",
+   "noiDung": "Khi có điều kiện mà cố ý không cứu giúp người bị tai nạn giao thông đường bộ.",
+   "phat": {
+    "tu": 500000,
+    "den": 1000000
+   },
+   "canCu": "Điều 12, khoản 6, điểm a",
+   "quyDinh": "Người có mặt tại nơi xảy ra tai nạn phải giúp đỡ, cứu chữa kịp thời người bị nạn, báo tin ngay cho công an, cơ sở y tế (115) hoặc Ủy ban nhân dân nơi gần nhất.",
+   "quyDinhCanCu": "Điều 80 khoản 2 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "mn-loi-dung-tai-nan",
+   "doiTuong": "khac",
+   "nhom": "moi-nguoi",
+   "chuDe": "tai-nan",
+   "ten": "Lợi dụng tai nạn để hành hung, đe dọa, gây mất trật tự",
+   "noiDung": "Lợi dụng việc xảy ra tai nạn giao thông đường bộ để hành hung, đe dọa, xúi giục, gây sức ép, làm mất trật tự, cản trở việc xử lý tai nạn giao thông đường bộ.",
+   "phat": {
+    "tu": 500000,
+    "den": 1000000
+   },
+   "canCu": "Điều 12, khoản 6, điểm b",
+   "quyDinh": "Nghiêm cấm lợi dụng việc xảy ra tai nạn để hành hung, đe dọa, gây mất trật tự.",
+   "quyDinhCanCu": "Điều 9 khoản 26 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "mn-co-vu-dua",
+   "doiTuong": "khac",
+   "nhom": "moi-nguoi",
+   "chuDe": "nguy-hiem",
+   "ten": "Tụ tập cổ vũ, xúi giục đua xe, lạng lách",
+   "noiDung": "Tụ tập để cổ vũ, giúp sức, xúi giục hành vi điều khiển xe chạy quá tốc độ quy định, lạng lách, đánh võng, đuổi nhau trên đường hoặc đua xe trái phép.",
+   "phat": {
+    "tu": 1000000,
+    "den": 2000000
+   },
+   "canCu": "Điều 35, khoản 1",
+   "quyDinh": "Nghiêm cấm xúi giục, giúp sức, cổ vũ đua xe trái phép.",
+   "quyDinhCanCu": "Điều 9 khoản 5 Luật TTATGTĐB 2024",
+   "phoBien": true,
+   "tuKhoa": "cổ vũ đua xe xem đua xe"
+  },
+  {
+   "id": "mn-vat-sac",
+   "doiTuong": "khac",
+   "nhom": "moi-nguoi",
+   "chuDe": "nguy-hiem",
+   "ten": "Rải vật sắc nhọn trên đường",
+   "noiDung": "Rải vật sắc nhọn trên đường bộ.",
+   "phat": {
+    "tu": 35000000,
+    "den": 37000000
+   },
+   "canCu": "Điều 12, khoản 14, điểm b",
+   "quyDinh": "Nghiêm cấm rải vật sắc nhọn, đổ chất gây trơn trượt trên đường bộ.",
+   "quyDinhCanCu": "Điều 9 khoản 20 Luật TTATGTĐB 2024"
+  },
+  {
+   "id": "mn-chong-doi",
+   "doiTuong": "khac",
+   "nhom": "moi-nguoi",
+   "chuDe": "tin-hieu",
+   "ten": "Xúc phạm, đe dọa, chống đối người thi hành công vụ",
+   "noiDung": "Xúc phạm, đe dọa, cản trở, chống đối người thi hành công vụ về bảo đảm trật tự, an toàn giao thông đường bộ.",
+   "phat": {
+    "tu": 35000000,
+    "den": 37000000
+   },
+   "boSung": "Nếu là người điều khiển phương tiện còn bị tước giấy phép lái xe từ 22 đến 24 tháng",
+   "canCu": "Điều 12, khoản 14, điểm a",
+   "quyDinh": "Nghiêm cấm xúc phạm, đe dọa, cản trở, chống đối người thi hành công vụ.",
+   "quyDinhCanCu": "Điều 9 khoản 4 Luật TTATGTĐB 2024"
+  }
+ ]
+}

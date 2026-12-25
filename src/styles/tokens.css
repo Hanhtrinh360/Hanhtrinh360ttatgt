@@ -1,0 +1,87 @@
+/*
+  BIẾN THIẾT KẾ – lấy từ Figma (collection "ATGT · Màu" và "ATGT · Kích thước").
+  Tên biến trùng với tên trong Figma: color/brand/yellow -> --color-brand-yellow.
+  Đổi màu chủ đạo: chỉ cần sửa ở file này.
+*/
+:root {
+  /* Màu thương hiệu */
+  --color-brand-yellow: #F5C400;
+  --color-brand-yellow-soft: #FFF6D1;
+  --color-brand-gold: #8C6A00;
+  --color-brand-gold-strong: #785900;
+  --color-brand-navy: #0F1E3D;
+
+  /* Nền */
+  --color-bg-page: #F4F3EE;
+  --color-bg-app: #F7F7F4;
+  --color-bg-subtle: #F7F7F4;
+  --color-bg-surface: #FFFFFF;
+  --color-bg-dark: #1A1F2B;
+  --color-bg-muted: #E4E3DD;
+  --color-bg-chip: #F1F0EB;
+  --color-bg-segment: #EEEDE7;
+  --color-bg-footer: #1F2935;
+
+  /* Chữ */
+  --color-text-primary: #1A1F2B;
+  --color-text-secondary: #5F6672;
+  --color-text-tertiary: #9AA0A8;
+  --color-text-on-dark: #FFFFFF;
+  --color-text-on-dark-muted: #DCE0EA;
+
+  /* Viền */
+  --color-border-default: #E6E5DF;
+  --color-border-strong: #D9D7CE;
+  --color-border-input: #D6D4CC;
+  --color-border-warm: #D9CFB0;
+
+  /* Trạng thái */
+  --color-status-success: #16A34A;
+  --color-status-success-bg: #E8F7EE;
+  --color-status-success-text: #176749;
+  --color-status-error: #DC2626;
+  --color-status-error-bg: #FDECEC;
+  --color-status-error-text: #C81E1E;
+
+  /* Biển báo */
+  --color-sign-blue: #1F5BD8;
+  --color-sign-red: #D7261E;
+
+  /* Bo góc */
+  --radius-sm: 5px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 14px;
+  --radius-2xl: 16px;
+  --radius-full: 999px;
+
+  /* Khoảng cách */
+  --space-1: 4px;
+  --space-1-5: 6px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-3-5: 14px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-8: 32px;
+
+  /* Bộ 9 cỡ chữ đã thống nhất (Figma: Chữ/11 … Chữ/35) */
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --text-11: 11px; --lh-11: 15px;
+  --text-12: 12px; --lh-12: 16px;
+  --text-13: 13px; --lh-13: 18px;
+  --text-14: 14px; --lh-14: 20px;
+  --text-16: 16px; --lh-16: 22px;
+  --text-18: 18px; --lh-18: 24px;
+  --text-20: 20px; --lh-20: 26px;
+  --text-26: 26px; --lh-26: 32px;
+  --text-35: 35px; --lh-35: 40px;
+
+  --shadow-segment: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-card: 0 1px 2px rgba(26, 31, 43, .04), 0 8px 24px -14px rgba(26, 31, 43, .16);
+  --shadow-card-hover: 0 2px 4px rgba(26, 31, 43, .05), 0 16px 32px -16px rgba(26, 31, 43, .28);
+  --shadow-button: 0 8px 18px -10px rgba(201, 150, 0, .9), inset 0 -2px 0 rgba(0, 0, 0, .1);
+  --radius-card: 18px;
+  --content-max: 1120px;
+  --reading-max: 760px;
+}
