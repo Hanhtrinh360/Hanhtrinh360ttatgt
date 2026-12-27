@@ -9,16 +9,19 @@ import { IconChucNang, type LoaiChucNang } from './IconChucNang';
 export { IconChucNang, SVG_CHUC_NANG, type LoaiChucNang } from './IconChucNang';
 
 /** (Thẻ chức năng) – icon minh họa riêng cho từng chức năng chính */
-export function TheChucNang({ to, loai, ten, moTa, nutXem = 'Bắt đầu' }: { to: string; loai: LoaiChucNang; ten: string; moTa: string; nutXem?: string }) {
-  return (
-    <Link to={to} className={s.feature} style={{ ['--nen-icon' as string]: NEN_ICON[loai] }}>
+/** to = mở màn khác; onClick = làm việc tại chỗ (ví dụ mở khung chat). */
+export function TheChucNang({ to, onClick, loai, ten, moTa, nutXem = 'Bắt đầu' }: { to?: string; onClick?: () => void; loai: LoaiChucNang; ten: string; moTa: string; nutXem?: string }) {
+  const kieu = { className: s.feature, style: { ['--nen-icon' as string]: NEN_ICON[loai] } };
+  const noiDung = (
+    <>
       <span className={s.featureIcon}><IconChucNang loai={loai} /></span>
-      <span><span className={s.featureName}>{ten}</span><p className={s.featureDesc}>{moTa}</p></span>
+      <span><span className={s.featureName}>{ten}</span><span className={s.featureDesc}>{moTa}</span></span>
       <span className={s.featureGo}>{nutXem}<ArrowRight size={14} /></span>
-    </Link>
+    </>
   );
+  return to ? <Link to={to} {...kieu}>{noiDung}</Link> : <button type="button" onClick={onClick} {...kieu}>{noiDung}</button>;
 }
-const NEN_ICON: Record<LoaiChucNang, string> = { 'luyen-tap': '#FFF1B8', 'thi-dau': '#E3E8F4', 'cam-nang': '#DCE6FF', 'tro-ly': '#D6F5E1' };
+const NEN_ICON: Record<LoaiChucNang, string> = { 'luyen-tap': '#FFF1B8', 'thi-dau': '#E3E8F4', 'cam-nang': '#DCE6FF', 'tro-ly': '#FFE9B8' };
 
 /** Màu theo nhóm biển: vạch màu bên trái thẻ và nền ô hình. */
 export const MAU_NHOM_BIEN: Record<BienBao['nhom'], { mau: string; nen: string }> = {

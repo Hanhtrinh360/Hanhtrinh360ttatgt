@@ -9,7 +9,8 @@
     /phong/:ma                  Phòng chờ → Quiz phòng thi → Kết quả (tự chuyển theo trạng thái phòng)
     /cam-nang/bien-bao(/:ma)    Cẩm nang tra cứu biển báo, chi tiết biển
     /cam-nang/hanh-vi(/:id)     Cẩm nang tra cứu hành vi vi phạm và mức phạt, chi tiết hành vi
-    /tro-ly                     Trợ lý tra cứu
+    /tro-ly                     Link cũ: về Trang chủ rồi mở khung chat
+  Trợ lý tra cứu là bong bóng chat <TroLy /> hiện ở Trang chủ và Cẩm nang (danh sách màn ẩn: manAn trong TroLy.tsx).
 */
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { useEffect } from 'react';
@@ -23,7 +24,7 @@ import { VaoPhong } from './screens/VaoPhong';
 import { Phong } from './screens/Phong';
 import { CamNangBienBao, ChiTietBienBao } from './screens/CamNangBienBao';
 import { CamNangHanhVi, ChiTietHanhVi } from './screens/CamNangHanhVi';
-import { TroLy } from './screens/TroLy';
+import { MoTroLyTuLink, TroLy } from './screens/TroLy';
 
 function CanHoSo({ children }: { children: JSX.Element }) {
   const hoSo = useHoSo();
@@ -40,6 +41,7 @@ export function App() {
     else document.getElementById(loc.hash.slice(1))?.scrollIntoView();
   }, [loc.pathname, loc.hash]);
   return (
+    <>
     <Routes>
       <Route path="/" element={<Navigate to={hoSo ? '/trang-chu' : '/thong-tin'} replace />} />
       <Route path="/thong-tin" element={<ThongTinCaNhan />} />
@@ -55,8 +57,10 @@ export function App() {
       <Route path="/cam-nang/hanh-vi" element={<CamNangHanhVi />} />
       <Route path="/cam-nang/hanh-vi/:id" element={<ChiTietHanhVi />} />
       <Route path="/cam-nang/tinh-huong/*" element={<Navigate to="/cam-nang/bien-bao" replace />} />
-      <Route path="/tro-ly" element={<TroLy />} />
+      <Route path="/tro-ly" element={<MoTroLyTuLink />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
+    <TroLy />
+    </>
   );
 }

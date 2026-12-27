@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
-import { Menu, X, House, Gamepad2, BookOpen, Bot, UserRound, Users } from 'lucide-react';
+import { Menu, X, House, Gamepad2, BookOpen, UserRound, Users } from 'lucide-react';
 import s from './layout.module.css';
 import { asset, trangWeb } from '../../data';
 import { anThongTinDonVi } from '../../config/firebase';
@@ -9,8 +9,7 @@ import { TEN_VAI_TRO, useHoSo } from '../../logic/hoSo';
 export const MUC_DIEU_HUONG = [
   { to: '/trang-chu', nhan: 'Trang chủ', icon: House },
   { to: '/luyen-tap', nhan: 'Trò chơi', icon: Gamepad2 },
-  { to: '/cam-nang', nhan: 'Cẩm nang', icon: BookOpen },
-  { to: '/tro-ly', nhan: 'Trợ lý AI', icon: Bot }
+  { to: '/cam-nang', nhan: 'Cẩm nang', icon: BookOpen }
 ];
 
 /** Figma: Tab điều hướng (Trạng thái = Đang chọn / Mặc định) */

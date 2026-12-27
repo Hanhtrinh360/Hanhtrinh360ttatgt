@@ -76,7 +76,7 @@ atgt-web/
 | Phòng chờ · Giáo viên / Học sinh · mới, Thi đấu · Đang trả lời / Hiện đáp án · mới, Kết quả phòng thi · Vinh danh · mới | `#/phong/123456` | screens/Phong.tsx |
 | Cẩm nang – Tra cứu biển báo, Chi tiết biển báo | `#/cam-nang/bien-bao`, `#/cam-nang/bien-bao/P.102` | screens/CamNangBienBao.tsx |
 | Cẩm nang – Tra cứu hành vi, Chi tiết hành vi | `#/cam-nang/hanh-vi`, `#/cam-nang/hanh-vi/xm-den-tin-hieu` | screens/CamNangHanhVi.tsx |
-| Trợ lý AI (trợ lý tra cứu) | `#/tro-ly` | screens/TroLy.tsx |
+| Bong bóng chat trợ lý (bong bóng · khung nhỏ · mở rộng) | hiện ở Trang chủ và Cẩm nang; `#/tro-ly` mở thẳng màn lớn | screens/TroLy.tsx, trạng thái ở logic/khungChat.ts |
 
 ## Co giãn màn hình
 

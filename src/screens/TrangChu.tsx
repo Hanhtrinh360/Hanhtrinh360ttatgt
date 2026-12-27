@@ -9,6 +9,7 @@ import { IconChucNang, ONhomBien, TheChucNang } from '../components/camnang';
 import { AnhDaiDien } from '../components/phong';
 import { asset, bienBao } from '../data';
 import { useHoSo } from '../logic/hoSo';
+import { moChat } from '../logic/khungChat';
 import s from './man.module.css';
 
 export function TrangChu() {
@@ -41,7 +42,7 @@ export function TrangChu() {
             <TheChucNang to="/luyen-tap" loai="luyen-tap" ten="Luyện tập cá nhân" moTa="Câu hỏi tình huống giao thông, có lời giải sau mỗi câu" nutXem="Luyện tập" />
             <TheChucNang to="/tao-phong" loai="thi-dau" ten="Thi đấu trực tuyến" moTa={laGV ? 'Tạo phòng thi cho cả lớp, xếp hạng theo điểm số' : 'Nhập mã phòng hoặc tự tạo phòng, thi đua cùng bạn bè'} nutXem="Vào thi đấu" />
             <TheChucNang to="/cam-nang" loai="cam-nang" ten="Cẩm nang giao thông" moTa="Hệ thống biển báo và tra cứu hành vi vi phạm" nutXem="Tra cứu" />
-            <TheChucNang to="/tro-ly" loai="tro-ly" ten="Trợ lý tra cứu" moTa="Hỏi nhanh về biển báo, mức phạt và cách đi đường an toàn" nutXem="Hỏi trợ lý" />
+            <TheChucNang onClick={() => moChat('nho')} loai="tro-ly" ten="Trợ lý tra cứu" moTa="Hỏi nhanh về biển báo, mức phạt và cách đi đường an toàn" nutXem="Hỏi trợ lý" />
           </div>
         </section>
 
@@ -66,7 +67,7 @@ export function TrangChu() {
           <section className="stack" style={{ gap: 14 }}>
             <TieuDeMuc tieuDe="Cẩm nang giao thông" moTa="Tra cứu biển báo và quy định xử phạt hành vi vi phạm." />
             <div className={s.guideCard}>
-              <ThanhTimKiem value={tim} onChange={setTim} goiY="Nhập điều cần tra cứu…" nutGui onSubmit={() => nav(`/tro-ly?q=${encodeURIComponent(tim)}`)} />
+              <ThanhTimKiem value={tim} onChange={setTim} goiY="Nhập điều cần tra cứu…" nutGui onSubmit={() => { if (tim.trim()) { moChat('nho', tim); setTim(''); } }} />
               <div className="grid-4">
                 <ONhomBien to="/cam-nang/bien-bao?nhom=P" ten="Biển báo cấm" mau={mau('P.102')} />
                 <ONhomBien to="/cam-nang/bien-bao?nhom=W" ten="Biển báo nguy hiểm" mau={mau('W.224')} />

@@ -68,3 +68,4 @@ Các màn nền sáng giữ nền kem, thêm điểm nhấn tối đồng bộ v
 - Tab "Nhập mã phòng | Tạo phòng" ở mục Thi đấu trực tuyến.
 - Nút thoát phòng và nút loa ở màn luyện tập, thi đấu.
 - Màn mới trong Figma: "Phòng chờ · Luyện tập · mới", "Luyện tập · Hộp thoại thoát phòng".
+- Bỏ tab "Trợ lý AI", thay bằng bong bóng chat hình trống đồng: thu nhỏ, mở ra, mở rộng thành một màn. Chỉ hiện ở Trang chủ và Cẩm nang; ẩn ở phần luyện tập và thi để không tra đáp án và không che nút chính.

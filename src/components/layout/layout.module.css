@@ -36,7 +36,7 @@
 .headerToi .desktopNav .tabActive, .headerToi .desktopNav .tabActive:hover { background: var(--color-brand-yellow); color: var(--color-text-primary); }
 .headerToi .desktopNav .tabActive .tabIcon { color: var(--color-text-primary); }
 
-/* Tab điều hướng (Figma: "Tab điều hướng") – điện thoại: hàng 4 ô icon + chữ dưới header; máy tính: viên thuốc trong header */
+/* Tab điều hướng (Figma: "Tab điều hướng") – điện thoại: hàng 3 ô icon + chữ dưới header; máy tính: viên thuốc trong header */
 .tabs { display: flex; gap: 4px; padding: 8px 12px; background: var(--color-bg-surface); border-bottom: 1px solid var(--color-border-default); box-shadow: 0 6px 16px -14px rgba(26,31,43,.35); }
 .tab {
   position: relative; flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
@@ -45,7 +45,7 @@
   transition: background .15s, color .15s;
 }
 .tabIcon { flex-shrink: 0; transition: transform .2s; }
-.tabText { overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.tabText { max-width: 100%; } /* không dùng overflow: hidden: sẽ cắt mất dấu của chữ in hoa (CẨM → CÂM) */
 .tab:hover { color: var(--color-text-primary); background: var(--color-bg-subtle); }
 .tab:hover .tabIcon { transform: translateY(-1px); }
 .tabActive, .tabActive:hover { color: var(--color-text-primary); background: var(--color-brand-yellow-soft); }
