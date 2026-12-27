@@ -1,10 +1,10 @@
 /* Màn: Học sinh · Vào phòng (Figma "Học sinh · Vào phòng · mới") – nhập mã 6 số hoặc mở link từ mã QR (/vao-phong/:ma) */
 import { useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
-import { ArrowRight, Plus, ScanLine, UserRound } from 'lucide-react';
+import { ArrowRight, ScanLine, UserRound } from 'lucide-react';
 import { Header } from '../components/layout/Header';
-import { OMaPhong, TheMoDau, sanStyles as s } from '../components/phong';
-import { Nut, NutLink, ONhap, ThongBao } from '../components/ui';
+import { OMaPhong, TabThiDau, TheMoDau, sanStyles as s } from '../components/phong';
+import { Nut, ONhap, ThongBao } from '../components/ui';
 import { useHoSo } from '../logic/hoSo';
 import { dichVuPhong } from '../logic/phong';
 
@@ -28,6 +28,7 @@ export function VaoPhong() {
     <>
       <Header />
       <main className="page page--narrow" style={{ gap: 16 }}>
+        <TabThiDau dang="vao" />
         <TheMoDau kicker="THI ĐẤU TRỰC TUYẾN" tieuDe="Vào phòng thi" moTa="Nhập mã 6 số của chủ phòng (giáo viên hoặc bạn em), hoặc quét mã QR trên màn hình của chủ phòng." />
         <form className="stack" style={{ gap: 16 }} onSubmit={(e) => { e.preventDefault(); vao(); }}>
           <ONhap nhan="Tên hiển thị" value={ten} onChange={(e) => setTen(e.target.value)} placeholder="Họ tên hoặc biệt danh" icon={<UserRound size={18} />} maxLength={40} />
@@ -39,7 +40,6 @@ export function VaoPhong() {
           {loi && <ThongBao>{loi}</ThongBao>}
           <Nut rong type="submit" disabled={dang}>{dang ? 'Đang vào phòng…' : 'Vào phòng'}<ArrowRight size={18} /></Nut>
         </form>
-        {hoSo && <NutLink to="/tao-phong" kieu="vien" rong><Plus size={18} />Hoặc tự tạo phòng thi</NutLink>}
       </main>
     </>
   );

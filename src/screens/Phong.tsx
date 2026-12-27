@@ -13,13 +13,13 @@ import {
 } from '../components/phong';
 import { HopThoai, NutAmThanh, cx } from '../components/ui';
 import { moKhoaAmThanh, phatAmThanh } from '../logic/amThanh';
-import { timCauHoi, type ChuCai } from '../data';
+import type { ChuCai } from '../data';
 import { dichVuPhong, hienMaPhong, type NguoiChoi, type Phong as P } from '../logic/phong';
-import { BO_DE } from '../logic/chonCauHoi';
+import { BO_DE, cauCuaPhong } from '../logic/chonCauHoi';
 import { CAU_HINH, diemMotCau, dinhDangDiem, xepHang, xepLoaiTheoSoCau } from '../logic/tinhDiem';
 
 const G = CAU_HINH.GIAY_MOI_CAU, GH = CAU_HINH.GIAY_HIEN_DAP_AN;
-const tenBo = (p: P) => BO_DE[p.boDe].ten.split(' · ')[0];
+const tenBo = (p: P) => BO_DE[p.boDe].ten;
 
 export function Phong() {
   const { ma = '' } = useParams();
@@ -100,7 +100,7 @@ export function Phong() {
 
 function PhongCho({ phong, nguoi, toi, laChu, choi, bayGio, onThoat }: { phong: P; nguoi: NguoiChoi[]; toi?: string; laChu: boolean; choi: boolean; bayGio: number; onThoat: () => void }) {
   const batDau = () => dichVuPhong.capNhatPhong(phong.ma, { buoc: 'cauHoi', index: 0, batDauLuc: dichVuPhong.bayGio() });
-  const moTa = `${tenBo(phong)} · ${phong.dsCau.length} câu · ${G} giây mỗi câu`;
+  const moTa = `${tenBo(phong)} · ${G} giây mỗi câu`;
   const toiNguoi = nguoi.find((n) => n.id === toi);
   const soBan = nguoi.filter((n) => n.id !== toi).length; // số người chơi khác chủ phòng
 
@@ -163,7 +163,8 @@ function xepHangCoThayDoi(nguoi: NguoiChoi[], index: number): DongXepHang[] {
 }
 
 function QuizPhong({ phong, nguoi, toi, laChu, choi, giay, onThoat }: { phong: P; nguoi: NguoiChoi[]; toi?: string; laChu: boolean; choi: boolean; giay: number; onThoat: () => void }) {
-  const cau = timCauHoi(phong.dsCau[phong.index])!;
+  const dsCau = useMemo(() => cauCuaPhong(phong.ma, phong.dsCau), [phong.ma]); // dsCau không đổi trong suốt một phòng
+  const cau = dsCau[phong.index];
   const toiNguoi = nguoi.find((n) => n.id === toi);
   const tlToi = toiNguoi?.traLoi[phong.index];
   const [chonTam, setChonTam] = useState<{ i: number; c: ChuCai } | null>(null);
@@ -209,7 +210,6 @@ function QuizPhong({ phong, nguoi, toi, laChu, choi, giay, onThoat }: { phong: P
   const bang = useMemo(() => (hienDapAn ? xepHangCoThayDoi(nguoi, phong.index) : []), [hienDapAn, nguoi, phong.index]);
   const top = bang.slice(0, choi ? 3 : 5);
   const cuaToi = bang.find((n) => n.id === toi);
-  const nhanCau = `Câu ${phong.index + 1} · ${tenBo(phong)}`;
   const dungCauNay = Boolean(tlToi?.dung);
 
   return (
@@ -227,14 +227,14 @@ function QuizPhong({ phong, nguoi, toi, laChu, choi, giay, onThoat }: { phong: P
         <div className={s.soCau}>
           <span className={s.kicker}>{hienDapAn ? `ĐÁP ÁN CÂU ${phong.index + 1}` : 'THI ĐẤU TRỰC TUYẾN'}</span>
           {hienDapAn && choi ? <b>{dungCauNay ? 'Chính xác!' : tlToi?.chon ? 'Chưa đúng rồi' : 'Hết giờ!'}</b>
-            : <b>Câu {phong.index + 1} <small>/ {phong.dsCau.length}</small></b>}
+            : <b>Câu {phong.index + 1}</b>}
         </div>
         {hienDapAn ? (choi ? <VongKetQua dung={dungCauNay} /> : <VongKetQua dung />) : <DongHoVong conLai={conLai} tong={G} />}
       </div>
       <TienDo ds={tienDo} />
 
       {hienDapAn && choi && tlToi && <DiemCong diem={tlToi.diem} giay={tlToi.giay} dung={tlToi.dung} hetGio={!tlToi.chon} />}
-      <CauHoiPhong cau={cau} nhan={nhanCau} />
+      <CauHoiPhong cau={cau} />
       <DapAnPhong cau={cau} chon={choi ? chon : null} hienKetQua={hienDapAn} onChon={bamChon} khoa={!choi || Boolean(chon)} />
 
       {!hienDapAn && (!choi
@@ -268,7 +268,7 @@ function KetQuaPhong({ phong, nguoi, toi, laChu, choi }: { phong: P; nguoi: Nguo
       <div className={cx(s.dau, s.dauGiua)}>
         <span className={s.kicker}>TỔNG KẾT BUỔI THI</span>
         <h1 className={s.tieuDe}>Bảng vinh danh</h1>
-        <p className={s.phu}>Phòng {hienMaPhong(phong.ma)} · {nguoi.length} người chơi · {phong.dsCau.length} câu</p>
+        <p className={s.phu}>Phòng {hienMaPhong(phong.ma)} · {nguoi.length} người chơi</p>
       </div>
       {dong.length ? <BucVinhDanh top={dong.slice(0, 3)} /> : <p className={s.trong}>Phòng không có người chơi.</p>}
       {cuaToi && choi && (

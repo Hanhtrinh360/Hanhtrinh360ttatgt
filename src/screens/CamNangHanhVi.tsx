@@ -153,7 +153,7 @@ export function CamNangHanhVi() {
         )}
 
         <section className="stack" style={{ gap: 12, scrollMarginTop: 80 }} ref={ketQuaRef}>
-          <TieuDeMuc tieuDe={tieuDe} moTa={chuDe && !dangTim ? `${ds.length} hành vi · ${tenDoiTuong(doi)}` : undefined} />
+          <TieuDeMuc tieuDe={tieuDe} moTa={chuDe && !dangTim ? tenDoiTuong(doi) : undefined} />
           {ds.length ? <DanhSachHanhVi ds={ds} hienNhom={hienNhom} />
             : <div className={cs.empty}>{dangTim ? 'Thử từ khóa khác, ví dụ: “đèn đỏ”, “mũ bảo hiểm”, “điện thoại”, “chưa đủ tuổi”.' : 'Chưa có hành vi trong mục này.'}</div>}
           {chuDe && !dangTim && <button type="button" className="link-nho" onClick={() => datTham({ 'chu-de': null })}><X size={14} />Bỏ chọn chủ đề</button>}

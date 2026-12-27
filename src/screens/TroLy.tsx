@@ -1,9 +1,8 @@
-/* Màn: Trợ lý tra cứu (Figma 29:19). Không dùng AI: tìm trong tài liệu của nhà trường và cẩm nang hành vi (Nghị định 168), trả lời kèm nguồn. */
+/* Màn: Trợ lý tra cứu (Figma 29:19). Không dùng AI: tìm trong tài liệu của nhà trường và cẩm nang hành vi (Nghị định 168). Không hiện nguồn theo yêu cầu; mục có trong cẩm nang thì có link xem chi tiết. */
 import { useEffect, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { ChevronRight, Copy, FileText, SendHorizontal, SquarePen, ThumbsDown, ThumbsUp } from 'lucide-react';
+import { ChevronRight, Copy, SendHorizontal, SquarePen, ThumbsDown, ThumbsUp } from 'lucide-react';
 import { Header } from '../components/layout/Header';
-import { ThongBao } from '../components/ui';
 import s from '../components/troly/troly.module.css';
 import { IconChucNang } from '../components/camnang';
 import { asset } from '../data';
@@ -11,7 +10,7 @@ import { GOI_Y, traCuu, type KetQuaTraCuu, type TaiLieu } from '../logic/traCuu'
 
 type Tin = { ai: false; text: string } | { ai: true; kq: KetQuaTraCuu | null; id: number };
 
-const CHAO = 'Xin chào! Mình giúp em tra cứu nhanh trong cẩm nang biển báo, hành vi vi phạm và bộ 50 câu hỏi của nhà trường. Em muốn tìm hiểu điều gì?';
+const CHAO = 'Xin chào! Mình giúp em tra cứu nhanh về biển báo, mức phạt và cách đi đường an toàn. Em muốn tìm hiểu điều gì?';
 
 export function TroLy() {
   const [q] = useSearchParams();
@@ -39,7 +38,6 @@ export function TroLy() {
           <button className={s.newBtn} onClick={() => setDs([])} aria-label="Cuộc trò chuyện mới"><SquarePen size={18} /></button>
         </div>
         <div className={s.messages} aria-live="polite">
-          <ThongBao>Trợ lý chỉ trả lời trong phạm vi cẩm nang và bộ câu hỏi trên web. Câu trả lời trích nguyên văn, kèm nguồn.</ThongBao>
           <p className={s.date}>Hôm nay, {gio}</p>
           <div className={s.ai}>
             <span className={s.aiAvatar}><IconChucNang loai="tro-ly" size={30} /></span>
@@ -76,15 +74,15 @@ function TraLoi({ kq, hoi }: { kq: KetQuaTraCuu | null; hoi: (c: string, t?: Tai
           <>
             <p className={s.answerTitle}>{c.tieuDe}</p>
             <p className={s.answerText}>{c.traLoi}</p>
-            <div className={s.source}><FileText size={16} /><span style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 1 }}><span className={s.sourceLabel}>NGUỒN</span><span className={s.sourceText}>{c.nguon}</span></span>{c.duongDan && <Link className={s.sourceLink} to={c.duongDan}>Mở</Link>}</div>
+            {c.duongDan && <Link className={s.sourceLink} to={c.duongDan}>Xem chi tiết trong cẩm nang →</Link>}
             <div className={s.tools}>
-              <button className={s.tool} onClick={() => navigator.clipboard?.writeText(`${c.tieuDe}\n${c.traLoi}\n(${c.nguon})`)} aria-label="Sao chép"><Copy size={16} /></button>
+              <button className={s.tool} onClick={() => navigator.clipboard?.writeText(`${c.tieuDe}\n${c.traLoi}`)} aria-label="Sao chép"><Copy size={16} /></button>
               <button className={`${s.tool} ${danhGia === 'tot' ? s.toolOn : ''}`} onClick={() => setDanhGia('tot')} aria-label="Hữu ích"><ThumbsUp size={16} /></button>
               <button className={`${s.tool} ${danhGia === 'chua' ? s.toolOn : ''}`} onClick={() => setDanhGia('chua')} aria-label="Chưa hữu ích"><ThumbsDown size={16} /></button>
             </div>
           </>
         ) : (
-          <p>Mình chưa tìm thấy nội dung này trong cẩm nang và bộ câu hỏi. Em thử hỏi cách khác, hoặc hỏi thầy cô nhé.</p>
+          <p>Mình chưa tìm thấy nội dung này trong cẩm nang. Em thử hỏi cách khác, hoặc hỏi thầy cô nhé.</p>
         )}
         {kq && kq.lienQuan.length > 0 && (
           <div className={s.suggestions}>

@@ -2,13 +2,14 @@
    "Ô đáp án · phòng thi", "Chip người chơi", "Hàng xếp hạng · phòng thi"). Tên trong ngoặc là tên trong Figma. */
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import QRCode from 'qrcode';
-import { CircleCheck, CircleX, Copy, Info } from 'lucide-react';
+import { BookOpen, CircleCheck, CircleX, Copy, GraduationCap, Info, KeyRound, Plus, Shuffle, type LucideIcon } from 'lucide-react';
 import s from './san.module.css';
-import { cx } from '../ui';
+import { TabPhanDoan, cx } from '../ui';
 import { Header } from '../layout/Header';
 import { CHU_CAI, asset, cauHoiMeta, type CauHoi, type ChuCai } from '../../data';
 import { hienMaPhong } from '../../logic/phong';
 import { dinhDangDiem } from '../../logic/tinhDiem';
+import { BO_DE, type BoDe } from '../../logic/chonCauHoi';
 
 const MAU_AV = ['#F5C400', '#7DB3FF', '#5EE08F', '#FF8A7A', '#C7A6FF', '#FFB35C'];
 
@@ -113,11 +114,10 @@ export function TienDo({ ds }: { ds: ONho[] }) {
 }
 
 /** Thẻ câu hỏi nền trắng (có hình nếu câu hỏi có hình). */
-export function CauHoiPhong({ cau, nhan }: { cau: CauHoi; nhan: string }) {
+export function CauHoiPhong({ cau }: { cau: CauHoi }) {
   return (
     <div className={s.cauHoi} key={cau.so}>
       {cau.hinh && <img className={s.cauHoiAnh} src={asset(cau.hinh)} alt="Hình minh họa nhận diện mũ bảo hiểm A, B, C, D" />}
-      <span className={s.nhan}>{nhan}</span>
       <p className={s.cauHoiChu}>{cau.cauHoi}</p>
       {cau.hinh && <p className={s.chuThich}>{cauHoiMeta.hinhMuBaoHiemChuThich}</p>}
     </div>
@@ -230,18 +230,32 @@ export function TheMoDau({ kicker, tieuDe, moTa, thongSo }: { kicker: string; ti
   );
 }
 
-/** Chữ trong ô biểu tượng của từng bộ đề. */
-export const BIEU_TUONG_BO_DE = { THCS: '12–15', THPT: '16–18', TAT_CA: '50' } as const;
+const ICON_BO_DE: Record<BoDe, LucideIcon> = { THCS: BookOpen, THPT: GraduationCap, TAT_CA: Shuffle };
 
-/** (Thẻ chọn bộ đề) – bản mới có ô biểu tượng. */
-export function TheBoDe({ bieuTuong, ten, moTa, chon, onClick }: { bieuTuong: string; ten: string; moTa: string; chon: boolean; onClick: () => void }) {
+/** (Thẻ chọn bộ đề) – ba lựa chọn: Bộ THCS, Bộ THPT, Ngẫu nhiên. Dùng chung cho Luyện tập và Tạo phòng. */
+export function ChonBoDe({ value, onChange }: { value: BoDe; onChange: (b: BoDe) => void }) {
   return (
-    <button type="button" role="radio" aria-checked={chon} className={cx(s.boDe, chon && s.boDeOn)} onClick={onClick}>
-      <span className={s.boDeIc}>{bieuTuong}</span>
-      <span className={s.boDeChu}><b>{ten}</b><span>{moTa}</span></span>
-      <span className={s.radio} />
-    </button>
+    <div className="stack" role="radiogroup" aria-label="Bộ câu hỏi" style={{ gap: 10 }}>
+      {(Object.keys(BO_DE) as BoDe[]).map((b) => {
+        const I = ICON_BO_DE[b];
+        return (
+          <button key={b} type="button" role="radio" aria-checked={value === b} className={cx(s.boDe, value === b && s.boDeOn)} onClick={() => onChange(b)}>
+            <span className={s.boDeIc}><I size={20} /></span>
+            <span className={s.boDeChu}><b>{BO_DE[b].ten}</b></span>
+            <span className={s.radio} />
+          </button>
+        );
+      })}
+    </div>
   );
+}
+
+/** Tab đầu mục Thi đấu trực tuyến: Tạo phòng | Nhập mã phòng. */
+export function TabThiDau({ dang }: { dang: 'tao' | 'vao' }) {
+  return <TabPhanDoan ds={[
+    { to: '/vao-phong', nhan: 'Nhập mã phòng', icon: <KeyRound size={16} />, active: dang === 'vao' },
+    { to: '/tao-phong', nhan: 'Tạo phòng', icon: <Plus size={16} />, active: dang === 'tao' }
+  ]} />;
 }
 
 /** Ô nhập mã phòng 6 số (một ô nhập thật phủ lên 6 ô hiển thị). */

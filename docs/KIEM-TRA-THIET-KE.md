@@ -14,23 +14,22 @@
 | Chỗ | Thiết kế | Web | Lý do |
 | --- | --- | --- | --- |
 | Nội dung câu hỏi, cẩm nang | Chữ mẫu | Nguyên văn file của nhà trường | Thiết kế chỉ để tham khảo nội dung |
-| Trợ lý AI | Chatbot AI | Trợ lý tra cứu trong tài liệu, kèm nguồn | Người dùng là học sinh 12–18 tuổi; không cần khóa API, không tốn phí, không trả lời sai ngoài tài liệu |
+| Trợ lý AI | Chatbot AI | Trợ lý tra cứu trong tài liệu, không hiện nguồn | Người dùng là học sinh 12–18 tuổi; không cần khóa API, không tốn phí, không trả lời sai ngoài tài liệu |
 | Hình biển báo | Ảnh | Hình vẽ SVG minh họa | Chưa có bộ ảnh biển chuẩn. Phải thay trước khi dùng chính thức |
 | Tra cứu theo chủ đề | 9 chủ đề | 12 chủ đề | Thêm: Điện thoại, lạng lách · Nhường đường, vượt xe · Khi xảy ra tai nạn. Figma đã thêm hàng thứ 4 |
 | Tab Tự học | Có đồng hồ | Không tính giờ | Tự học tính 100 điểm/câu đúng, không cần giờ |
 | Điểm ở màn phòng thi | Cộng ngay khi chọn | Chỉ cộng khi hiện đáp án | Để học sinh không đoán được đúng sai trước khi hết giờ |
-| Màn đăng nhập giáo viên | Nút Google | Nút Google + đăng nhập bằng link email | Cho giáo viên không dùng tài khoản Google |
 | Vào phòng | Chỉ nhập mã | Nhập mã hoặc quét QR | Học sinh vào nhanh hơn trên điện thoại |
 | Máy tính | Không có thiết kế | Tự co giãn (xem docs/CAU-TRUC.md) | Thiết kế chỉ có khung iPhone 16 |
 
 ## Còn chờ ở Figma
 
-- Prototype có 2 luồng bắt đầu: "Luồng học sinh" và "Luồng giáo viên". Các tab cẩm nang (Biển báo · Hành vi) đã nối đúng màn; hàng hành vi nối tới màn "Cẩm nang · Chi tiết hành vi".
+- Prototype có 2 luồng bắt đầu: "Luồng học sinh" và "Luồng giáo viên". Các tab cẩm nang (Biển báo · Tra cứu) đã nối đúng màn; hàng hành vi nối tới màn "Cẩm nang · Chi tiết hành vi".
 - Component mới: "Hàng hành vi" (trang Components, mục Bổ sung cho màn mới).
 
 ## Phòng thi · thiết kế mới (25/12/2026)
 
-Các màn phòng thi được vẽ lại theo tông vàng – tối (mục "Phòng thi · thiết kế mới" trên Page 1, component mới ở trang Components, mục "Phòng thi · thiết kế mới"). Prototype từ Trang chủ và màn đăng nhập giáo viên đã nối sang các màn mới. Các màn phòng thi cũ (Phòng chờ · iPhone 16, Quiz tình huống, Kết quả · iPhone 16, Giáo viên · Tạo phòng, Phòng chờ · Học sinh, Quiz · Phòng thi · Hết giờ) vẫn giữ để đối chiếu, không còn nằm trong luồng prototype chính.
+Các màn phòng thi được vẽ lại theo tông vàng – tối (mục "Phòng thi · thiết kế mới" trên Page 1, component mới ở trang Components, mục "Phòng thi · thiết kế mới"). Prototype từ Trang chủ và màn Thông tin giáo viên đã nối sang các màn mới. Các màn phòng thi cũ (Phòng chờ · iPhone 16, Quiz tình huống, Kết quả · iPhone 16, Giáo viên · Tạo phòng, Phòng chờ · Học sinh, Quiz · Phòng thi · Hết giờ) vẫn giữ để đối chiếu, không còn nằm trong luồng prototype chính.
 
 | Phần | Khác so với bản cũ |
 | --- | --- |
@@ -61,3 +60,11 @@ Các màn nền sáng giữ nền kem, thêm điểm nhấn tối đồng bộ v
 | Trợ lý | Đầu khung nền tối, bong bóng có bóng, ô soạn câu hỏi mờ nền |
 | Chuyển động | Khối hiện dần khi mở trang, thẻ nhấc nhẹ khi rê chuột; tắt khi thiết bị bật "giảm chuyển động" |
 
+
+## Cập nhật 27/12/2026 (web và Figma)
+
+- Bỏ đăng nhập giáo viên: màn Thông tin cá nhân · Giáo viên dùng nút "Tiếp tục" như học sinh.
+- Bỏ mọi chỗ hiện số lượng câu hỏi, biển báo, hành vi. Bộ câu hỏi chỉ còn 3 tên: Bộ THCS, Bộ THPT, Ngẫu nhiên.
+- Tab "Nhập mã phòng | Tạo phòng" ở mục Thi đấu trực tuyến.
+- Nút thoát phòng và nút loa ở màn luyện tập, thi đấu.
+- Màn mới trong Figma: "Phòng chờ · Luyện tập · mới", "Luyện tập · Hộp thoại thoát phòng".

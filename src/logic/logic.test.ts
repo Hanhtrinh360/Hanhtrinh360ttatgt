@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { diemMotCau, tongKet, xepHang } from './tinhDiem';
-import { chonCauHoi } from './chonCauHoi';
+import { cauCuaPhong, chiaDeuDapAn, chonCauHoi } from './chonCauHoi';
 import { traCuu } from './traCuu';
 import { cauHoi, hanhVi, hanhViMeta, lienKetCamNang, nhanMucPhat } from '../data';
 import { timHanhViTheoTu } from '../screens/CamNangHanhVi';
@@ -52,6 +52,33 @@ describe('dữ liệu và chọn câu hỏi', () => {
     }
   });
   it('cả 50 câu = 20 câu không trùng', () => { const ds = chonCauHoi('TAT_CA'); expect(new Set(ds).size).toBe(20); });
+  it('luyện tập: đáp án đúng chia đều A/B/C/D, chữ của phương án không đổi', () => {
+    for (const bo of ['THCS', 'THPT', 'TAT_CA'] as const) for (let k = 0; k < 200; k++) {
+      const ds = chiaDeuDapAn(chonCauHoi(bo));
+      const dem = { A: 0, B: 0, C: 0, D: 0 };
+      for (const c of ds) {
+        const goc = cauHoi.find((x) => x.so === c.so)!;
+        dem[c.dapAn]++;
+        expect(c.phuongAn[c.dapAn]).toBe(goc.phuongAn[goc.dapAn]);
+        expect(Object.values(c.phuongAn).sort()).toEqual(Object.values(goc.phuongAn).sort());
+        if (goc.hinh) expect(c.phuongAn).toEqual(goc.phuongAn);
+      }
+      expect(dem).toEqual({ A: 5, B: 5, C: 5, D: 5 });
+    }
+  });
+  it('phòng thi: chia đều A/B/C/D, mọi máy cùng mã phòng thấy giống nhau', () => {
+    const chuoi = new Set<string>();
+    for (let k = 0; k < 200; k++) {
+      const ma = String(100000 + k * 4321), ds = chonCauHoi('THPT');
+      const may1 = cauCuaPhong(ma, ds), may2 = cauCuaPhong(ma, [...ds]);
+      expect(may1).toEqual(may2);
+      const dem = { A: 0, B: 0, C: 0, D: 0 };
+      may1.forEach((c) => { dem[c.dapAn]++; });
+      expect(dem).toEqual({ A: 5, B: 5, C: 5, D: 5 });
+      chuoi.add(may1.map((c) => c.dapAn).join(''));
+    }
+    expect(chuoi.size).toBeGreaterThan(190);
+  });
   it('liên kết cẩm nang trỏ tới mục có thật', () => {
     const ds = cauHoi.map((c) => lienKetCamNang(c.so)).filter(Boolean);
     expect(ds.length).toBeGreaterThanOrEqual(35);

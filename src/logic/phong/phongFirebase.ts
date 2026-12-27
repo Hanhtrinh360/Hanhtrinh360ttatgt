@@ -3,7 +3,7 @@
   Cấu trúc Firestore:
     phong/{ma}                  – thông tin phòng (chỉ chủ phòng được sửa)
     phong/{ma}/nguoiChoi/{uid}  – mỗi người chơi một tài liệu (chỉ chính người đó được sửa)
-  Học sinh đăng nhập ẩn danh (không cần email). Giáo viên đăng nhập Google hoặc email.
+  Không cần đăng nhập: mỗi máy tự có một id ẩn danh (Firebase Anonymous), dùng để biết ai là chủ phòng, ai là người chơi.
   Quyền truy cập: xem firestore.rules ở thư mục gốc.
 */
 import type { FirebaseApp } from 'firebase/app';
@@ -32,33 +32,6 @@ async function uid(): Promise<string> {
   if (auth.currentUser) return auth.currentUser.uid;
   const r = await au.signInAnonymously(auth);
   return r.user.uid;
-}
-
-/** Giáo viên đăng nhập (Google). Trả về tên hiển thị. */
-export async function dangNhapGoogle(): Promise<string> {
-  const { au, auth } = await khoiTao();
-  const r = await au.signInWithPopup(auth, new au.GoogleAuthProvider());
-  return r.user.displayName ?? r.user.email ?? 'Giáo viên';
-}
-
-/** Giáo viên đăng nhập bằng email: gửi đường link đăng nhập vào hộp thư. */
-export async function guiLinkDangNhapEmail(email: string) {
-  const { au, auth } = await khoiTao();
-  await au.sendSignInLinkToEmail(auth, email, { url: window.location.href, handleCodeInApp: true });
-  try { localStorage.setItem('atgt-email-dang-nhap', email); } catch { /* bỏ qua */ }
-}
-export async function hoanTatDangNhapEmail(): Promise<boolean> {
-  const { au, auth } = await khoiTao();
-  if (!au.isSignInWithEmailLink(auth, window.location.href)) return false;
-  let email: string | null = null; try { email = localStorage.getItem('atgt-email-dang-nhap'); } catch { /* bỏ qua */ }
-  if (!email) email = window.prompt('Nhập lại email để hoàn tất đăng nhập') ?? '';
-  await au.signInWithEmailLink(auth, email, window.location.href);
-  return true;
-}
-export async function laGiaoVienDaDangNhap(): Promise<boolean> {
-  const { auth } = await khoiTao();
-  await auth.authStateReady();
-  return Boolean(auth.currentUser && !auth.currentUser.isAnonymous);
 }
 
 export const phongFirebase: DichVuPhong = {

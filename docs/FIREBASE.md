@@ -7,15 +7,13 @@ Dùng gói **Spark (miễn phí)**, không cần thẻ thanh toán. Gói này đ
 1. Vào https://console.firebase.google.com, bấm **Create a project**. Nên dùng **email của đơn vị**, không dùng email cá nhân.
 2. Đặt tên, ví dụ `hanh-trinh-360`. Có thể tắt Google Analytics.
 
-## 2. Bật đăng nhập
+## 2. Bật Anonymous
 
-Vào **Build → Authentication → Get started → Sign-in method**, bật:
+Web không có bước đăng nhập. Firebase vẫn cần mỗi máy có một id ẩn danh để biết ai là chủ phòng, ai là người chơi.
 
-- **Anonymous** – cho học sinh (không cần email).
-- **Google** – cho giáo viên.
-- **Email/Password → Email link (passwordless sign-in)** – cho giáo viên không dùng Google.
+Vào **Build → Authentication → Get started → Sign-in method**, chỉ cần bật **Anonymous**.
 
-Trong **Settings → Authorized domains**, thêm tên miền sẽ dùng (ví dụ `atgt.hvcsnd.edu.vn`).
+Trong **Settings → Authorized domains**, thêm tên miền sẽ dùng (ví dụ `hanhtrinh360ttatgt.ap.vn`).
 
 ## 3. Tạo Firestore
 
@@ -45,21 +43,15 @@ npm run deploy                         # build + đưa web và quy tắc Firesto
 
 Web sẽ chạy ở `https://<mã-dự-án>.web.app`.
 
-## 6. Tên miền riêng (atgt.hvcsnd.edu.vn)
+## 6. Tên miền riêng (hanhtrinh360ttatgt.ap.vn)
 
 **Hosting → Add custom domain**, nhập tên miền. Firebase đưa ra bản ghi DNS, bộ phận kỹ thuật của Học viện thêm bản ghi đó vào máy chủ tên miền. Sau đó thêm tên miền vào Authorized domains (bước 2).
 
-## 7. Giới hạn ai được tạo phòng (nên làm)
+## 7. Ai được tạo phòng
 
-Học sinh (đăng nhập ẩn danh) và giáo viên đều tạo được phòng: luật tạo phòng dùng `daDangNhap()`. Người chơi được tự xóa tên mình khi phòng còn đang chờ (nút Thoát phòng). **Nhớ dán lại `firestore.rules` mới vào Firebase Console → Firestore → Rules → Publish.**
+Ai vào web cũng tạo được phòng, không cần đăng nhập. Chỉ máy đã tạo phòng mới điều khiển được phòng đó. Người chơi được tự xóa tên mình khi phòng còn đang chờ (nút Thoát phòng). Quy tắc nằm trong `firestore.rules`; mỗi lần sửa file này phải đưa lại lên Firebase (`npm run deploy`, hoặc dán vào Firestore → Rules → Publish).
 
-Nếu muốn quay lại chỉ cho giáo viên tạo phòng, đổi dòng `allow create` của `phong` về `laGiaoVien()`. Muốn chỉ cho email giáo viên của trường, sửa hàm `laGiaoVien()` trong `firestore.rules`, ví dụ:
-
-```
-function laGiaoVien() { return daDangNhap() && request.auth.token.email.matches('.*@truong\\.edu\\.vn$'); }
-```
-
-rồi chạy lại `firebase deploy --only firestore:rules`.
+Lưu ý: chủ phòng nên giữ nguyên trình duyệt đang mở. Xóa dữ liệu trình duyệt hoặc đổi máy thì không điều khiển lại phòng cũ được, phải tạo phòng mới.
 
 ## Bàn giao dự án Firebase
 

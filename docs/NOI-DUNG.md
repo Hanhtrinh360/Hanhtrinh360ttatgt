@@ -21,9 +21,9 @@ Mỗi câu có dạng:
 }
 ```
 
-- `bo`: `THCS` (câu dành cho HS THCS) hoặc `THPT`. Bộ THCS hiện có đúng 20 câu (1–20), mỗi lượt dùng cả 20 câu theo thứ tự. Bộ THPT có 30 câu, mỗi lượt lấy ngẫu nhiên 20.
+- `bo`: `THCS` (câu dành cho HS THCS) hoặc `THPT`. Bộ THCS hiện có đúng 20 câu (1–20), mỗi lượt dùng cả 20 câu, thứ tự ngẫu nhiên. Bộ THPT có 30 câu, mỗi lượt lấy ngẫu nhiên 20.
 - `hinh`: đường dẫn ảnh trong `public/` (ví dụ `/images/quiz/mu-bao-hiem.png`), hoặc `null`.
-- Nội dung hiện tại là **nguyên văn bộ câu hỏi của nhà trường**. Thứ tự đáp án A–D không bị đảo.
+- Nội dung hiện tại là **nguyên văn bộ câu hỏi của nhà trường**. File này giữ thứ tự A–D gốc; màn Luyện tập và Phòng thi xếp lại vị trí lúc hiển thị (xem CHAM-DIEM.md). Cờ `khongDaoDapAn` hiện không dùng.
 - Câu gần như trùng ý không ra chung một lượt: sửa danh sách `CAP_TRUNG_Y` trong `src/logic/chonCauHoi.ts` (hiện có cặp 30 và 49).
 
 ## Cẩm nang biển báo – `content/bien-bao.json` (BẢN NHÁP)

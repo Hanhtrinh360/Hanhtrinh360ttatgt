@@ -6,7 +6,7 @@ Web học an toàn giao thông cho học sinh 12–18 tuổi và giáo viên, g�
 - **Phòng thi trực tuyến**: giáo viên hoặc học sinh tạo phòng, mọi người vào bằng mã 6 số hoặc mã QR, có xếp hạng và nút thoát phòng.
 - **Luyện tập cá nhân**: phòng chờ → 20 câu ngẫu nhiên (đổi mỗi lượt), âm thanh đúng/sai, nút thoát phòng.
 - **Cẩm nang**: 2 mục – biển báo (105 biển, bản nháp chờ duyệt) và tra cứu hành vi vi phạm, mức phạt (134 hành vi theo Nghị định 168/2024/NĐ-CP đã sửa đổi).
-- **Trợ lý tra cứu**: tìm câu trả lời trong cẩm nang và bộ câu hỏi, kèm nguồn. Không dùng AI.
+- **Trợ lý tra cứu**: tìm câu trả lời trong cẩm nang và bộ câu hỏi. Không dùng AI.
 
 Giao diện dựng theo file Figma "Untitled" (trang **Page 1** và **Components**).
 

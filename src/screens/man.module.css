@@ -7,9 +7,6 @@
 .heroTitle { font-weight: 800; font-size: 28px; line-height: 34px; letter-spacing: -.01em; }
 .heroText { color: #E9E9E4; font-size: var(--text-14); line-height: 21px; max-width: 560px; }
 .heroActions { display: flex; gap: 10px; flex-wrap: wrap; }
-.heroStats { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 2px; }
-.heroStats span { display: inline-flex; align-items: baseline; gap: 4px; padding: 6px 10px; border-radius: 10px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.18); backdrop-filter: blur(6px); font-size: var(--text-12); font-weight: 600; }
-.heroStats b { color: var(--color-brand-yellow); font-weight: 800; font-size: var(--text-14); }
 @media (min-width: 1024px) {
   .hero { padding: 200px 40px 40px; min-height: 440px; justify-content: flex-end; background-position: center 30%; }
   .heroTitle { font-size: 40px; line-height: 46px; }

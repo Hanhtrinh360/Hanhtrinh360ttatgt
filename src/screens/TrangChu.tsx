@@ -7,7 +7,7 @@ import { Footer } from '../components/layout/Footer';
 import { NutLink, ThanhTimKiem, ThongBao, TieuDeMuc } from '../components/ui';
 import { IconChucNang, ONhomBien, TheChucNang } from '../components/camnang';
 import { AnhDaiDien } from '../components/phong';
-import { asset, bienBao, cauHoi, hanhVi } from '../data';
+import { asset, bienBao } from '../data';
 import { useHoSo } from '../logic/hoSo';
 import s from './man.module.css';
 
@@ -32,17 +32,16 @@ export function TrangChu() {
           <span className={s.heroTag}>GIÁO DỤC PHÁP LUẬT GIAO THÔNG</span>
           <h1 className={s.heroTitle}>Chung tay vì an toàn giao thông</h1>
           <p className={s.heroText}>Tìm hiểu Luật Trật tự, an toàn giao thông đường bộ qua bộ câu hỏi tình huống và cẩm nang tra cứu.</p>
-          <div className={s.heroStats}><span><b>{cauHoi.length}</b>câu hỏi</span><span><b>{bienBao.length}</b>biển báo</span><span><b>{hanhVi.length}</b>hành vi vi phạm</span></div>
           <div className={s.heroActions}><NutLink to="/luyen-tap">Tham gia trò chơi<ArrowRight size={16} /></NutLink><NutLink to="/cam-nang" kieu="trongSuot">Tra cứu cẩm nang</NutLink></div>
         </section>
 
         <section className="stack" style={{ gap: 14 }}>
           <TieuDeMuc tieuDe="Chức năng chính" moTa="Lựa chọn hình thức tìm hiểu phù hợp với em." />
           <div className="grid-2 grid-2--wide">
-            <TheChucNang to="/luyen-tap" loai="luyen-tap" ten="Luyện tập cá nhân" moTa="Bộ 20 câu hỏi tình huống, có lời giải sau mỗi câu" nutXem="Luyện tập" />
-            <TheChucNang to="/tao-phong" loai="thi-dau" ten="Thi đấu trực tuyến" moTa={laGV ? 'Tạo phòng thi cho cả lớp, xếp hạng theo điểm số' : 'Tự tạo phòng hoặc vào phòng bằng mã, thi đua cùng bạn bè'} nutXem="Tạo phòng" />
+            <TheChucNang to="/luyen-tap" loai="luyen-tap" ten="Luyện tập cá nhân" moTa="Câu hỏi tình huống giao thông, có lời giải sau mỗi câu" nutXem="Luyện tập" />
+            <TheChucNang to="/tao-phong" loai="thi-dau" ten="Thi đấu trực tuyến" moTa={laGV ? 'Tạo phòng thi cho cả lớp, xếp hạng theo điểm số' : 'Nhập mã phòng hoặc tự tạo phòng, thi đua cùng bạn bè'} nutXem="Vào thi đấu" />
             <TheChucNang to="/cam-nang" loai="cam-nang" ten="Cẩm nang giao thông" moTa="Hệ thống biển báo và tra cứu hành vi vi phạm" nutXem="Tra cứu" />
-            <TheChucNang to="/tro-ly" loai="tro-ly" ten="Trợ lý tra cứu" moTa="Hỏi nhanh, câu trả lời lấy từ cẩm nang và bộ câu hỏi, kèm nguồn" nutXem="Hỏi trợ lý" />
+            <TheChucNang to="/tro-ly" loai="tro-ly" ten="Trợ lý tra cứu" moTa="Hỏi nhanh về biển báo, mức phạt và cách đi đường an toàn" nutXem="Hỏi trợ lý" />
           </div>
         </section>
 

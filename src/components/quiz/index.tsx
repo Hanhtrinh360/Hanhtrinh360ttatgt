@@ -10,19 +10,19 @@ import { dinhDangDiem } from '../../logic/tinhDiem';
 export type TrangThaiO = 'dung' | 'sai' | 'hienTai' | 'chua';
 
 /** (Đồng hồ đếm ngược, Ô điểm, Thanh tiến độ) */
-export function TrangThaiQuiz({ cau, tong, giayConLai, diem, chuoi, tienDo, nhanPhai, thanhTren }: { cau: number; tong: number; giayConLai: number | null; diem: number; chuoi: number; tienDo: TrangThaiO[]; nhanPhai?: string; thanhTren?: ReactNode }) {
+export function TrangThaiQuiz({ cau, giayConLai, diem, chuoi, tienDo, nhanPhai, thanhTren }: { cau: number; giayConLai: number | null; diem: number; chuoi: number; tienDo: TrangThaiO[]; nhanPhai?: string; thanhTren?: ReactNode }) {
   const mm = giayConLai === null ? '' : `00:${String(Math.max(0, Math.ceil(giayConLai))).padStart(2, '0')}`;
   return (
     <div className={s.status}>
       <div className={s.statusInner}>
         {thanhTren && <div className={s.statusTop}>{thanhTren}</div>}
         <div className={s.statusRow}>
-          <div className={s.count}><span className={s.countLabel}>QUIZ TÌNH HUỐNG</span><span className={s.countValue}>Câu {cau} / {tong}</span></div>
+          <div className={s.count}><span className={s.countLabel}>QUIZ TÌNH HUỐNG</span><span className={s.countValue}>Câu {cau}</span></div>
           {chuoi >= 3 && <span className={cx(s.chip, s.streak)} title="Chuỗi câu đúng liên tiếp"><Flame size={15} />{chuoi}</span>}
           {giayConLai !== null && <span className={cx(s.chip, s.timer, giayConLai <= 5 && s.timerGap)} role="timer" aria-label={`Còn ${Math.ceil(giayConLai)} giây`}><Timer size={15} />{mm}</span>}
           {nhanPhai ? <span className={cx(s.chip, s.score)}><Users size={15} />{nhanPhai}</span> : <span className={cx(s.chip, s.score)}><Star size={15} />{dinhDangDiem(diem)} điểm</span>}
         </div>
-        <div className={s.progress} aria-label={`Tiến độ: câu ${cau} trên ${tong}`}>
+        <div className={s.progress} aria-label={`Tiến độ: câu ${cau}`}>
           {tienDo.map((t, i) => <span key={i} className={cx(s.step, t === 'dung' && s.stepDung, t === 'sai' && s.stepSai, t === 'hienTai' && s.stepHienTai)} />)}
         </div>
       </div>
@@ -31,12 +31,11 @@ export function TrangThaiQuiz({ cau, tong, giayConLai, diem, chuoi, tienDo, nhan
 }
 
 /** (Thẻ câu hỏi) – có hình nếu câu hỏi có hình (câu 11, 12, 31 dùng hình mũ bảo hiểm của trường) */
-export function TheCauHoi({ cau, nhan }: { cau: CauHoi; nhan: string }) {
+export function TheCauHoi({ cau }: { cau: CauHoi }) {
   return (
     <div className={s.question}>
       {cau.hinh && <img className={s.questionImg} src={asset(cau.hinh)} alt="Hình minh họa nhận diện mũ bảo hiểm A, B, C, D" />}
       <div className={s.questionBody}>
-        <span className={s.tag}>{nhan}</span>
         <p className={s.questionText}>{cau.cauHoi}</p>
       </div>
       {cau.hinh && <p className={s.caption}>{cauHoiMeta.hinhMuBaoHiemChuThich}</p>}

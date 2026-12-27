@@ -42,7 +42,6 @@ export function CamNangBienBao() {
         <ChipLoc ds={LOC} value={loc} onChange={(v) => setQ(v === 'tat-ca' ? {} : { nhom: v }, { replace: true })} />
         <ThongBao xam>Mẹo nhớ: {bienBaoMeta.meoNho}</ThongBao>
         {nhom && <p className="muted text-13"><b style={{ color: 'var(--color-text-primary)' }}>{nhom.ten}:</b> {nhom.hinhDang}. {nhom.yNghia} – {nhom.canLam.toLowerCase()}.</p>}
-        <p className={cs.count}>Hiển thị <b>{ds.length} biển báo</b> {loc === 'tat-ca' ? 'thường gặp' : ''}</p>
         {ds.length ? <div className={`${cs.list} ${cs['list--2']}`}>{ds.map((b) => <TheBienBao key={b.ma} b={b} />)}</div>
           : <div className={cs.empty}>Không tìm thấy biển báo phù hợp.</div>}
       </main>

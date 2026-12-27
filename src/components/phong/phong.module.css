@@ -7,3 +7,5 @@
 .wrongAns { color: var(--color-text-secondary); font-weight: 500; font-size: var(--text-12); }
 .wrongQ { font-weight: 600; font-size: var(--text-14); line-height: 20px; }
 .wrongLink { color: var(--color-brand-gold); font-weight: 600; font-size: var(--text-13); }
+
+.wrongDung { color: var(--color-text-secondary); font-size: var(--text-13); line-height: 19px; }

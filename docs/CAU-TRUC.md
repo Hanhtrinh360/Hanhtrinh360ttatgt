@@ -31,7 +31,6 @@ atgt-web/
 | Tab điều hướng | `TabDieuHuong` | components/layout/Header.tsx |
 | Chân trang | `Footer` | components/layout/Footer.tsx |
 | Nút (Chính / Viền / Tối / Vô hiệu) | `Nut`, `NutLink` | components/ui/index.tsx |
-| Nút đăng nhập Google | `Nut` + `GoogleIcon` | screens/ThongTinCaNhan.tsx |
 | Ô nhập liệu, Ô tìm kiếm có nhãn | `ONhap` | components/ui/index.tsx |
 | Thanh tìm kiếm | `ThanhTimKiem` | components/ui/index.tsx |
 | Thẻ chọn đối tượng | `ChonLoai` (chung), `ChonVaiTro` | components/ui/index.tsx |
@@ -60,7 +59,7 @@ atgt-web/
 | Chip người chơi (Mới vào = Không / Có) | `DanhSachChip`, `AnhDaiDien` | components/phong/san.tsx |
 | Hàng xếp hạng · phòng thi (Của em = Không / Có) | `HangXepHang` | components/phong/san.tsx |
 | Vé mã phòng, đồng hồ vòng tròn, điểm cộng, bục vinh danh, pháo giấy | `VeMaPhong`, `DongHoVong`, `DiemCong`, `BucVinhDanh`, `PhaoGiay` | components/phong/san.tsx |
-| Thẻ mở đầu, thẻ chọn bộ đề mới, ô mã 6 số | `TheMoDau`, `TheBoDe`, `OMaPhong` | components/phong/san.tsx |
+| Thẻ mở đầu, thẻ chọn bộ đề mới, ô mã 6 số | `TheMoDau`, `ChonBoDe`, `TabThiDau`, `OMaPhong` | components/phong/san.tsx |
 | Hộp thoại xác nhận (thoát phòng), nút loa bật/tắt âm thanh, nút Thoát | `HopThoai`, `NutAmThanh`, `NutThoat` | components/ui/index.tsx |
 | Đầu khung trợ lý, Bong bóng, Gợi ý câu hỏi, Ô soạn câu hỏi | trong `TroLy` | screens/TroLy.tsx + components/troly/troly.module.css |
 

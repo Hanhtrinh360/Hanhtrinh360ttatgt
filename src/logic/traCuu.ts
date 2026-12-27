@@ -1,16 +1,15 @@
 /*
   TRỢ LÝ TRA CỨU – không dùng AI, chạy hoàn toàn trên máy người dùng.
-  Tìm trong: 50 câu hỏi (kèm lời giải), cẩm nang biển báo,
+  Tìm trong: bộ câu hỏi (kèm lời giải), cẩm nang biển báo,
   cẩm nang tra cứu hành vi (mức phạt theo Nghị định 168/2024/NĐ-CP).
-  Mọi câu trả lời đều trích nguyên văn từ tài liệu, kèm nguồn. Không tìm thấy thì nói rõ là không có.
+  Mọi câu trả lời đều trích nguyên văn từ tài liệu. Không tìm thấy thì nói rõ là không có.
 */
-import { bienBao, cauHoi, tenNhomBien, cauHoiMeta, hanhVi, chuTimHanhVi, nhanMucPhat, canCuDayDu, tenDoiTuong, tenNhomHanhVi } from '../data';
+import { bienBao, cauHoi, cauHoiMeta, hanhVi, chuTimHanhVi, nhanMucPhat, tenDoiTuong, tenNhomHanhVi } from '../data';
 
 export interface TaiLieu {
   id: string;
   tieuDe: string;
   traLoi: string;
-  nguon: string;
   duongDan?: string;
   chuTimKiem: string; // chuỗi đã chuẩn hóa để so khớp
   trongSo: number;
@@ -77,7 +76,6 @@ function xayDung(): TaiLieu[] {
       id: 'cau-' + c.so,
       tieuDe: c.cauHoi,
       traLoi: (coChu ? `${dung}.\n\n` : `Đáp án ${c.dapAn}.\n\n`) + c.giaiThich + (c.hinh ? '\n\n' + cauHoiMeta.hinhMuBaoHiemChuThich : ''),
-      nguon: `Bộ 50 câu hỏi của nhà trường · Câu ${c.so}`,
       chuTimKiem: (`${c.cauHoi} ${coChu ? dung : ''} ${c.giaiThich}`),
       trongSo: 1
     });
@@ -87,7 +85,6 @@ function xayDung(): TaiLieu[] {
       id: 'bb-' + b.ma,
       tieuDe: `${b.ma} · ${b.ten}`,
       traLoi: `${b.yNghia}.\n\nNhận biết: ${b.nhanBiet}.\nLưu ý: ${b.luuY}.`,
-      nguon: `Cẩm nang biển báo · ${tenNhomBien(b.nhom)} ${b.ma}`,
       duongDan: `/cam-nang/bien-bao/${encodeURIComponent(b.ma)}`,
       chuTimKiem: (`biển báo ${b.ma} ${b.ma.replace('.', ' ')} ${b.ten} ${b.ten} ${b.yNghia} ${b.nhanBiet}`),
       trongSo: 1.1
@@ -99,7 +96,6 @@ function xayDung(): TaiLieu[] {
       id: 'hv-' + h.id,
       tieuDe: `${h.ten} (${ai})`,
       traLoi: `Mức phạt: ${nhanMucPhat(h).replace(' đ', ' đồng')}${h.truDiem ? `, trừ ${h.truDiem} điểm giấy phép lái xe` : ''}.${h.boSung ? `\n${h.boSung}.` : ''}\n\nHành vi: ${h.noiDung}\n\nLuật quy định: ${h.quyDinh}`,
-      nguon: `Cẩm nang tra cứu hành vi · ${canCuDayDu(h)}`,
       duongDan: `/cam-nang/hanh-vi/${h.id}`,
       chuTimKiem: chuTimHanhVi(h),
       tuKhoa: h.tuKhoa,

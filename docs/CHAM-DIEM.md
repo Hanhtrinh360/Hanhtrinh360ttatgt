@@ -4,19 +4,20 @@ Code: `src/logic/tinhDiem.ts`, `src/logic/chonCauHoi.ts`, `src/screens/Phong.tsx
 
 ## Mỗi lượt 20 câu
 
-| Người chơi | 20 câu lấy từ |
+| Bộ | 20 câu lấy từ |
 | --- | --- |
-| Học sinh THCS | Đủ câu 1–20, thứ tự ngẫu nhiên |
-| Học sinh THPT | Ngẫu nhiên 20 trong câu 21–50, thứ tự ngẫu nhiên |
-| Giáo viên (tự luyện) | Chọn bộ THCS, THPT hoặc cả 50 câu |
-| Phòng thi | Giáo viên chọn bộ; học sinh tạo phòng thì dùng bộ theo cấp học. Cả phòng cùng 20 câu, cùng thứ tự |
+| Bộ THCS | Đủ câu 1–20, thứ tự ngẫu nhiên |
+| Bộ THPT | Ngẫu nhiên 20 trong câu 21–50, thứ tự ngẫu nhiên |
+| Ngẫu nhiên | Ngẫu nhiên 20 trong cả hai bộ |
 
-Nội dung câu hỏi và thứ tự đáp án A–D giữ nguyên như nhà trường gửi; chỉ thứ tự các câu được trộn.
+Ở Luyện tập và Tạo phòng, ai cũng chọn được cả 3 lựa chọn (mặc định theo cấp học). Trong phòng thi, cả phòng cùng 20 câu, cùng thứ tự. Trên web **cố ý không hiện số lượng câu hỏi** của từng bộ.
+
+Nội dung câu hỏi và chữ của từng phương án giữ nguyên như nhà trường gửi. Trong **Luyện tập** và **Phòng thi**, vị trí A/B/C/D được xếp lại lúc hiển thị để mỗi lượt có đúng 5 câu đáp án A, 5 câu B, 5 câu C, 5 câu D (code: `chiaDeuDapAn` trong `src/logic/chonCauHoi.ts`). Câu 11, 12, 31 có đáp án là nhãn trên hình nên giữ nguyên vị trí. Luyện tập xếp ngẫu nhiên mỗi lượt; phòng thi xếp theo mã phòng (`cauCuaPhong`) nên mọi máy trong phòng thấy cùng thứ tự.
 Câu 30 và câu 49 không bao giờ xuất hiện cùng một lượt.
 
 ## Luyện tập cá nhân
 
-1. Bấm **Luyện tập cá nhân** hoặc **Tham gia trò chơi** → vào **Phòng chờ luyện tập** (xem luật; giáo viên chọn bộ).
+1. Bấm **Luyện tập cá nhân** hoặc **Tham gia trò chơi** → vào **Phòng chờ luyện tập** (giới thiệu phòng, chọn bộ câu hỏi).
 2. Bấm **Bắt đầu luyện tập** → 20 câu chọn ngẫu nhiên.
 3. **Thoát phòng** (góc trên) → hỏi lại cho chắc → quay về phòng chờ, kết quả lượt dở không lưu. Mỗi lần Bắt đầu lại là một bộ 20 câu mới.
 4. Âm thanh ngắn khi chọn đúng/sai (tạo bằng Web Audio, không cần file). Nút loa để tắt/bật, lưu trên máy (`atgt-am-thanh`). Code: `src/logic/amThanh.ts`.
