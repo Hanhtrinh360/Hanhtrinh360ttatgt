@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { diemMotCau, tongKet, xepHang } from './tinhDiem';
 import { cauCuaPhong, chiaDeuDapAn, chonCauHoi } from './chonCauHoi';
-import { anThongTin, chonTaiLieu, chuanDiaChi, dungConSo, gonChu, loiChao } from './troLyAI';
+import { anThongTin, boNhacNguon, chonTaiLieu, chuanDiaChi, dungConSo, giuLai, gonChu, loiChao, NGOAI_PHAM_VI } from './troLyAI';
 import { taiLuat, timLuat } from './vanBan';
 import { traCuu } from './traCuu';
 import { cauHoi, hanhVi, hanhViMeta, lienKetCamNang, nhanMucPhat } from '../data';
@@ -154,7 +154,7 @@ describe('trợ lý AI', () => {
       ['bao nhiêu tuổi được lái xe gắn máy', '36/2024/QH15-59-1'], ['xe ưu tiên gồm những xe nào', '36/2024/QH15-27-'],
       ['hành lang an toàn đường bộ là gì', '35/2024/QH15-'], ['khoản 7 điều 7 nghị định 168', '168/2024/NĐ-CP-7-7'], ['trời mưa đường trơn nên làm gì', '36/2024/QH15-12-3'],
       ['đổ rác ra đường bị phạt bao nhiêu', '336/2025/NĐ-CP-5-2'], ['tự ý đào đường vỉa hè phạt bao nhiêu', '336/2025/NĐ-CP-9-5'], ['taxi không bật đồng hồ tính tiền bị phạt bao nhiêu', '336/2025/NĐ-CP-11-2'], ['cho thuê xe tự lái cho người không có giấy phép lái xe', '336/2025/NĐ-CP-15-3'],
-      ['xe chở học sinh phải sơn màu gì', '151/2024/NĐ-CP-30-1'], ['học sinh tiểu học được học gì về an toàn giao thông', '151/2024/NĐ-CP-4-2'], ['nhà trường có trách nhiệm gì khi học sinh đi xe gắn máy', '151/2024/NĐ-CP-6-4'], ['người nước ngoài lái xe du lịch vào Việt Nam cần giấy tờ gì', '151/2024/NĐ-CP-'], ['điều 25a nghị định 151', '151/2024/NĐ-CP-25a-']
+      ['xe chở học sinh phải sơn màu gì', '151/2024/NĐ-CP-30-1'], ['xe đưa đón học sinh phải sơn màu gì', '151/2024/NĐ-CP-30-1'], ['xe buýt trường học màu gì', '151/2024/NĐ-CP-30-1'], ['học sinh tiểu học được học gì về an toàn giao thông', '151/2024/NĐ-CP-4-2'], ['nhà trường có trách nhiệm gì khi học sinh đi xe gắn máy', '151/2024/NĐ-CP-6-4'], ['người nước ngoài lái xe du lịch vào Việt Nam cần giấy tờ gì', '151/2024/NĐ-CP-'], ['điều 25a nghị định 151', '151/2024/NĐ-CP-25a-']
     ];
     for (const [c, id] of dung) expect(timLuat(cm, c).some((x) => x.id.startsWith(id)), c).toBe(true);
     const den = timLuat(cm, 'Vượt đèn đỏ bằng xe máy phạt bao nhiêu')[0];
@@ -170,6 +170,34 @@ describe('trợ lý AI', () => {
     const ds = [...new Set(cm.dv.map((d) => d.vb.soHieu))]; expect(ds.sort()).toEqual(['151/2024/NĐ-CP', '168/2024/NĐ-CP', '336/2025/NĐ-CP', '35/2024/QH15', '36/2024/QH15']);
     const id = cm.dv.map((d) => [d.vb.soHieu, d.dieu, d.khoan, d.diem].join('-')); expect(new Set(id).size).toBe(id.length); // không điều khoản nào bị lặp
   });
+  it('nồng độ cồn mức cao nhất có kèm thời hạn tước giấy phép lái xe', async () => {
+    const t = (await chonTaiLieu('uống bia lái xe máy phạt bao nhiêu')).map((x) => x.noiDung).join('\n');
+    expect(t).toMatch(/vượt quá 80 miligam.*\[Bị tước quyền sử dụng giấy phép lái xe từ 22 đến 24 tháng\]/);
+    expect(gonChu('Chào bạn, mức phạt là')).toBe('Mức phạt là');
+  });
+
+  it('không nhắc "tài liệu bạn đưa" trong câu trả lời', () => {
+    const cap: [string, string][] = [
+      ['Dựa trên tài liệu bạn cung cấp, mức phạt là 400.000 đồng.', 'Mức phạt là 400.000 đồng.'],
+      ['Dựa vào các tài liệu mà bạn đã đưa cho mình thì mức phạt là 400.000 đồng.', 'Mức phạt là 400.000 đồng.'],
+      ['Theo thông tin được cung cấp: bạn phải đủ 16 tuổi.', 'Bạn phải đủ 16 tuổi.'],
+      ['Căn cứ vào các quy định trong tài liệu bạn gửi, xe phải sơn màu vàng.', 'Xe phải sơn màu vàng.'],
+      ['Phải đủ 16 tuổi. Theo tài liệu, xe mô tô cần đủ 18 tuổi.', 'Phải đủ 16 tuổi. Xe mô tô cần đủ 18 tuổi.'],
+      ['Tài liệu bạn cung cấp không nêu mức phạt cho xe đạp.', 'Mình chưa có thông tin về mức phạt cho xe đạp.'],
+      ['Bạn không cần bằng lái (theo Cẩm nang [1]).', 'Bạn không cần bằng lái.'],
+      ['Trừ 4 điểm (Nghị định 168/2024/NĐ-CP, Điều 7, khoản 7, điểm c; Cẩm nang: Không chấp hành hiệu lệnh (Xe mô tô)).', 'Trừ 4 điểm (Nghị định 168/2024/NĐ-CP, Điều 7, khoản 7, điểm c).']
+    ];
+    for (const [a, b] of cap) expect(gonChu(a)).toBe(b);
+    for (const c of [NGOAI_PHAM_VI, loiChao('bạn là ai')!, loiChao('chào bạn')!]) expect(c).not.toMatch(/tài liệu|văn bản|trên trang này/);
+    // Chữ "tài liệu", "thông tin" trong câu luật vẫn giữ nguyên.
+    for (const c of ['Sử dụng giấy tờ, tài liệu giả bị phạt tiền.', 'Theo quy định tại Điều 7, mức phạt là 400.000 đồng.', 'Người gây tai nạn phải cung cấp thông tin cho công an.', 'Theo Nghị định 168/2024/NĐ-CP, bạn bị trừ 4 điểm.', 'Theo quy định xe mô tô được đưa vào bến.', 'Trong trường hợp này, bạn phải gọi 115.']) expect(boNhacNguon(c)).toBe(c);
+    expect(giuLai('Mức phạt là 400.000 đồng. Dựa trên tài liệu bạn')).toBe('Mức phạt là 400.000 đồng.');
+  });
+  it('hỏi có cần bằng lái thì gửi kèm quy định về hạng giấy phép', async () => {
+    for (const c of ['xe máy điện có cần bằng lái không', 'xe 50cc có cần giấy phép lái xe không', 'đi xe máy cần bằng gì']) expect((await chonTaiLieu(c))[0].noiDung, c).toMatch(/PHẢI có giấy phép lái xe hạng A1/);
+    expect((await chonTaiLieu('vượt đèn đỏ bằng xe máy phạt bao nhiêu'))[0].tieuDe).toMatch(/hành vi VI PHẠM/);
+  });
+
   it('câu ngoài phạm vi thì không gửi cho AI', async () => {
     for (const c of ['cách nấu phở bò', 'Messi đá cho đội nào', 'viết code python', 'giải phương trình bậc hai', 'iphone giá bao nhiêu', 'Tổng thống Mỹ là ai', 'kể chuyện cười đi'])
       expect(await chonTaiLieu(c), c).toEqual([]);

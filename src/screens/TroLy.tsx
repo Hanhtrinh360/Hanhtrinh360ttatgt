@@ -20,7 +20,7 @@ type Tin = { ai: false; text: string } | TinAI;
 const TEN = coAI ? 'Trợ lý AI' : 'Trợ lý tra cứu';
 
 const CHAO = coAI
-  ? 'Xin chào! Mình là trợ lý AI về luật giao thông đường bộ. Mình trả lời theo các văn bản luật, nghị định có trên trang này. Bạn cứ hỏi tự nhiên nhé.'
+  ? 'Xin chào! Mình là trợ lý AI về luật giao thông đường bộ. Bạn muốn hỏi gì cứ nhắn mình nhé.'
   : 'Xin chào! Mình giúp em tra cứu nhanh về biển báo, mức phạt và cách đi đường an toàn. Bạn muốn tìm hiểu điều gì?';
 const TRONG_DONG = 'images/brand/hoa-tiet-trong-dong.png';
 

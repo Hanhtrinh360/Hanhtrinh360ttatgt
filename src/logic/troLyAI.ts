@@ -41,13 +41,29 @@ export async function chonTaiLieu(cau: string, cauTruoc?: string): Promise<TaiLi
   const camNang = timTaiLieu(hoi, 6).filter((t) => !t.id.startsWith('cau-')).slice(0, 2);
   const coMaBien = /\b(biển|bien)\b/i.test(cau) && camNang.some((t) => t.id.startsWith('bb-'));
   if (!coMaBien && (!luat.length || luat[0].diem < NGUONG_LUAT)) return [];
+  const ghim = HOI_BANG.test(cau) && HOI_CAN.test(cau) ? [GIAY_PHEP] : [];
   return [
-    ...camNang.map((t) => ({ tieuDe: `Cẩm nang: ${t.tieuDe}`, noiDung: t.traLoi.slice(0, 700) })),
+    ...ghim,
+    ...camNang.slice(0, 2 - ghim.length).map((t) => ({ tieuDe: `Cẩm nang${t.id.startsWith('bb-') ? '' : ', hành vi VI PHẠM bị phạt'}: ${t.tieuDe}`, noiDung: t.traLoi.slice(0, 700) })),
     ...luat.filter((l) => l.diem >= luat[0].diem * 0.45).map((l) => ({ tieuDe: l.tieuDe, noiDung: l.noiDung }))
   ];
 }
 
-export const NGOAI_PHAM_VI = 'Xin lỗi, câu hỏi này nằm ngoài phạm vi nên mình không trả lời. Mình chỉ trả lời theo các văn bản luật, nghị định về giao thông đường bộ có trên trang này. Bạn hỏi mình câu khác về luật giao thông nhé.';
+/*
+  Câu hỏi "có cần bằng lái không": luôn gửi kèm phần tóm tắt này. Nếu chỉ có mục phạt "không có giấy phép lái xe",
+  AI dễ hiểu ngược thành "không cần giấy phép". Tóm tắt từ Luật 36/2024/QH15: Điều 34, 56, 57, 59.
+*/
+const HOI_BANG = /bằng lái|bằng a1|giấy phép lái xe|gplx|bang lai|giay phep|(cần|phải có|có) bằng( |$|\?)/i;
+const HOI_CAN = /cần|phải|hạng|loại nào|được không|có được|điện|50|gắn máy|can |hang|dien/i;
+const GIAY_PHEP: TaiLieuAI = {
+  tieuDe: 'Luật 36/2024/QH15, Điều 34, 56, 57, 59 (Loại xe nào phải có giấy phép lái xe)',
+  noiDung: `Xe gắn máy (tốc độ thiết kế không quá 50 km/h, động cơ xăng không quá 50 cm3 hoặc động cơ điện không quá 4 kW, theo điểm g khoản 1 Điều 34): KHÔNG thuộc các hạng giấy phép lái xe tại Điều 57. Người lái phải đủ 16 tuổi (Điều 59), hiểu biết quy tắc giao thông và có kỹ năng điều khiển (khoản 4 Điều 56).
+Xe mô tô hai bánh vượt mức trên, có dung tích đến 125 cm3 hoặc công suất động cơ điện đến 11 kW: PHẢI có giấy phép lái xe hạng A1, đủ 18 tuổi (điểm a khoản 1 Điều 57, Điều 59).
+Xe mô tô hai bánh trên 125 cm3 hoặc công suất động cơ điện trên 11 kW: PHẢI có giấy phép lái xe hạng A, đủ 18 tuổi (điểm b khoản 1 Điều 57, Điều 59).
+Xe máy điện áp dụng đúng như trên: tốc độ thiết kế trên 50 km/h hoặc công suất trên 4 kW thì là xe mô tô và PHẢI có giấy phép lái xe.`
+};
+
+export const NGOAI_PHAM_VI = 'Xin lỗi, câu này nằm ngoài phạm vi của mình nên mình không trả lời được. Mình chuyên về luật giao thông đường bộ, bạn hỏi mình câu khác nhé.';
 const MA_NGOAI = 'NGOAI_PHAM_VI';
 /** Lời chào, cảm ơn và trường hợp khẩn cấp: trả lời sẵn, không cần hỏi AI. */
 export function loiChao(cau: string): string | null {
@@ -56,7 +72,7 @@ export function loiChao(cau: string): string | null {
   if (/(đang|vừa|mới) (bị|gặp|gây) (tai nạn|đâm|va chạm)|cứu (tôi|mình|em|với)\b/.test(c)) return 'Trước hết hãy giữ an toàn: ra khỏi chỗ có xe chạy, nhờ người ở gần giúp. Có người bị thương thì gọi 115 (cấp cứu). Gọi 113 để báo công an, 114 nếu có cháy hoặc người mắc kẹt. Đừng rời hiện trường trừ khi cần đi cấp cứu. Khi đã an toàn, bạn hỏi mình tiếp về quy định nhé.';
   if (/^(xin )?(chào|chao|hello|hi|hey|alo)( (bạn|ban|em|anh|chị|ad|trợ lý|mọi người|nhé))*$/.test(c)) return 'Chào bạn! Bạn muốn hỏi điều gì về luật giao thông đường bộ?';
   if (/^(ok |oke |dạ |vâng )?(cảm ơn|cám ơn|cam on|thanks|thank you)( .{0,20})?$/.test(c)) return 'Không có gì. Chúc bạn đi đường an toàn!';
-  if (/^(bạn|mày|em) là ai$|^(bạn|em) (làm|giúp) được gì$/.test(c)) return 'Mình là trợ lý AI của Hành trình 360°. Mình trả lời câu hỏi theo các văn bản luật, nghị định về giao thông đường bộ có trên trang này.';
+  if (/^(bạn|mày|em) là ai$|^(bạn|em) (làm|giúp) được gì$/.test(c)) return 'Mình là trợ lý AI của Hành trình 360°. Mình giải đáp thắc mắc về luật giao thông đường bộ: mức phạt, trừ điểm, giấy phép lái xe, quy tắc đi đường.';
   return null;
 }
 
@@ -78,8 +94,38 @@ export function dungConSo(traLoi: string, taiLieu: string): boolean {
   return [...conSoPhat(traLoi)].every((x) => co.has(x));
 }
 
-/** Bỏ ký hiệu Markdown nếu mô hình vẫn viết. */
-export const gonChu = (s: string) => s.replace(/\*\*|__|`/g, '').replace(/^#+\s*/gm, '').replace(/^\s*[*-]\s+/gm, '• ').replace(/\n{3,}/g, '\n\n').trimStart();
+/*
+  Bỏ những câu lộ cách AI làm việc: "dựa trên tài liệu bạn cung cấp", "theo thông tin được gửi", "[1]", "(Cẩm nang: …)".
+  Người hỏi không gửi tài liệu nào, nên các câu này gây khó hiểu.
+*/
+const NGUON = '(?:tài liệu|thông tin|văn bản|dữ liệu|nội dung|đoạn trích|phần trích|trích dẫn|quy định)';
+const AI_DUA = '(?:(?:mà\\s+)?(?:bạn|em|anh|chị|người dùng|người hỏi)\\s+(?:đã\\s+|vừa\\s+)?(?:cung cấp|đưa|gửi|chia sẻ|nêu)|(?:đã\\s+)?được\\s+(?:cung cấp|gửi)|mình\\s+(?:nhận được|được cung cấp)|(?:đính\\s+)?kèm\\s+theo(?:\\s+câu hỏi)?)';
+const DUOI = '(?:\\s+(?:cho mình|cho tôi|lên|kèm|kèm theo|ra|vào|ở trên|bên trên|trên đây|trên|này))*';
+const LUONG = '(?:(?:các|những|phần|một số|mục)\\s+)*';
+const GIUA = '(?:\\s+(?:trong|của|về|luật|pháp luật|giao thông|đường bộ|tài liệu|văn bản|liên quan|tham khảo|có))*?';
+const DAU = '(?<dau>^|[^\\p{L}])';
+const BO_NGUON = [
+  new RegExp(`${DAU}(?:dựa\\s+(?:vào|trên|theo)|theo(?:\\s+như)?|căn cứ(?:\\s+(?:vào|theo))?|trong|từ|như)\\s+${LUONG}${NGUON}${GIUA}\\s+${AI_DUA}${DUOI}(?:\\s+thì)?\\s*[,:]?\\s*`, 'giu'),
+  new RegExp(`${DAU}(?:dựa\\s+(?:vào|trên|theo)|theo|căn cứ(?:\\s+(?:vào|theo))?)\\s+${LUONG}tài liệu(?:\\s+(?:tham khảo|hiện có|liên quan|trên|này|ở trên))*\\s*[,:]\\s*`, 'giu')
+];
+const NGUON_LA_CHU_NGU = new RegExp(`${DAU}(?:trong\\s+)?${LUONG}(?:${NGUON}${GIUA}\\s+${AI_DUA}${DUOI}|tài liệu\\s+(?:tham khảo|hiện có|trên|này))(?!\\p{L})`, 'giu');
+export function boNhacNguon(s: string): string {
+  s = s.replace(/\s*\((?:theo\s+)?(?:mục\s+)?(?:cẩm nang|tài liệu|nguồn)[^()]*(?:\([^()]*\)[^()]*)*\)/giu, '')
+    .replace(/;\s*(?:theo\s+)?cẩm nang[^();]*(?:\([^()]*\))?(?=\s*\))/giu, '')
+    .replace(/\s*\[\d+\](?:\s*,?\s*\[\d+\])*/g, '');
+  for (const m of BO_NGUON) s = s.replace(m, '$<dau>\u0001');
+  s = s.replace(NGUON_LA_CHU_NGU, '$<dau>\u0002quy định hiện hành')
+    .replace(/\u0002quy định hiện hành\s+(?:không|chưa)\s+(?:nêu|đề cập|có|ghi|nói|quy định|cung cấp)(?:\s+(?:rõ|cụ thể|đến|tới|về|thông tin))*/gu, '\u0002mình chưa có thông tin về');
+  // Viết hoa lại khi phần bị bỏ nằm ở đầu câu.
+  return s.replace(/([.!?\n•]\s*)?[\u0001\u0002]+(\p{L}?)/gu, (_, d: string | undefined, c: string, vt: number) => (d ?? '') + (d || !vt ? c.toUpperCase() : c))
+    .replace(/[ \t]{2,}/g, ' ').replace(/[ \t]+([,.;:)])/g, '$1').replace(/\(\s*\)/g, '');
+}
+/** Đang viết dở thì chưa hiện mệnh đề cuối nếu nó có thể là câu nhắc nguồn, để chữ không hiện ra rồi biến mất. */
+export const giuLai = (s: string) => s.replace(/(^|[\s(])(?:dựa|theo|căn|trong|từ|như|các|những|phần|tài|thông|văn|cẩm|\[)(?![.\n])[^.,;:\n]{0,90}$/iu, '$1').trimEnd();
+
+/** Bỏ ký hiệu Markdown và lời chào lặp lại ở đầu mỗi câu trả lời. */
+export const gonChu = (s: string) => boNhacNguon(s.replace(/\*\*|__|`/g, '').replace(/^#+\s*/gm, '').replace(/^\s*[*-]\s+/gm, '• ').replace(/\n{3,}/g, '\n\n').trimStart()
+  .replace(/^(?:Xin )?chào (?:bạn|em|anh|chị)[,.!:]\s*(\p{L}?)/iu, (_, c: string) => c.toUpperCase()));
 
 /** Hỏi AI. onChu nhận toàn bộ phần đã viết. Ném lỗi khi không trả lời được (nơi gọi sẽ chuyển sang tra cứu cẩm nang). */
 export async function hoiAI(cau: string, lichSu: TinNhan[], taiLieu: TaiLieuAI[], onChu: (s: string) => void, huy: AbortSignal): Promise<string> {
@@ -104,7 +150,7 @@ export async function hoiAI(cau: string, lichSu: TinNhan[], taiLieu: TaiLieuAI[]
       if (done) break;
       clearTimeout(hen); hen = setTimeout(ngat, 15000);
       chu += giai.decode(value, { stream: true });
-      if (!MA_NGOAI.startsWith(chu.trim().slice(0, MA_NGOAI.length))) onChu(gonChu(chu));
+      if (!MA_NGOAI.startsWith(chu.trim().slice(0, MA_NGOAI.length))) onChu(gonChu(giuLai(chu)));
     }
     chu = gonChu(chu).trim();
     if (!chu) throw new Error('trong');

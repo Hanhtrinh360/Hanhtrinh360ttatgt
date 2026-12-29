@@ -8,7 +8,7 @@ interface Khoan { so: string; mo: string; diem?: [string, string, number?][]; tr
 export interface VanBan { ten: string; soHieu: string; loai: string; ghiChu?: string; dieu: { so: number | string; ten: string; khoan: Khoan[] }[] }
 
 /** Một đơn vị tìm kiếm: một điểm, hoặc một khoản không chia điểm. */
-interface DonVi { vb: VanBan; dieu: number | string; tenDieu: string; khoan: string; mo: string; diem?: string; chu: string; tru?: number; tan: Map<string, number>; dai: number }
+interface DonVi { vb: VanBan; dieu: number | string; tenDieu: string; khoan: string; mo: string; diem?: string; chu: string; tru?: number; tuoc?: string; tan: Map<string, number>; dai: number }
 export interface DoanLuat { id: string; tieuDe: string; noiDung: string; diem: number }
 
 const TU_DUNG = new Set('la gi the nao khi em toi minh co khong duoc bi va cua cho nhu thi o mot nhung cac de phai nen neu ai hay hoi ban voi ve den tu lam sao bao nhieu can nguoi oi nhe vay ra roi dang se da con hon rat nay hom quy dinh theo tai trong ma hoac do cung nhieu may xin biet'.split(' '));
@@ -25,6 +25,7 @@ const DOI_CHU: [RegExp, string][] = [
   [/csgt|công an giao thông/i, 'cảnh sát giao thông'], [/đăng kiểm|dang kiem/i, 'kiểm định an toàn kỹ thuật và bảo vệ môi trường'],
   [/bảo hiểm xe|bao hiem xe/i, 'bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới'], [/điện thoại|dien thoai|nghe máy|nhắn tin|tai nghe/i, 'dùng tay cầm và sử dụng điện thoại thiết bị âm thanh'],
   [/vỉa hè|via he/i, 'vỉa hè hè phố'], [/xi nhan|xi-nhan|signal/i, 'tín hiệu báo hướng rẽ chuyển hướng'], [/phóng nhanh|chạy nhanh|quá tốc|qua toc/i, 'chạy quá tốc độ quy định'],
+  [/đưa đón (học sinh|trẻ)|xe (buýt )?(trường học|học sinh)|xe (buýt )?của trường/i, 'xe ô tô kinh doanh vận tải chở trẻ em mầm non học sinh'], [/màu (sơn|gì|nào)|sơn màu/i, 'màu sơn của xe ô tô phải được sơn màu bên ngoài thân xe'],
   [/(học|dạy) (những |cái )?gì/i, 'nội dung giáo dục kiến thức pháp luật về trật tự an toàn giao thông đường bộ đối với học sinh bao gồm'], [/mở quán|lấn (chiếm|đường)|hàng quán|dựng lều/i, 'dựng rạp lều quán công trình trái phép trong phạm vi đất dành cho kết cấu hạ tầng đường bộ'],
   [/thuê xe|xe tự lái|thue xe/i, 'kinh doanh dịch vụ cho thuê phương tiện để tự lái hợp đồng cho thuê phương tiện'],
   [/cứu thương|cứu hỏa|xe ưu tiên/i, 'xe ưu tiên nhường đường'], [/thắt dây|dây an toàn|that day/i, 'không thắt dây đai an toàn'], [/trẻ em|em bé|con nhỏ|ghế trẻ/i, 'chở trẻ em dưới 10 tuổi và chiều cao dưới 1,35 mét trên xe ô tô thiết bị an toàn phù hợp cho trẻ em'], [/xe ghép|xe tiện chuyến|chở khách (thu tiền|lấy tiền|chui)|xe dù/i, 'xe ô tô không kinh doanh vận tải hành khách nhưng chở người có thu tiền'],
@@ -48,6 +49,20 @@ function dem(chu: string, vao: Map<string, number>, he: number) {
   }
 }
 
+/** Hành vi nào bị tước giấy phép lái xe: đọc từ các khoản "Thực hiện hành vi quy định tại … bị tước quyền sử dụng giấy phép lái xe từ X tháng đến Y tháng". */
+function tuocBang(ks: Khoan[]) {
+  const kq = new Map<string, string>();
+  for (const k of ks) for (const t of [k.mo, ...(k.diem ?? []).map((x) => x[1])]) {
+    const m = t.match(/quy định tại (.+?) Điều này.*tước quyền sử dụng giấy phép lái xe từ (\d+) tháng đến (\d+) tháng/);
+    if (!m) continue;
+    for (const x of m[1].matchAll(/((?:điểm [a-zđ](?:, | và )?)*)\s*khoản (\d+[a-z]?)/g)) {
+      const cac = [...x[1].matchAll(/điểm ([a-zđ])/g)].map((y) => y[1]);
+      for (const c of cac.length ? cac : ['']) kq.set(x[2] + c, `từ ${m[2]} đến ${m[3]} tháng`);
+    }
+  }
+  return kq;
+}
+
 export interface ChiMucLuat { dv: DonVi[]; tanSo: Map<string, number>; tb: number }
 export function lapChiMuc(ds: VanBan[]): ChiMucLuat {
   const dv: DonVi[] = [];
@@ -56,10 +71,13 @@ export function lapChiMuc(ds: VanBan[]): ChiMucLuat {
     dem(d.chu, tan, 1); if (d.diem) dem(d.mo, tan, 0.35); dem(d.tenDieu, tan, 0.5);
     dv.push({ ...d, tan, dai: chuanHoa(d.chu).split(' ').length + 8 });
   };
-  for (const vb of ds) for (const d of vb.dieu) for (const k of d.khoan) {
-    const chung = { vb, dieu: d.so, tenDieu: d.ten, khoan: k.so, mo: k.mo };
-    if (k.diem?.length) for (const [c, chu, tru] of k.diem) them({ ...chung, diem: c, chu, tru });
-    else them({ ...chung, chu: k.mo, tru: k.tru });
+  for (const vb of ds) for (const d of vb.dieu) {
+    const tuoc = tuocBang(d.khoan);
+    for (const k of d.khoan) {
+      const chung = { vb, dieu: d.so, tenDieu: d.ten, khoan: k.so, mo: k.mo };
+      if (k.diem?.length) for (const [c, chu, tru] of k.diem) them({ ...chung, diem: c, chu, tru, tuoc: tuoc.get(k.so + c) ?? tuoc.get(k.so) });
+      else them({ ...chung, chu: k.mo, tru: k.tru, tuoc: tuoc.get(k.so) });
+    }
   }
   const tanSo = new Map<string, number>();
   for (const d of dv) for (const t of d.tan.keys()) tanSo.set(t, (tanSo.get(t) ?? 0) + 1);
@@ -105,7 +123,7 @@ export function timLuat(cm: ChiMucLuat, cau: string, soDoan = 4): DoanLuat[] {
   }
   return [...nhom].map(([id, g]) => {
     const a = g.d[0], ten = `${a.vb.loai} ${a.vb.soHieu}, Điều ${a.dieu}${a.khoan ? `, khoản ${a.khoan}` : ''}`;
-    const tru = (d: DonVi) => (d.tru ? ` [Bị trừ ${d.tru} điểm giấy phép lái xe]` : '');
+    const tru = (d: DonVi) => (d.tru ? ` [Bị trừ ${d.tru} điểm giấy phép lái xe]` : '') + (d.tuoc ? ` [Bị tước quyền sử dụng giấy phép lái xe ${d.tuoc}]` : '');
     const noiDung = a.diem
       ? `${cat(a.mo, 400)}\n${g.d.sort((x, y) => x.diem!.localeCompare(y.diem!, 'vi')).map((d) => `${d.diem}) ${cat(d.chu, 500)}${tru(d)}`).join('\n')}`
       : cat(a.chu, 1100) + tru(a);
