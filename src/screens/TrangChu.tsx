@@ -10,6 +10,7 @@ import { AnhDaiDien } from '../components/phong';
 import { asset, bienBao } from '../data';
 import { useHoSo } from '../logic/hoSo';
 import { moChat } from '../logic/khungChat';
+import { coAI } from '../logic/troLyAI';
 import s from './man.module.css';
 
 export function TrangChu() {
@@ -42,7 +43,7 @@ export function TrangChu() {
             <TheChucNang to="/luyen-tap" loai="luyen-tap" ten="Luyện tập cá nhân" moTa="Câu hỏi tình huống giao thông, có lời giải sau mỗi câu" nutXem="Luyện tập" />
             <TheChucNang to="/tao-phong" loai="thi-dau" ten="Thi đấu trực tuyến" moTa={laGV ? 'Tạo phòng thi cho cả lớp, xếp hạng theo điểm số' : 'Nhập mã phòng hoặc tự tạo phòng, thi đua cùng bạn bè'} nutXem="Vào thi đấu" />
             <TheChucNang to="/cam-nang" loai="cam-nang" ten="Cẩm nang giao thông" moTa="Hệ thống biển báo và tra cứu hành vi vi phạm" nutXem="Tra cứu" />
-            <TheChucNang onClick={() => moChat('nho')} loai="tro-ly" ten="Trợ lý tra cứu" moTa="Hỏi nhanh về biển báo, mức phạt và cách đi đường an toàn" nutXem="Hỏi trợ lý" />
+            <TheChucNang onClick={() => moChat('nho')} loai="tro-ly" ten={coAI ? 'Trợ lý AI' : 'Trợ lý tra cứu'} moTa="Hỏi nhanh về biển báo, mức phạt và cách đi đường an toàn" nutXem="Hỏi trợ lý" />
           </div>
         </section>
 

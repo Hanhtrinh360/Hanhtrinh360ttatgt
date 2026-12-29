@@ -58,4 +58,4 @@ Tên dự án, khẩu hiệu, đơn vị, logo, danh sách tác giả và số l
 
 ## Trợ lý tra cứu
 
-Trợ lý là bong bóng chat ở góc dưới bên phải. Trợ lý tự tìm trong câu hỏi, biển báo và hành vi, không cần sửa riêng. Câu hỏi có chữ "phạt" sẽ ưu tiên cẩm nang hành vi. Muốn đổi 4 câu gợi ý, sửa `GOI_Y` trong `src/logic/traCuu.ts`. Muốn trợ lý hiểu thêm cách nói, thêm vào `DONG_NGHIA` trong cùng file.
+Trợ lý là bong bóng chat ở góc dưới bên phải. Bật AI: điền địa chỉ máy chủ vào `content/tro-ly-ai.json` (xem docs/TRO-LY-AI.md). Trợ lý tự tìm trong câu hỏi, biển báo và hành vi, không cần sửa riêng. Câu hỏi có chữ "phạt" sẽ ưu tiên cẩm nang hành vi. Muốn đổi 4 câu gợi ý, sửa `GOI_Y` trong `src/logic/traCuu.ts`. Muốn trợ lý hiểu thêm cách nói, thêm vào `DONG_NGHIA` trong cùng file.

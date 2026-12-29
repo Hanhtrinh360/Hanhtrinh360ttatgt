@@ -1,6 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { diemMotCau, tongKet, xepHang } from './tinhDiem';
 import { cauCuaPhong, chiaDeuDapAn, chonCauHoi } from './chonCauHoi';
+import { anThongTin, chonTaiLieu, chuanDiaChi, dungConSo, gonChu, loiChao } from './troLyAI';
+import { taiLuat, timLuat } from './vanBan';
 import { traCuu } from './traCuu';
 import { cauHoi, hanhVi, hanhViMeta, lienKetCamNang, nhanMucPhat } from '../data';
 import { timHanhViTheoTu } from '../screens/CamNangHanhVi';
@@ -136,4 +138,67 @@ describe('cẩm nang tra cứu hành vi', () => {
     expect(traCuu('15 tuổi đi xe máy có bị phạt không').chinh?.id).toBe('hv-xm-duoi-14-16');
     expect(traCuu('uống rượu lái ô tô').chinh?.id).toMatch(/^hv-ot-con-/);
   });
+});
+
+describe('trợ lý AI', () => {
+  it('chưa điền địa chỉ thì tắt AI; địa chỉ được sửa cho gọn', () => {
+    expect(chuanDiaChi('')).toBe('');
+    expect(chuanDiaChi(' tro-ly.abc.workers.dev/ ')).toBe('https://tro-ly.abc.workers.dev');
+  });
+  const ma = async (c: string, truoc?: string) => (await chonTaiLieu(c, truoc)).map((t) => t.tieuDe).join(' | ');
+  it('tìm đúng khoản luật trong văn bản', async () => {
+    const cm = await taiLuat();
+    const dung: [string, string][] = [
+      ['Vượt đèn đỏ bằng xe máy phạt bao nhiêu', '168/2024/NĐ-CP-7-7'], ['ô tô vượt đèn đỏ bị phạt bao nhiêu', '168/2024/NĐ-CP-6-9'],
+      ['không có bằng lái xe máy bị phạt bao nhiêu', '168/2024/NĐ-CP-18-'], ['giấy phép lái xe có bao nhiêu điểm', '36/2024/QH15-58-1'],
+      ['bao nhiêu tuổi được lái xe gắn máy', '36/2024/QH15-59-1'], ['xe ưu tiên gồm những xe nào', '36/2024/QH15-27-'],
+      ['hành lang an toàn đường bộ là gì', '35/2024/QH15-'], ['khoản 7 điều 7 nghị định 168', '168/2024/NĐ-CP-7-7'], ['trời mưa đường trơn nên làm gì', '36/2024/QH15-12-3'],
+      ['đổ rác ra đường bị phạt bao nhiêu', '336/2025/NĐ-CP-5-2'], ['tự ý đào đường vỉa hè phạt bao nhiêu', '336/2025/NĐ-CP-9-5'], ['taxi không bật đồng hồ tính tiền bị phạt bao nhiêu', '336/2025/NĐ-CP-11-2'], ['cho thuê xe tự lái cho người không có giấy phép lái xe', '336/2025/NĐ-CP-15-3'],
+      ['xe chở học sinh phải sơn màu gì', '151/2024/NĐ-CP-30-1'], ['học sinh tiểu học được học gì về an toàn giao thông', '151/2024/NĐ-CP-4-2'], ['nhà trường có trách nhiệm gì khi học sinh đi xe gắn máy', '151/2024/NĐ-CP-6-4'], ['người nước ngoài lái xe du lịch vào Việt Nam cần giấy tờ gì', '151/2024/NĐ-CP-'], ['điều 25a nghị định 151', '151/2024/NĐ-CP-25a-']
+    ];
+    for (const [c, id] of dung) expect(timLuat(cm, c).some((x) => x.id.startsWith(id)), c).toBe(true);
+    const den = timLuat(cm, 'Vượt đèn đỏ bằng xe máy phạt bao nhiêu')[0];
+    expect(den.noiDung).toMatch(/4\.000\.000 đồng đến 6\.000\.000 đồng/); expect(den.noiDung).toContain('Bị trừ 4 điểm');
+  });
+  it('dùng văn bản đã gộp sửa đổi 2025, 2026', async () => {
+    const cm = await taiLuat();
+    const co = (c: string, id: string, chu: RegExp) => { const x = timLuat(cm, c).find((t) => t.id.startsWith(id)); expect(x?.noiDung ?? '', c).toMatch(chu); };
+    co('không dùng ghế trẻ em trên ô tô bị phạt thế nào', '168/2024/NĐ-CP-6-1a', /Phạt cảnh cáo/);
+    co('chở trẻ em trên ô tô cần gì', '36/2024/QH15-10-3', /trừ xe ô tô kinh doanh vận tải hành khách/);
+    co('xe ghép thu tiền chở khách bị phạt bao nhiêu', '168/2024/NĐ-CP-20-8a', /12\.000\.000 đồng.*Bị trừ 6 điểm/s);
+    co('lái xe liên tục tối đa mấy giờ', '36/2024/QH15-64-1', /04 giờ/);
+    const ds = [...new Set(cm.dv.map((d) => d.vb.soHieu))]; expect(ds.sort()).toEqual(['151/2024/NĐ-CP', '168/2024/NĐ-CP', '336/2025/NĐ-CP', '35/2024/QH15', '36/2024/QH15']);
+    const id = cm.dv.map((d) => [d.vb.soHieu, d.dieu, d.khoan, d.diem].join('-')); expect(new Set(id).size).toBe(id.length); // không điều khoản nào bị lặp
+  });
+  it('câu ngoài phạm vi thì không gửi cho AI', async () => {
+    for (const c of ['cách nấu phở bò', 'Messi đá cho đội nào', 'viết code python', 'giải phương trình bậc hai', 'iphone giá bao nhiêu', 'Tổng thống Mỹ là ai', 'kể chuyện cười đi'])
+      expect(await chonTaiLieu(c), c).toEqual([]);
+    for (const c of ['Messi đá cho đội nào', 'cách nấu phở bò']) expect(await chonTaiLieu(c, 'Vượt đèn đỏ bằng xe máy bị phạt bao nhiêu?')).toEqual([]);
+    expect((await chonTaiLieu('trừ mấy điểm?', 'Vượt đèn đỏ bằng xe máy bị phạt bao nhiêu?'))[0].noiDung).toContain('trừ 4 điểm');
+  });
+  it('câu hỏi nối tiếp lấy đúng loại xe; hỏi biển báo có cẩm nang; không gửi bộ câu hỏi của trường', async () => {
+    expect(await ma('còn ô tô thì sao?', 'Vượt đèn đỏ bằng xe máy bị phạt bao nhiêu?')).toMatch(/Điều 6, khoản 9/);
+    expect(await ma('Biển P.102 nghĩa là gì?')).toContain('P.102');
+    expect((await chonTaiLieu('Vượt đèn đỏ bằng xe máy phạt bao nhiêu')).length).toBeLessThanOrEqual(6);
+  });
+  it('lời chào và khẩn cấp trả lời sẵn', () => {
+    expect(loiChao('Chào bạn!')).toMatch(/luật giao thông/); expect(loiChao('mình đang bị tai nạn')).toContain('115');
+    expect(loiChao('tai nạn giao thông thì phải làm gì')).toBeNull(); expect(loiChao('chào hỏi csgt thế nào')).toBeNull();
+  });
+  it('phát hiện mức phạt AI tự bịa', () => {
+    const tl = 'Mức phạt: 4.000.000 – 6.000.000 đồng, trừ 4 điểm giấy phép lái xe.';
+    expect(dungConSo('Em bị phạt từ 4.000.000 đến 6.000.000 đồng và trừ 4 điểm.', tl)).toBe(true);
+    expect(dungConSo('Phạt từ 4 đến 6 triệu đồng.', tl)).toBe(true);
+    expect(dungConSo('Phạt 800.000 đồng.', tl)).toBe(false);
+    expect(dungConSo('Phạt 5 triệu đồng.', tl)).toBe(false);
+    expect(dungConSo('Bị trừ 6 điểm.', tl)).toBe(false);
+    expect(dungConSo('Theo khoản 7 Điều 7.', 'Điều 7, khoản 7')).toBe(true);
+    expect(dungConSo('Theo Điều 9 luật này.', 'Điều 7, khoản 7')).toBe(false);
+    expect(dungConSo('Em gọi 115 và đi chậm dưới 40 km/h nhé.', tl)).toBe(true);
+  });
+  it('ẩn số điện thoại, email; giữ nguyên số tiền và mã biển', () => {
+    expect(anThongTin('gọi 0912 345 678 hoặc a.b@gmail.com')).toBe('gọi [đã ẩn] hoặc [đã ẩn]');
+    expect(anThongTin('P.102 phạt 4.000.000 đồng, 168/2024')).toBe('P.102 phạt 4.000.000 đồng, 168/2024');
+  });
+  it('bỏ ký hiệu Markdown', () => { expect(gonChu('## A\n**b**\n* c')).toBe('A\nb\n• c'); });
 });

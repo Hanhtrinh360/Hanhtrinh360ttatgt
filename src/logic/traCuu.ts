@@ -1,5 +1,6 @@
 /*
-  TRỢ LÝ TRA CỨU – không dùng AI, chạy hoàn toàn trên máy người dùng.
+  TRA CỨU CẨM NANG – chạy hoàn toàn trên máy người dùng. Tìm tài liệu cho trợ lý AI (troLyAI.ts),
+  và tự trả lời khi chưa bật AI hoặc AI lỗi, hết lượt.
   Tìm trong: bộ câu hỏi (kèm lời giải), cẩm nang biển báo,
   cẩm nang tra cứu hành vi (mức phạt theo Nghị định 168/2024/NĐ-CP).
   Mọi câu trả lời đều trích nguyên văn từ tài liệu. Không tìm thấy thì nói rõ là không có.
@@ -109,9 +110,9 @@ function xayDung(): TaiLieu[] {
 let chiMuc: TaiLieu[] | null = null;
 const layChiMuc = () => (chiMuc ??= xayDung().map((d) => ({ ...d, boTu: taoBoTu(d.chuTimKiem), chuTimKiem: chuanHoa(d.chuTimKiem) })));
 
-export function traCuu(cauHoiNguoiDung: string): KetQuaTraCuu {
+/** Chấm điểm mọi mục theo câu hỏi, cao trước. */
+function chamDiem(cauHoiNguoiDung: string) {
   const tu = tachTuDayDu(cauHoiNguoiDung);
-  if (!tu.length) return { chinh: null, lienQuan: [] };
   const moRong = new Set<string>();
   tu.forEach((t) => (DONG_NGHIA[t.tron] ?? []).forEach((x) => moRong.add(x)));
   tu.forEach((t) => moRong.delete(t.tron));
@@ -123,7 +124,7 @@ export function traCuu(cauHoiNguoiDung: string): KetQuaTraCuu {
   const ptHoi = /\bxe dap\b/.test(cum) ? 'xe-dap' : /\b(xe may|mo to|gan may|xe so|xe ga)\b/.test(cum) ? 'xe-may'
     : /\b(o to|oto|xe hoi)\b/.test(cum) ? 'o-to' : /\bdi bo\b/.test(cum) ? 'di-bo' : null;
 
-  const diem = layChiMuc().map((d) => {
+  const diem = (tu.length ? layChiMuc() : []).map((d) => {
     const b = d.boTu!;
     const tieuDe = taoBoTu(d.tieuDe + ' ' + (d.tuKhoa ?? ''));
     let s = 0;
@@ -143,6 +144,15 @@ export function traCuu(cauHoiNguoiDung: string): KetQuaTraCuu {
     return { d, s: s * he, khop };
   }).filter((x) => x.s > 0).sort((a, b) => b.s - a.s);
 
+  return { diem, tu, maBien };
+}
+
+/** Các mục gần nhất với câu hỏi, dùng làm tài liệu cho trợ lý AI (không cần khớp chắc như traCuu). */
+export const timTaiLieu = (cau: string, so: number): TaiLieu[] => { const { diem } = chamDiem(cau); return diem.filter((x) => x.s >= Math.max(3, diem[0].s * 0.4)).slice(0, so).map((x) => x.d); };
+
+export function traCuu(cauHoiNguoiDung: string): KetQuaTraCuu {
+  const { diem, tu, maBien } = chamDiem(cauHoiNguoiDung);
+  if (!tu.length) return { chinh: null, lienQuan: [] };
   const nguong = Math.max(4, tu.length * 1.5);
   const duKhop = diem.length > 0 && (diem[0].khop / tu.length >= 0.5 || Boolean(maBien));
   if (!diem.length || diem[0].s < nguong || !duKhop) return { chinh: null, lienQuan: diem.slice(0, 2).filter((x) => x.s >= 3).map((x) => x.d) };

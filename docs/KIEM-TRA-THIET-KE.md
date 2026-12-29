@@ -14,7 +14,7 @@
 | Chỗ | Thiết kế | Web | Lý do |
 | --- | --- | --- | --- |
 | Nội dung câu hỏi, cẩm nang | Chữ mẫu | Nguyên văn file của nhà trường | Thiết kế chỉ để tham khảo nội dung |
-| Trợ lý AI | Chatbot AI | Trợ lý tra cứu trong tài liệu, không hiện nguồn | Người dùng là học sinh 12–18 tuổi; không cần khóa API, không tốn phí, không trả lời sai ngoài tài liệu |
+| Trợ lý AI | Chatbot AI | Bật được AI thật (docs/TRO-LY-AI.md); khi chưa bật thì tra cứu trong tài liệu. Không hiện nguồn | AI chỉ trả lời theo các văn bản luật đã nạp, ngoài phạm vi thì từ chối; câu trả lời có số tiền lạ bị thay bằng cẩm nang |
 | Hình biển báo | Ảnh | Hình vẽ SVG minh họa | Chưa có bộ ảnh biển chuẩn. Phải thay trước khi dùng chính thức |
 | Tra cứu theo chủ đề | 9 chủ đề | 12 chủ đề | Thêm: Điện thoại, lạng lách · Nhường đường, vượt xe · Khi xảy ra tai nạn. Figma đã thêm hàng thứ 4 |
 | Tab Tự học | Có đồng hồ | Không tính giờ | Tự học tính 100 điểm/câu đúng, không cần giờ |
