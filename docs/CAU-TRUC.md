@@ -18,9 +18,9 @@ atgt-web/
 │  ├─ screens/               các màn hình
 │  ├─ logic/                 tính điểm, chọn câu hỏi, hồ sơ, trợ lý tra cứu, phòng thi, âm thanh (amThanh.ts)
 │  ├─ data/index.ts          đọc nội dung từ content/
-│  └─ config/firebase.ts     đọc cấu hình Firebase từ .env.local
-├─ firebase.json, firestore.rules   cấu hình đưa lên Firebase
-└─ .env.example              mẫu file cấu hình
+│  └─ config/firebase.ts     ẩn/hiện thông tin đơn vị
+├─ worker/                  mã máy chủ Cloudflare: trợ lý AI, phòng thi
+└─ wrangler.jsonc           cấu hình máy chủ phòng thi
 ```
 
 ## Component trong code ↔ component trong Figma (trang Components)

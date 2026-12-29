@@ -1,9 +1,10 @@
 /*
-  KIỂU DỮ LIỆU PHÒNG THI (dùng chung cho chế độ thử và Firebase).
+  KIỂU DỮ LIỆU PHÒNG THI (dùng chung cho chế độ thử và máy chủ trực tuyến).
 
   Luồng một phòng thi:
     cho (phòng chờ) → cauHoi (đang hỏi câu index, 20 giây) → dapAn (hiện đáp án 3 giây) → cauHoi tiếp … → ketThuc
-  Máy giáo viên (chủ phòng) điều khiển chuyển bước; máy học sinh chỉ đọc trạng thái và gửi câu trả lời.
+  Trực tuyến: máy chủ tự chuyển bước theo đồng hồ, chủ phòng chỉ bấm bắt đầu / hiện đáp án / kết thúc.
+  Chế độ thử: máy chủ phòng (tab tạo phòng) tự chuyển bước.
 */
 import type { BoDe } from '../chonCauHoi';
 
@@ -36,18 +37,20 @@ export interface NguoiChoi {
 }
 
 export interface DichVuPhong {
-  cheDo: 'thu' | 'firebase';
+  cheDo: 'thu' | 'trucTuyen';
   /** id ổn định của máy/người dùng hiện tại */
   layId(): Promise<string>;
   taoPhong(input: { ten: string; tenChuPhong: string; boDe: BoDe; dsCau: number[] }): Promise<string>;
   vaoPhong(ma: string, ten: string): Promise<{ ok: true } | { ok: false; loi: string }>;
   theoDoiPhong(ma: string, cb: (p: Phong | null) => void): () => void;
   theoDoiNguoiChoi(ma: string, cb: (ds: NguoiChoi[]) => void): () => void;
+  /** Báo đường nối tới máy chủ còn hay mất (chế độ thử không có) */
+  theoDoiMang?(ma: string, cb: (noi: boolean) => void): () => void;
   capNhatPhong(ma: string, thayDoi: Partial<Pick<Phong, 'buoc' | 'index' | 'batDauLuc'>>): Promise<void>;
   guiTraLoi(ma: string, index: number, tl: TraLoiPhong): Promise<void>;
   /** Người chơi rời phòng: khi phòng còn đang chờ thì xóa tên khỏi danh sách; đã bắt đầu thì giữ điểm. */
   roiPhong(ma: string): Promise<void>;
-  /** Đồng hồ dùng chung (Firebase: giờ máy chủ; chế độ thử: giờ máy) */
+  /** Đồng hồ dùng chung (trực tuyến: giờ máy chủ; chế độ thử: giờ máy) */
   bayGio(): number;
 }
 

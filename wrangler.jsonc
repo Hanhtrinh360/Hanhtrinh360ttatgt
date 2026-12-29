@@ -1,0 +1,10 @@
+{
+  // Máy chủ phòng thi trực tuyến trên Cloudflare (xem docs/PHONG-THI.md).
+  // "name" phải trùng tên Worker trên Cloudflare. Đổi tên thì sửa cả địa chỉ trong content/phong-thi.json.
+  "name": "hanhtrinh360ttatgt",
+  "main": "worker/phong-thi.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "durable_objects": { "bindings": [{ "name": "PHONG", "class_name": "PhongThi" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["PhongThi"] }]
+}

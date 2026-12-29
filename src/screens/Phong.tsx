@@ -1,6 +1,6 @@
 /* Màn: Phòng chờ → Thi đấu → Kết quả (Figma, mục "Phòng thi · thiết kế mới": "Phòng chờ · Giáo viên · mới",
    "Phòng chờ · Học sinh · mới", "Thi đấu · Đang trả lời · mới", "Thi đấu · Hiện đáp án · mới", "Kết quả phòng thi · Vinh danh · mới").
-   Máy chủ phòng (giáo viên, hoặc học sinh tự tạo phòng) điều khiển: hết 20 giây hoặc cả phòng đã trả lời → hiện đáp án 3 giây → câu tiếp.
+   Hết 20 giây hoặc cả phòng đã trả lời → hiện đáp án 3 giây → câu tiếp. Trực tuyến: máy chủ trên Cloudflare tự chuyển bước; chế độ thử: tab của chủ phòng chuyển.
    Học sinh chủ phòng vừa điều khiển vừa thi (có tên trong danh sách người chơi); giáo viên chỉ điều khiển.
    Nút "Thoát phòng": người chơi rời phòng; chủ phòng thoát = đóng phòng (đang chờ) hoặc kết thúc sớm (đang thi).
    Cách tính điểm và luồng chơi không đổi so với bản trước (xem docs/CHAM-DIEM.md). */
@@ -31,9 +31,17 @@ export function Phong() {
   const daLam = useRef('');
   const nav = useNavigate();
   const [hoiThoat, setHoiThoat] = useState(false);
+  const [matMang, setMatMang] = useState(false);
 
   useEffect(() => dichVuPhong.theoDoiPhong(ma, setPhong), [ma]);
   useEffect(() => dichVuPhong.theoDoiNguoiChoi(ma, setNguoi), [ma]);
+  // Mất kết nối quá 2,5 giây mới báo, tránh nhấp nháy khi mạng chập chờn
+  useEffect(() => {
+    if (!dichVuPhong.theoDoiMang) return;
+    let hen = window.setTimeout(() => setMatMang(true), 5000);
+    const thoi = dichVuPhong.theoDoiMang(ma, (noi) => { clearTimeout(hen); if (noi) setMatMang(false); else hen = window.setTimeout(() => setMatMang(true), 2500); });
+    return () => { clearTimeout(hen); thoi(); };
+  }, [ma]);
   useEffect(() => { dichVuPhong.layId().then(setToi); }, []);
   useEffect(() => { const t = setInterval(() => setTick((x) => x + 1), 250); return () => clearInterval(t); }, []);
 
@@ -41,9 +49,9 @@ export function Phong() {
   const bayGio = dichVuPhong.bayGio();
   const giayTroiQua = phong ? (bayGio - phong.batDauLuc) / 1000 : 0;
 
-  // Máy chủ phòng tự chuyển bước
+  // Chế độ thử: tab của chủ phòng tự chuyển bước (trực tuyến thì máy chủ làm)
   useEffect(() => {
-    if (!laChu || !phong) return;
+    if (dichVuPhong.cheDo !== 'thu' || !laChu || !phong) return;
     const khoa = `${phong.buoc}-${phong.index}`;
     if (daLam.current === khoa) return;
     if (phong.buoc === 'cauHoi') {
@@ -56,7 +64,7 @@ export function Phong() {
     }
   });
 
-  if (phong === undefined) return <SanKhau><p className={s.phu}>Đang mở phòng {hienMaPhong(ma)}…</p></SanKhau>;
+  if (phong === undefined) return <SanKhau><p className={s.phu}>{matMang ? 'Chưa kết nối được máy chủ phòng thi, đang thử lại…' : `Đang mở phòng ${hienMaPhong(ma)}…`}</p></SanKhau>;
   if (phong === null) return (
     <SanKhau>
       <div className={s.dau}><span className={s.kicker}>THI ĐẤU TRỰC TUYẾN</span><h1 className={s.tieuDe}>Không tìm thấy phòng</h1><p className={s.phu}>Phòng {hienMaPhong(ma)} không tồn tại hoặc đã bị xóa.</p></div>
@@ -91,11 +99,12 @@ export function Phong() {
         : (dangThi ? 'Em sẽ không trả lời được các câu còn lại. Điểm đã có vẫn được giữ trên bảng xếp hạng.' : 'Tên em sẽ được xóa khỏi danh sách người chơi.')}
       xacNhan={laChu ? (dangThi ? 'Kết thúc' : 'Đóng phòng') : 'Thoát phòng'} />
   );
+  const baoMang = matMang && <div className={s.matMang} role="status">Mất kết nối, đang nối lại…</div>;
   const moThoat = () => setHoiThoat(true);
 
-  if (phong.buoc === 'cho') return <>{hopThoai}<PhongCho phong={phong} nguoi={nguoi} toi={toi} laChu={laChu} choi={choi} bayGio={bayGio} onThoat={moThoat} /></>;
+  if (phong.buoc === 'cho') return <>{hopThoai}{baoMang}<PhongCho phong={phong} nguoi={nguoi} toi={toi} laChu={laChu} choi={choi} bayGio={bayGio} onThoat={moThoat} /></>;
   if (phong.buoc === 'ketThuc') return <KetQuaPhong phong={phong} nguoi={nguoi} toi={toi} laChu={laChu} choi={choi} />;
-  return <>{hopThoai}<QuizPhong phong={phong} nguoi={nguoi} toi={toi} laChu={laChu} choi={choi} giay={giayTroiQua} onThoat={moThoat} /></>;
+  return <>{hopThoai}{baoMang}<QuizPhong phong={phong} nguoi={nguoi} toi={toi} laChu={laChu} choi={choi} giay={giayTroiQua} onThoat={moThoat} /></>;
 }
 
 function PhongCho({ phong, nguoi, toi, laChu, choi, bayGio, onThoat }: { phong: P; nguoi: NguoiChoi[]; toi?: string; laChu: boolean; choi: boolean; bayGio: number; onThoat: () => void }) {

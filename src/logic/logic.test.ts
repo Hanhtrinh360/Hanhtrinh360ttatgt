@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { diemMotCau, tongKet, xepHang } from './tinhDiem';
+import { CAU_HINH, diemMotCau, tongKet, xepHang } from './tinhDiem';
 import { cauCuaPhong, chiaDeuDapAn, chonCauHoi } from './chonCauHoi';
 import { anThongTin, boNhacNguon, chonTaiLieu, chuanDiaChi, dungConSo, giuLai, gonChu, loiChao, NGOAI_PHAM_VI } from './troLyAI';
 import { taiLuat, timLuat } from './vanBan';
@@ -229,4 +229,13 @@ describe('trợ lý AI', () => {
     expect(anThongTin('P.102 phạt 4.000.000 đồng, 168/2024')).toBe('P.102 phạt 4.000.000 đồng, 168/2024');
   });
   it('bỏ ký hiệu Markdown', () => { expect(gonChu('## A\n**b**\n* c')).toBe('A\nb\n• c'); });
+});
+
+describe('máy chủ phòng thi', () => {
+  it('dùng cùng luật chơi và cách tính điểm với web', async () => {
+    const ma = (await import('../../worker/phong-thi.js?raw')).default as string;
+    const so = (ten: string) => Number(ma.match(new RegExp(`${ten}: (\\d+)`))![1]);
+    expect([so('GIAY_MOI_CAU'), so('GIAY_HIEN_DAP_AN'), so('DIEM_DUNG'), so('DIEM_TOC_DO'), so('SO_CAU')])
+      .toEqual([CAU_HINH.GIAY_MOI_CAU, CAU_HINH.GIAY_HIEN_DAP_AN, CAU_HINH.DIEM_DUNG, CAU_HINH.DIEM_TOC_DO, CAU_HINH.SO_CAU_MOI_LUOT]);
+  });
 });

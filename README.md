@@ -21,20 +21,19 @@ npm test             # kiểm tra cách tính điểm, chọn câu hỏi, trợ 
 npm run build        # tạo bản web hoàn chỉnh trong thư mục dist/
 ```
 
-Chưa cấu hình Firebase thì mọi chức năng vẫn chạy. Riêng phòng thi dùng **chế độ thử**: chỉ hoạt động giữa các tab trên cùng một trình duyệt.
+Phòng thi nhiều máy cần máy chủ Cloudflare, xem [docs/PHONG-THI.md](docs/PHONG-THI.md).
 
 ## Đưa lên mạng
 
-Làm theo [docs/FIREBASE.md](docs/FIREBASE.md): tạo dự án Firebase, điền cấu hình vào `.env.local`, rồi chạy `npm run deploy`.
+Tải file lên nhánh `main` của kho GitHub, web tự cập nhật sau vài phút.
 
-## Xem web qua GitHub Pages (tùy chọn)
+## GitHub Pages
 
 Kho đã có sẵn `.github/workflows/github-pages.yml`: mỗi lần đưa code mới lên nhánh `main`, GitHub tự dựng web và đưa lên địa chỉ `https://<tài-khoản>.github.io/<tên-kho>/`.
 
 - Bật một lần: **Settings → Pages → Source: GitHub Actions**.
 - Với tài khoản GitHub miễn phí, kho phải để **Public** thì mới dùng được GitHub Pages (kho Private cần gói trả phí).
 - Mặc định dựng bản chạy thử: ẩn logo, tên đơn vị, thông tin tác giả. Đổi `VITE_AN_THONG_TIN_DON_VI` trong file trên thành `'0'` để hiện đầy đủ.
-- Phòng thi trên GitHub Pages chỉ chạy chế độ thử (một trình duyệt) cho đến khi cấu hình Firebase.
 
 ## Tài liệu bàn giao
 
@@ -44,9 +43,9 @@ Kho đã có sẵn `.github/workflows/github-pages.yml`: mỗi lần đưa code 
 | [docs/CAU-TRUC.md](docs/CAU-TRUC.md) | Cấu trúc thư mục, component code ↔ component Figma, các màn |
 | [docs/NOI-DUNG.md](docs/NOI-DUNG.md) | Cách sửa câu hỏi, cẩm nang, biển báo, thông tin chân trang |
 | [docs/CHAM-DIEM.md](docs/CHAM-DIEM.md) | Cách tính điểm, chọn câu hỏi, xếp loại, luồng phòng thi |
-| [docs/FIREBASE.md](docs/FIREBASE.md) | Cài Firebase để thi nhiều máy và đưa web lên mạng |
+| [docs/PHONG-THI.md](docs/PHONG-THI.md) | Cài máy chủ Cloudflare để nhiều máy cùng thi |
 | [docs/KIEM-TRA-THIET-KE.md](docs/KIEM-TRA-THIET-KE.md) | So sánh web với thiết kế Figma, các điểm khác có chủ đích |
 
 ## Công nghệ
 
-React 18 + TypeScript + Vite, CSS Modules, Firebase (Firestore, Authentication, Hosting), lucide-react (biểu tượng), qrcode (mã QR), Inter (phông chữ, gói kèm, không cần mạng).
+React 18 + TypeScript + Vite, CSS Modules, Cloudflare Workers (phòng thi, Trợ lý AI), lucide-react (biểu tượng), qrcode (mã QR), Inter (phông chữ, gói kèm, không cần mạng).

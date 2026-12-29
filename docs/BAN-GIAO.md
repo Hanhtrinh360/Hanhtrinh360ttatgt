@@ -12,7 +12,7 @@
 
 ## Bên nhận cần làm trước khi đưa lên mạng
 
-1. **Tạo Firebase** theo docs/FIREBASE.md (miễn phí). Chưa có Firebase thì phòng thi chỉ chạy thử trên một trình duyệt.
+1. **Tạo máy chủ phòng thi** trên Cloudflare theo docs/PHONG-THI.md (miễn phí).
 2. **Xin ý kiến các tác giả** về việc công khai số điện thoại ở chân trang (`content/trang-web.json`).
 3. **Duyệt cẩm nang biển báo**: nội dung là bản nháp theo QCVN 41:2024/BGTVT. Hình biển là hình vẽ minh họa, chưa đúng chuẩn. Đã có đủ 5 nhóm (105 biển chọn lọc); cần kiểm tra tên, ý nghĩa và phần lưu ý cho học sinh của từng biển. Lưu ý có bản dự thảo QCVN 41:2026/BXD; khi ban hành cần cập nhật.
 4. **Rà cẩm nang hành vi**: mức phạt theo Nghị định 168/2024/NĐ-CP và Nghị định 238/2026/NĐ-CP, cập nhật ngày 25/12/2026. Khi có văn bản sửa đổi mới cần sửa `content/hanh-vi.json` (xem docs/NOI-DUNG.md).

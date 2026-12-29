@@ -252,3 +252,7 @@
 .luat li > svg { flex-shrink: 0; width: 34px; height: 34px; padding: 8px; border-radius: 10px; background: rgba(245,196,0,.14); color: var(--vang-sang); }
 .luat li span { display: flex; flex-direction: column; gap: 2px; font-size: var(--text-12); line-height: 17px; color: var(--toi-chu-phu); }
 .luat li b { color: #fff; font-size: var(--text-14); line-height: 20px; }
+
+/* Báo mất kết nối tới máy chủ phòng thi */
+.matMang { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 40; white-space: nowrap;
+  padding: 10px 16px; border-radius: 999px; background: #3b1512; border: 1px solid rgba(255,138,122,.55); color: #ffd9d3; font-size: 13px; font-weight: 600; box-shadow: 0 6px 20px rgba(0,0,0,.35); }

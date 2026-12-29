@@ -2,7 +2,7 @@
   PHÒNG THI – CHẾ ĐỘ THỬ (không cần máy chủ).
   Dữ liệu lưu trong localStorage và báo cho nhau qua BroadcastChannel,
   nên phòng chỉ hoạt động giữa các tab trên CÙNG một trình duyệt, cùng một máy.
-  Dùng để duyệt giao diện và luồng chơi. Thi thật nhiều máy: cấu hình Firebase (docs/FIREBASE.md).
+  Dùng để duyệt giao diện và luồng chơi. Thi thật nhiều máy: đặt địa chỉ máy chủ (docs/PHONG-THI.md).
 */
 import type { DichVuPhong, NguoiChoi, Phong, TraLoiPhong } from './kieu';
 import { taoMaPhong } from './kieu';
